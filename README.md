@@ -1,6 +1,6 @@
 # NEET-UG Class 12 Biology — Exhaustive Line-by-Line Test Hub
 
-A standalone, client-side **NEET-UG Class 12 Biology** interactive exam simulator hub featuring **895 very hard, line-by-line NCERT 2025–26 audited questions** across **Tamil (TNSCERT terminology)** and **English**.
+A standalone, client-side **NEET-UG Class 12 Biology** interactive exam simulator hub featuring **670 very hard, line-by-line NCERT 2025–26 audited questions** in **Tamil (TNSCERT terminology)**.
 
 > **Live Demo (GitHub Pages):** https://vallatharasuk.github.io/neet-biology-tests/
 
@@ -12,10 +12,9 @@ A standalone, client-side **NEET-UG Class 12 Biology** interactive exam simulato
 |---|---|---|---:|---|
 | 1 | **Chapter 2:** Human Reproduction (*மனித இனப்பெருக்கம்*) | Tamil (TNSCERT) | **220** | [`test_human_reproduction_tamil.html`](test_human_reproduction_tamil.html) |
 | 2 | **Chapter 6:** Evolution (*பரிணாமம்*) | Tamil (TNSCERT) | **225** | [`test_evolution_tamil.html`](test_evolution_tamil.html) |
-| 3 | **Chapter 6:** Evolution | English (NCERT) | **225** | [`test_evolution.html`](test_evolution.html) |
-| 4 | **Chapter 7:** Human Health and Disease (*மனித நலன் மற்றும் நோய்கள்*) | Tamil (TNSCERT) | **225** | [`test_human_health_disease_tamil.html`](test_human_health_disease_tamil.html) |
+| 3 | **Chapter 7:** Human Health and Disease (*மனித நலன் மற்றும் நோய்கள்*) | Tamil (TNSCERT) | **225** | [`test_human_health_disease_tamil.html`](test_human_health_disease_tamil.html) |
 
-**Total:** **895 exhaustive NCERT line-by-line questions** (every paragraph, diagram label, numerical, exception, Summary, and NCERT Exercise).
+**Total:** **670 exhaustive NCERT line-by-line questions** (every paragraph, diagram label, numerical, exception, Summary, and NCERT Exercise).
 
 ---
 
