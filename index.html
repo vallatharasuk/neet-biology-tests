@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET-UG Class 12 Biology — Exhaustive Line-by-Line Test Hub (895 Qs)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface2: #f8fafc;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --primary: #15803d;
+    --primary-dark: #14532d;
+    --primary-soft: #dcfce7;
+    --accent: #d97706;
+    --accent-soft: #fef3c7;
+    --blue: #2563eb;
+    --blue-soft: #dbeafe;
+    --purple: #7c3aed;
+    --purple-soft: #ede9fe;
+    --shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --font-display: 'Baloo Thambi 2', 'Noto Sans Tamil', 'Nirmala UI', system-ui, sans-serif;
+    --font-body: 'Noto Sans Tamil', 'Nirmala UI', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  body.dark {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+    --primary: #22c55e;
+    --primary-dark: #16a34a;
+    --primary-soft: rgba(34, 197, 94, 0.16);
+    --accent: #f59e0b;
+    --accent-soft: rgba(245, 158, 11, 0.16);
+    --blue: #60a5fa;
+    --blue-soft: rgba(96, 165, 250, 0.16);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.16);
+    --shadow: 0 6px 22px rgba(0, 0, 0, 0.4);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+  h1, h2, h3, .brand-badge, .stat-num { font-family: var(--font-display); }
+
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: linear-gradient(135deg, #14532d 0%, #166534 100%);
+    color: #fff;
+    padding: 13px 22px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-badge {
+    background: #f59e0b; color: #111827; font-weight: 800; font-size: 12.5px;
+    padding: 3px 10px; border-radius: 6px; letter-spacing: 0.4px;
+  }
+  .brand h1 { margin: 0; font-size: 19px; font-weight: 700; }
+  .pill-btn {
+    font-family: var(--font-body);
+    background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.28);
+    padding: 6px 13px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600;
+  }
+  .pill-btn:hover { background: rgba(255,255,255,0.24); }
+
+  .container { max-width: 1160px; margin: 0 auto; padding: 24px 16px 48px; }
+
+  .hero {
+    background: linear-gradient(135deg, #14532d 0%, #15803d 60%, #0f766e 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 30px 30px 26px;
+    box-shadow: var(--shadow);
+    margin-bottom: 24px;
+    border-bottom: 5px solid #f59e0b;
+  }
+  .hero h2 { margin: 0 0 8px; font-size: 28px; font-weight: 800; line-height: 1.25; }
+  .hero p { margin: 0; color: #dcfce7; font-size: 14.5px; max-width: 820px; }
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px; margin-top: 20px;
+  }
+  .hero-stat {
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    padding: 12px 14px;
+    text-align: center;
+  }
+  .stat-num { font-size: 24px; font-weight: 800; color: #fde68a; line-height: 1.15; }
+  .stat-lbl { font-size: 12px; color: #dcfce7; font-weight: 600; margin-top: 2px; }
+
+  .filter-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 18px;
+  }
+  .filter-bar h3 { margin: 0; font-size: 19px; color: var(--text); }
+  .tabs { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+  .tab-btn {
+    font-family: var(--font-body);
+    background: var(--surface); border: 1.5px solid var(--border); color: var(--text);
+    padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: all 0.14s;
+  }
+  .tab-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+  .cards-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 18px; margin-bottom: 26px;
+  }
+  .test-card {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    display: flex; flex-direction: column; justify-content: space-between;
+    transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+  }
+  .test-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary);
+    box-shadow: 0 12px 26px rgba(21, 128, 61, 0.15);
+  }
+  .card-top { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .badge {
+    font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+  }
+  .badge.ta { background: var(--accent-soft); color: var(--accent); }
+  .badge.en { background: var(--blue-soft); color: var(--blue); }
+  .badge.ch { background: var(--primary-soft); color: var(--primary); }
+  .badge.qs { background: var(--purple-soft); color: var(--purple); }
+
+  .test-card h3 { margin: 0 0 4px; font-size: 19px; line-height: 1.3; }
+  .test-card .sub { font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
+  .test-card .desc { font-size: 13.3px; color: var(--muted); margin: 0 0 14px; }
+  .meta-list {
+    display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px;
+  }
+  .meta-pill {
+    font-size: 11.5px; background: var(--surface2); border: 1px solid var(--border);
+    color: var(--text); padding: 3px 8px; border-radius: 6px; font-weight: 600;
+  }
+  .launch-btn {
+    display: block; width: 100%; text-align: center; text-decoration: none;
+    background: linear-gradient(135deg, #15803d 0%, #166534 100%);
+    color: #fff; padding: 11px 16px; border-radius: 9px;
+    font-weight: 700; font-size: 14px; transition: opacity 0.15s;
+  }
+  .launch-btn:hover { opacity: 0.92; }
+
+  .features-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px 22px; box-shadow: var(--shadow);
+  }
+  .features-card h3 { margin: 0 0 12px; font-size: 17.5px; }
+  .feat-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px;
+  }
+  .feat-item {
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; font-size: 13px;
+  }
+  .feat-item strong { display: block; color: var(--primary); margin-bottom: 3px; font-size: 13.5px; }
+
+  footer {
+    text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 28px;
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="brand-badge">NEET-UG</span>
+    <h1>Class 12 Biology — Line-by-Line Test Hub (தமிழ் &amp; English)</h1>
+  </div>
+  <button class="pill-btn" onclick="toggleTheme()" id="themeBtn">Dark Mode</button>
+</div>
+
+<div class="container">
+  <div class="hero">
+    <h2>NCERT Class 12 Biology — Exhaustive NEET-UG Test Simulators</h2>
+    <p>100% NCERT 2025–26 line-by-line audited question banks covering every paragraph, diagram label, numerical, exception, Summary, and NCERT Exercise. Practice in Tamil (TNSCERT terminology) or English with real NTA NEET-UG +4 / -1 / 0 exam simulation.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="stat-num">895</div><div class="stat-lbl">Total Very Hard Qs</div></div>
+      <div class="hero-stat"><div class="stat-num">4</div><div class="stat-lbl">Interactive Test Banks</div></div>
+      <div class="hero-stat"><div class="stat-num">100%</div><div class="stat-lbl">NCERT Line Coverage</div></div>
+      <div class="hero-stat"><div class="stat-num">+4 / -1</div><div class="stat-lbl">Real NEET-UG Scoring</div></div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <h3>Select a Chapter Test Simulator</h3>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="filterCards('all', this)">All Tests (4)</button>
+      <button class="tab-btn" onclick="filterCards('ta', this)">தமிழ் / Tamil (3)</button>
+      <button class="tab-btn" onclick="filterCards('en', this)">English (1)</button>
+    </div>
+  </div>
+
+  <div class="cards-grid" id="cardsGrid">
+    <!-- Ch 2 Tamil -->
+    <div class="test-card" data-lang="ta">
+      <div>
+        <div class="card-top">
+          <span class="badge ch">Chapter 2</span>
+          <span class="badge ta">தமிழ் (TNSCERT)</span>
+          <span class="badge qs">220 Questions</span>
+        </div>
+        <h3>மனித இனப்பெருக்கம்</h3>
+        <div class="sub">Human Reproduction (Tamil Edition)</div>
+        <p class="desc">Sections 2.1–2.7, all 12 figures (Fig 2.1–2.12), Menstrual Hygiene box, gametogenesis &amp; ploidy numericals, Summary, and Exercises 1–21.</p>
+        <div class="meta-list">
+          <span class="meta-pill">Random 25 / 50 / 100</span>
+          <span class="meta-pill">Full 220 Qs</span>
+          <span class="meta-pill">Part 1 &amp; Part 2</span>
+        </div>
+      </div>
+      <a class="launch-btn" href="test_human_reproduction_tamil.html">தேர்வைத் தொடங்கு / Start Test →</a>
+    </div>
+
+    <!-- Ch 6 Tamil -->
+    <div class="test-card" data-lang="ta">
+      <div>
+        <div class="card-top">
+          <span class="badge ch">Chapter 6</span>
+          <span class="badge ta">தமிழ் (TNSCERT)</span>
+          <span class="badge qs">225 Questions</span>
+        </div>
+        <h3>பரிணாமம்</h3>
+        <div class="sub">Evolution (Tamil Edition)</div>
+        <p class="desc">Sections 6.1–6.9, all 11 figures (Fig 6.1–6.11), Hardy–Weinberg numericals, geological plant &amp; vertebrate timelines, Summary, and Exercises 1–10.</p>
+        <div class="meta-list">
+          <span class="meta-pill">Random 25 / 50 / 100</span>
+          <span class="meta-pill">Full 225 Qs</span>
+          <span class="meta-pill">Part 1 &amp; Part 2</span>
+        </div>
+      </div>
+      <a class="launch-btn" href="test_evolution_tamil.html">தேர்வைத் தொடங்கு / Start Test →</a>
+    </div>
+
+    <!-- Ch 6 English -->
+    <div class="test-card" data-lang="en">
+      <div>
+        <div class="card-top">
+          <span class="badge ch">Chapter 6</span>
+          <span class="badge en">English (NCERT)</span>
+          <span class="badge qs">225 Questions</span>
+        </div>
+        <h3>Evolution</h3>
+        <div class="sub">Chapter 6: Evolution (English Edition)</div>
+        <p class="desc">Complete 225-question exhaustive line-by-line English NEET-UG bank covering Sections 6.1–6.9, Fig 6.1–6.11, Hardy–Weinberg calculations, Summary, and Exercises 1–10.</p>
+        <div class="meta-list">
+          <span class="meta-pill">Random 25 / 50 / 100</span>
+          <span class="meta-pill">Full 225 Qs</span>
+          <span class="meta-pill">Part 1 &amp; Part 2</span>
+        </div>
+      </div>
+      <a class="launch-btn" href="test_evolution.html">Start English Test →</a>
+    </div>
+
+    <!-- Ch 7 Tamil -->
+    <div class="test-card" data-lang="ta">
+      <div>
+        <div class="card-top">
+          <span class="badge ch">Chapter 7</span>
+          <span class="badge ta">தமிழ் (TNSCERT)</span>
+          <span class="badge qs">225 Questions</span>
+        </div>
+        <h3>மனித நலன் மற்றும் நோய்கள்</h3>
+        <div class="sub">Human Health and Disease (Tamil Edition)</div>
+        <p class="desc">Unit VIII intro, M.S. Swaminathan bio, Sections 7.1–7.5, all 11 figures (Fig 7.1–7.11), immunity, AIDS, cancer, drugs &amp; abuse, Summary, and Exercises 1–17.</p>
+        <div class="meta-list">
+          <span class="meta-pill">Random 25 / 50 / 100</span>
+          <span class="meta-pill">Full 225 Qs</span>
+          <span class="meta-pill">Part 1 &amp; Part 2</span>
+        </div>
+      </div>
+      <a class="launch-btn" href="test_human_health_disease_tamil.html">தேர்வைத் தொடங்கு / Start Test →</a>
+    </div>
+  </div>
+
+  <div class="features-card">
+    <h3>Built-In NEET-UG Simulator Features</h3>
+    <div class="feat-grid">
+      <div class="feat-item"><strong>All NTA Question Formats</strong>Assertion–Reason, Statement I &amp; II, Match the Following, Multi-Statement Counting, Numericals, Chronology, Diagram-Based &amp; Line Traps.</div>
+      <div class="feat-item"><strong>Flexible Test Modes</strong>Random 25 / 50 / 100, Full Chapter (220–225 Qs), Part 1 / Part 2, plus Custom Section &amp; Format filtering.</div>
+      <div class="feat-item"><strong>Exam + Practice Modes</strong>Real NEET +4 / -1 / 0 countdown timer &amp; OMR Palette, or Instant Practice Mode with live NCERT explanations.</div>
+      <div class="feat-item"><strong>Deep Analytics &amp; Retry</strong>Section-wise and format-wise accuracy bars, filtered solution review, Retry Wrong Questions Only, Dark Mode &amp; Print support.</div>
+    </div>
+  </div>
+
+  <footer>
+    NCERT Class 12 Biology • Exhaustive NEET-UG Practice Project • Works 100% client-side in any browser
+  </footer>
+</div>
+
+<script>
+function filterCards(lang, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.test-card').forEach(card => {
+    card.style.display = (lang === 'all' || card.dataset.lang === lang) ? 'flex' : 'none';
+  });
+}
+function toggleTheme() {
+  document.body.classList.toggle('dark');
+  document.getElementById('themeBtn').textContent = document.body.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+}
+</script>
+</body>
+</html>
