@@ -181,6 +181,30 @@
   footer {
     text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 28px;
   }
+
+  /* Mobile-First Responsive Polish */
+  html, body { overflow-x: hidden; }
+  @media (max-width: 640px) {
+    .topbar { padding: 10px 14px; gap: 8px; }
+    .brand h1 { font-size: 14.5px; line-height: 1.25; }
+    .brand-badge { font-size: 11px; padding: 2px 7px; flex-shrink: 0; }
+    .pill-btn { padding: 6px 10px; font-size: 12px; white-space: nowrap; }
+    .container { padding: 14px 12px 32px; }
+    .hero { padding: 18px 16px; border-radius: 14px; margin-bottom: 16px; }
+    .hero h2 { font-size: 19.5px; }
+    .hero p { font-size: 13px; line-height: 1.55; }
+    .hero-stats { grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+    .hero-stat { padding: 9px 8px; }
+    .stat-num { font-size: 20px; }
+    .stat-lbl { font-size: 11px; }
+    .filter-bar h3 { font-size: 16.5px; }
+    .cards-grid { grid-template-columns: 1fr; gap: 14px; }
+    .test-card { padding: 16px; }
+    .test-card h3 { font-size: 17.5px; }
+    .launch-btn { padding: 13px 16px; font-size: 14.5px; border-radius: 10px; }
+    .features-card { padding: 16px; }
+    .feat-grid { grid-template-columns: 1fr; gap: 10px; }
+  }
 </style>
 </head>
 <body>
