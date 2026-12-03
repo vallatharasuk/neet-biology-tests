@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET-UG மின்னூட்டங்களும் மின்புலங்களும் (அத்தியாயம் 1) — முழுமையான NCERT வரி-வரி தேர்வு (180 வினாக்கள்)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface2: #f8fafc;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --primary: #15803d;
+    --primary-dark: #14532d;
+    --primary-soft: #dcfce7;
+    --accent: #d97706;
+    --accent-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --purple: #7c3aed;
+    --purple-soft: #ede9fe;
+    --blue: #2563eb;
+    --blue-soft: #dbeafe;
+    --shadow: 0 4px 16px rgba(15, 23, 42, 0.07);
+    --radius: 12px;
+    --font-display: 'Baloo Thambi 2', 'Noto Sans Tamil', 'Nirmala UI', sans-serif;
+    --font-body: 'Noto Sans Tamil', 'Nirmala UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  body.dark {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+    --primary: #22c55e;
+    --primary-dark: #16a34a;
+    --primary-soft: rgba(34, 197, 94, 0.16);
+    --accent: #f59e0b;
+    --accent-soft: rgba(245, 158, 11, 0.16);
+    --danger: #f87171;
+    --danger-soft: rgba(248, 113, 113, 0.16);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.16);
+    --blue: #60a5fa;
+    --blue-soft: rgba(96, 165, 250, 0.16);
+    --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+  h1, h2, h3, .section-title, .brand-badge, .score-val {
+    font-family: var(--font-display);
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, #14532d 0%, #166534 100%);
+    color: #fff;
+    padding: 12px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-badge {
+    background: #f59e0b; color: #111827; font-weight: 800; font-size: 12.5px;
+    padding: 3px 10px; border-radius: 6px; letter-spacing: 0.4px;
+  }
+  .brand h1 { margin: 0; font-size: 18px; font-weight: 700; }
+  .top-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pill-btn {
+    font-family: var(--font-body);
+    background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.28);
+    padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 12.5px; font-weight: 600;
+    transition: background 0.15s;
+  }
+  .pill-btn:hover { background: rgba(255,255,255,0.25); }
+  .pill-btn.danger { background: #dc2626; border-color: #ef4444; }
+  .pill-btn.danger:hover { background: #b91c1c; }
+  .timer-pill {
+    background: #0f172a; color: #fbbf24; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 15px; font-weight: 700; padding: 5px 12px; border-radius: 8px;
+    border: 1px solid rgba(251,191,36,0.45);
+  }
+  .timer-pill.low { background: #7f1d1d; color: #fecaca; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.65; } }
+
+  .container { max-width: 1220px; margin: 0 auto; padding: 20px 16px 40px; }
+  .hidden { display: none !important; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow);
+    margin-bottom: 18px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #14532d 0%, #15803d 65%, #0f766e 100%);
+    color: #fff; border: none; padding: 24px 28px;
+  }
+  .hero h2 { margin: 0 0 6px; font-size: 25px; font-weight: 800; }
+  .hero p { margin: 0; color: #dcfce7; font-size: 14px; }
+  .stat-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .stat-chip {
+    background: rgba(255,255,255,0.16); padding: 5px 12px; border-radius: 999px;
+    font-size: 12.5px; font-weight: 600;
+  }
+
+  .section-title {
+    font-size: 17px; font-weight: 700; margin: 0 0 12px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .preset-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 12px;
+  }
+  .preset-card {
+    font-family: var(--font-body);
+    background: var(--surface2); border: 1.5px solid var(--border);
+    border-radius: 10px; padding: 15px; cursor: pointer; text-align: left;
+    transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
+    color: var(--text);
+  }
+  .preset-card:hover {
+    transform: translateY(-2px); border-color: var(--primary);
+    box-shadow: 0 6px 16px rgba(21,128,61,0.14);
+  }
+  .preset-tag {
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px;
+    border-radius: 999px; background: var(--primary-soft); color: var(--primary);
+    margin-bottom: 6px;
+  }
+  .preset-tag.amber { background: var(--accent-soft); color: var(--accent); }
+  .preset-tag.purple { background: var(--purple-soft); color: var(--purple); }
+  .preset-card h3 { margin: 2px 0 4px; font-size: 16.5px; }
+  .preset-card .meta { font-size: 12px; color: var(--muted); }
+
+  .controls-row {
+    display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px;
+  }
+  .toggle-group {
+    display: inline-flex; background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 8px; overflow: hidden;
+  }
+  .toggle-btn {
+    font-family: var(--font-body);
+    border: none; background: transparent; color: var(--muted); padding: 8px 14px;
+    font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }
+  .toggle-btn.active { background: var(--primary); color: #fff; }
+  .check-label {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 13px;
+    font-weight: 600; cursor: pointer; color: var(--text);
+  }
+  .chip-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .filter-chip {
+    font-family: var(--font-body);
+    background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+    padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    cursor: pointer; transition: all 0.12s;
+  }
+  .filter-chip.selected { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .btn {
+    font-family: var(--font-body);
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+    padding: 9px 16px; border-radius: 8px; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: all 0.14s;
+  }
+  .btn:hover { border-color: var(--primary); }
+  .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .btn.primary:hover { background: var(--primary-dark); }
+  .btn.purple { background: var(--purple); border-color: var(--purple); color: #fff; }
+  .btn.amber { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+  .exam-layout { display: grid; grid-template-columns: 1fr 295px; gap: 18px; align-items: start; }
+  @media (max-width: 900px) { .exam-layout { grid-template-columns: 1fr; } }
+  .q-header {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px; padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 14px;
+  }
+  .q-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .badge { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
+  .badge.qnum { background: var(--primary); color: #fff; font-size: 12.5px; }
+  .badge.sec { background: var(--blue-soft); color: var(--blue); }
+  .badge.fmt { background: var(--accent-soft); color: var(--accent); }
+  .badge.marks { background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
+
+  .q-text { font-size: 15px; line-height: 1.8; margin-bottom: 16px; white-space: pre-line; }
+  .match-tbl { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 13.5px; }
+  .match-tbl th, .match-tbl td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+  .match-tbl th { background: var(--surface2); font-weight: 700; }
+
+  .options-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .opt-btn {
+    font-family: var(--font-body);
+    display: flex; align-items: flex-start; gap: 12px; width: 100%;
+    text-align: left; background: var(--surface2); border: 1.5px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; cursor: pointer; color: var(--text);
+    font-size: 14px; line-height: 1.6; transition: all 0.12s;
+  }
+  .opt-btn:hover { border-color: var(--primary); }
+  .opt-key {
+    flex: 0 0 26px; height: 26px; border-radius: 50%;
+    background: var(--surface); border: 1.5px solid var(--border);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 12.5px; color: var(--muted);
+  }
+  .opt-btn.selected { border-color: var(--blue); background: var(--blue-soft); }
+  .opt-btn.selected .opt-key { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .opt-btn.correct { border-color: var(--primary); background: var(--primary-soft); }
+  .opt-btn.correct .opt-key { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .opt-btn.wrong { border-color: var(--danger); background: var(--danger-soft); }
+  .opt-btn.wrong .opt-key { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+  .exp-box {
+    background: var(--primary-soft); border-left: 4px solid var(--primary);
+    border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; font-size: 13.5px; line-height: 1.7;
+  }
+  .exp-box.wrong-exp { background: var(--accent-soft); border-left-color: var(--accent); }
+  .q-footer {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    padding-top: 12px; border-top: 1px solid var(--border);
+  }
+
+  .palette-card { position: sticky; top: 72px; }
+  .palette-legend {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+    font-size: 11px; color: var(--muted); margin-bottom: 12px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .dot.ans { background: #16a34a; }
+  .dot.notans { background: #dc2626; }
+  .dot.mark { background: #7c3aed; }
+  .dot.unvis { background: #cbd5e1; }
+  .palette-grid {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+    max-height: 360px; overflow-y: auto; padding-right: 2px;
+  }
+  .pal-btn {
+    border: 1.5px solid var(--border); background: var(--surface2); color: var(--text);
+    border-radius: 7px; padding: 7px 0; font-size: 12.5px; font-weight: 700;
+    cursor: pointer; position: relative;
+  }
+  .pal-btn.current { outline: 2px solid var(--blue); outline-offset: 1px; }
+  .pal-btn.answered { background: #16a34a; border-color: #15803d; color: #fff; }
+  .pal-btn.not-answered { background: #dc2626; border-color: #b91c1c; color: #fff; }
+  .pal-btn.marked { background: #7c3aed; border-color: #6d28d9; color: #fff; }
+  .pal-btn.ans-marked { background: #4f46e5; border-color: #4338ca; color: #fff; }
+  .pal-btn.ans-marked::after {
+    content: ""; position: absolute; right: 3px; bottom: 3px;
+    width: 6px; height: 6px; border-radius: 50%; background: #4ade80;
+  }
+
+  .score-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
+    margin-bottom: 18px;
+  }
+  .score-box {
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px; text-align: center;
+  }
+  .score-val { font-size: 25px; font-weight: 800; line-height: 1.2; }
+  .score-lbl { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 3px; }
+  .analytics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 820px) { .analytics-grid { grid-template-columns: 1fr; } }
+  .bar-row { margin-bottom: 9px; }
+  .bar-top { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 600; margin-bottom: 3px; }
+  .bar-track { height: 8px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--primary); border-radius: 999px; }
+
+  .review-item {
+    border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+    margin-bottom: 12px; background: var(--surface2);
+  }
+  .review-item.rev-correct { border-left: 4px solid var(--primary); }
+  .review-item.rev-wrong { border-left: 4px solid var(--danger); }
+  .review-item.rev-skip { border-left: 4px solid var(--muted); }
+
+  @media print {
+    .topbar, .palette-card, .q-footer, .no-print, .mobile-bottom-bar, .omr-backdrop, .progress-strip { display: none !important; }
+    body { background: #fff; color: #000; }
+    .card, .review-item { box-shadow: none; break-inside: avoid; }
+  }
+
+  /* Thin live progress bar */
+  .progress-strip {
+    height: 4px; width: 100%; background: rgba(21,128,61,0.16);
+    position: sticky; top: 52px; z-index: 45;
+  }
+  .progress-strip-fill {
+    height: 100%; width: 0%; background: linear-gradient(90deg, #16a34a, #f59e0b);
+    transition: width 0.2s ease;
+  }
+
+  /* Mobile Bottom Action Bar & OMR Drawer (hidden on desktop) */
+  .mobile-bottom-bar { display: none; }
+  .omr-backdrop { display: none; }
+  .omr-close-btn { display: none; }
+
+  html, body { overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
+
+  @media (max-width: 900px) {
+    .exam-layout { grid-template-columns: 1fr; gap: 12px; }
+    .palette-card {
+      display: none;
+      position: fixed; left: 0; right: 0; bottom: 0; top: auto;
+      z-index: 120; margin: 0;
+      border-radius: 18px 18px 0 0;
+      max-height: 78vh;
+      overflow-y: auto;
+      box-shadow: 0 -10px 32px rgba(0,0,0,0.35);
+      animation: slideUp 0.2s ease-out;
+    }
+    .palette-card.open { display: block; }
+    .omr-backdrop.open {
+      display: block; position: fixed; inset: 0;
+      background: rgba(15, 23, 42, 0.55); z-index: 110;
+    }
+    .omr-close-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+      border-radius: 8px; padding: 4px 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+
+    .mobile-bottom-bar {
+      display: grid; grid-template-columns: 1fr 1fr 1fr 1.25fr; gap: 6px;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
+      background: var(--surface); border-top: 1.5px solid var(--border);
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      box-shadow: 0 -4px 16px rgba(15,23,42,0.12);
+    }
+    .mobile-bottom-bar .m-btn {
+      font-family: var(--font-body);
+      border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+      border-radius: 9px; padding: 10px 4px; font-size: 12px; font-weight: 700;
+      cursor: pointer; text-align: center; white-space: nowrap;
+    }
+    .mobile-bottom-bar .m-btn.m-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .mobile-bottom-bar .m-btn.m-purple { background: var(--purple-soft); border-color: var(--purple); color: var(--purple); }
+    .mobile-bottom-bar .m-btn.m-omr { background: var(--blue-soft); border-color: var(--blue); color: var(--blue); }
+
+    #examScreen { padding-bottom: 84px; }
+    .q-footer { display: none; }
+  }
+
+  @media (max-width: 640px) {
+    .topbar { padding: 9px 12px; gap: 8px; flex-wrap: nowrap; }
+    .brand { min-width: 0; flex: 1; gap: 7px; }
+    .brand-badge { font-size: 10.5px; padding: 2px 7px; flex-shrink: 0; }
+    .brand h1 {
+      font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .top-actions { gap: 6px; flex-shrink: 0; flex-wrap: nowrap; }
+    .pill-btn { padding: 5px 8px; font-size: 11.5px; }
+    #themeBtn { display: none; }
+    .timer-pill { font-size: 13px; padding: 4px 8px; }
+    .progress-strip { top: 44px; }
+
+    .container { padding: 12px 10px 36px; }
+    .card { padding: 14px 13px; border-radius: 12px; margin-bottom: 12px; }
+    .hero { padding: 16px 14px; }
+    .hero h2 { font-size: 18.5px; line-height: 1.3; }
+    .hero p { font-size: 12.8px; line-height: 1.55; }
+    .stat-strip { gap: 6px; margin-top: 10px; }
+    .stat-chip { font-size: 11px; padding: 4px 9px; }
+
+    .section-title { font-size: 15.5px; }
+    .controls-row { flex-direction: column; align-items: stretch; gap: 10px; }
+    .toggle-group { flex-direction: column; width: 100%; }
+    .toggle-btn { width: 100%; padding: 10px 12px; font-size: 12.5px; text-align: center; }
+
+    .preset-grid { grid-template-columns: 1fr; gap: 10px; }
+    .preset-card { padding: 13px 14px; }
+    .preset-card h3 { font-size: 15.5px; }
+    .filter-chip { padding: 7px 11px; font-size: 12px; }
+
+    .q-header { padding-bottom: 9px; margin-bottom: 10px; }
+    .badge { font-size: 11px; padding: 3px 7px; }
+    .q-text { font-size: 14.5px; line-height: 1.75; margin-bottom: 13px; }
+    .match-tbl { display: block; overflow-x: auto; font-size: 12.5px; }
+    .match-tbl th, .match-tbl td { padding: 6px 8px; }
+
+    .options-list { gap: 9px; }
+    .opt-btn { padding: 12px 12px; font-size: 14px; min-height: 52px; border-radius: 11px; }
+    .opt-key { flex: 0 0 25px; height: 25px; font-size: 12px; }
+
+    .score-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .score-box { padding: 11px 8px; }
+    .score-val { font-size: 20px; }
+    .score-lbl { font-size: 11px; }
+    .review-item { padding: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="brand-badge">NEET-UG தமிழ்</span>
+    <h1>அத்தியாயம் 1 : மின்னூட்டங்களும் மின்புலங்களும் — முழுமையான NCERT வரி-வரி தேர்வு (180 வினாக்கள்)</h1>
+  </div>
+  <div class="top-actions">
+    <span id="timerDisplay" class="timer-pill hidden">00:00</span>
+    <button id="homeBtn" class="pill-btn hidden" onclick="confirmGoHome()">முகப்பு</button>
+    <button id="submitTopBtn" class="pill-btn danger hidden" onclick="submitTest()">சமர்ப்பி</button>
+    <a href="index.html" id="hubLinkBtn" class="pill-btn" style="text-decoration:none;">← Hub</a>
+    <button class="pill-btn" onclick="toggleTheme()" id="themeBtn">இருண்ட பயன்முறை</button>
+  </div>
+</div>
+<div id="progressStrip" class="progress-strip hidden"><div id="progressFill" class="progress-strip-fill"></div></div>
+
+<!-- ==================== முகப்புத் திரை ==================== -->
+<div id="lobbyScreen" class="container">
+  <div class="card hero">
+    <h2>NCERT வகுப்பு 12 இயற்பியல் — அத்தியாயம் 1 : மின்னூட்டங்களும் மின்புலங்களும் (Electric Charges and Fields)</h2>
+    <p>தமிழ்நாடு பாடநூல் (TNSCERT) கலைச்சொற்களுடன் இயற்பியல் அத்தியாயம் 1-இன் அனைத்துப் பிரிவுகள் (1.1–1.14), NCERT எடுத்துக்காட்டுகள் (1.1–1.12), பயிற்சிகள் (1.1–1.23) மற்றும் 114 கணக்கீடுகள் உள்ளடக்கிய 180 மிகக் கடினமான NEET-UG வினாக்கள்.</p>
+    <div class="stat-strip">
+      <span class="stat-chip">180 முழுமையான NCERT வரி-வரி வினாக்கள்</span>
+      <span class="stat-chip">100% பாடப் பகுதி + அனைத்துப் படங்கள் + பயிற்சிகள்</span>
+      <span class="stat-chip">NEET மதிப்பெண்: +4 / -1 / 0</span>
+      <span class="stat-chip">முழுப் பாடம் (1.1 – 1.14)</span>
+      <span class="stat-chip">இணையமில்லாமல் இயங்கும் HTML</span>
+    </div>
+  </div>
+
+  <!-- தேர்வு முறை -->
+  <div class="card">
+    <div class="section-title">1. தேர்வு முறை மற்றும் விருப்பங்களைத் தேர்ந்தெடுக்கவும்</div>
+    <div class="controls-row">
+      <div class="toggle-group">
+        <button id="modeExamBtn" class="toggle-btn active" onclick="setMode('exam')">NEET தேர்வு முறை (+4 / -1, நேரம், OMR)</button>
+        <button id="modePracticeBtn" class="toggle-btn" onclick="setMode('practice')">உடனடிப் பயிற்சி முறை (நேரடி விடை &amp; விளக்கம்)</button>
+      </div>
+      <label class="check-label"><input type="checkbox" id="shuffleOptsChk" checked> A/B/C/D விருப்பங்களைக் கலக்குக</label>
+      <label class="check-label"><input type="checkbox" id="shuffleQsChk" checked> வினா வரிசையைக் கலக்குக</label>
+    </div>
+  </div>
+
+  <!-- விரைவுத் தேர்வுகள் -->
+  <div class="card">
+    <div class="section-title">2. விரைவுத் தொடக்கம் — சீரற்ற (Random) &amp; பகுதி வாரியான தேர்வுகள்</div>
+    <div class="preset-grid">
+      <button class="preset-card" onclick="startPreset('random', 25)">
+        <span class="preset-tag">சீரற்ற தேர்வு</span>
+        <h3>சீரற்ற 25 வினாக்கள் (Random 25)</h3>
+        <div class="meta">100 மதிப்பெண் • 25 நிமிடம் • 1.1 – 1.14 அனைத்துப் பிரிவுகளும்</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('random', 50)">
+        <span class="preset-tag">சீரற்ற தேர்வு</span>
+        <h3>சீரற்ற 50 வினாக்கள் (Random 50)</h3>
+        <div class="meta">200 மதிப்பெண் • 50 நிமிடம் • NEET உயிரியல் பிரிவு அளவு</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('random', 100)">
+        <span class="preset-tag amber">மெகா தேர்வு</span>
+        <h3>சீரற்ற 100 வினாக்கள் (Random 100)</h3>
+        <div class="meta">400 மதிப்பெண் • 100 நிமிடம் • முழுமையான ஆழ்பயிற்சி</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('all', ALL_QUESTIONS.length)">
+        <span class="preset-tag purple">முழு அத்தியாயம் (100%)</span>
+        <h3>முழுப் பாடம் (அனைத்து 180 வினாக்கள்)</h3>
+        <div class="meta">720 மதிப்பெண் • 180 நிமிடம் • ஒரு வரியும் விடுபடாமல்</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('part1', 0)">
+        <span class="preset-tag amber">பகுதி 1</span>
+        <h3>பகுதி 1 : வினா 1–90 (பிரிவு 1.1–1.8)</h3>
+        <div class="meta">மின்னூட்டம், கூலும் விதி, மேற்பொருந்துதல், மின்புலம் & விசைக்கோடுகள்</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('part2', 0)">
+        <span class="preset-tag amber">பகுதி 2</span>
+        <h3>பகுதி 2 : வினா 91–180 (பிரிவு 1.9–1.14)</h3>
+        <div class="meta">மின்பாயம், மின் இருமுனை, தொடர் பரவல், காஸ் விதி & பயன்பாடுகள்</div>
+      </button>
+    </div>
+  </div>
+
+  <!-- தனிப்பயன் தேர்வு -->
+  <div class="card">
+    <div class="section-title">3. தலைப்பு மற்றும் வினா வடிவம் சார்ந்த தனிப்பயன் தேர்வு</div>
+    <div style="font-size:13px; color:var(--muted); margin-bottom:8px; font-weight:600;">NCERT பிரிவைத் தேர்ந்தெடுக்கவும் (எதுவும் தேர்வு செய்யாவிட்டால் முழுப் பாடம்):</div>
+    <div id="secChips" class="chip-wrap"></div>
+
+    <div style="font-size:13px; color:var(--muted); margin-bottom:8px; font-weight:600;">NEET வினா வடிவத்தைத் தேர்ந்தெடுக்கவும் (எதுவும் தேர்வு செய்யாவிட்டால் அனைத்து வடிவங்களும்):</div>
+    <div id="fmtChips" class="chip-wrap"></div>
+
+    <div class="controls-row" style="margin-top:12px; margin-bottom:0;">
+      <span id="customMatchCount" style="font-size:13.5px; font-weight:700; color:var(--primary);">பொருந்தும் வினாக்கள்: 180</span>
+      <button class="btn primary" onclick="startCustomTest()">தேர்ந்தெடுத்த வினாக்களில் தேர்வைத் தொடங்கு</button>
+      <button class="btn" onclick="clearCustomFilters()">வடிகட்டிகளை நீக்கு</button>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== தேர்வுத் திரை ==================== -->
+<div id="examScreen" class="container hidden">
+  <div class="exam-layout">
+    <div class="card">
+      <div class="q-header">
+        <div class="q-badges">
+          <span id="qNumBadge" class="badge qnum">வினா 1 / 25</span>
+          <span id="qSecBadge" class="badge sec"></span>
+          <span id="qFmtBadge" class="badge fmt"></span>
+        </div>
+        <span class="badge marks">+4 / -1</span>
+      </div>
+
+      <div id="qText" class="q-text"></div>
+      <div id="optionsList" class="options-list"></div>
+      <div id="practiceExp" class="exp-box hidden"></div>
+
+      <div class="q-footer">
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn" onclick="prevQuestion()">← முந்தையது</button>
+          <button class="btn" onclick="clearResponse()">அழி</button>
+          <button class="btn purple" onclick="markAndNext()">மறுபரிசீலனைக் குறியிட்டு அடுத்து</button>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn primary" onclick="nextQuestion()">சேமித்து அடுத்து →</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="omrBackdrop" class="omr-backdrop" onclick="toggleOmrDrawer(false)"></div>
+    <div id="paletteCard" class="card palette-card">
+      <div class="section-title" style="justify-content:space-between;">
+        <span>OMR வினாப் பலகை</span>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="omrSummary" style="font-size:12px; color:var(--muted);">0 / 25</span>
+          <button class="omr-close-btn" onclick="toggleOmrDrawer(false)">✕ மூடு</button>
+        </div>
+      </div>
+      <div class="palette-legend">
+        <div class="leg-item"><span class="dot ans"></span> விடையளித்தது</div>
+        <div class="leg-item"><span class="dot notans"></span> விடையளிக்காதது</div>
+        <div class="leg-item"><span class="dot mark"></span> மறுபரிசீலனை</div>
+        <div class="leg-item"><span class="dot unvis"></span> பார்க்காதது</div>
+      </div>
+      <div id="paletteGrid" class="palette-grid"></div>
+      <button class="btn danger" style="width:100%; margin-top:14px;" onclick="submitTest()">தேர்வை முடித்துச் சமர்ப்பி</button>
+      <div style="font-size:11px; color:var(--muted); margin-top:8px; text-align:center;">
+        குறுக்குவழி: A–D / 1–4 தேர்வு • ← / → நகர்வு • M குறியீடு
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Mobile Bottom Action Bar -->
+  <div class="mobile-bottom-bar">
+    <button class="m-btn" onclick="prevQuestion()">← முன்பு</button>
+    <button class="m-btn m-purple" id="mMarkBtn" onclick="markAndNext()">★ குறி</button>
+    <button class="m-btn m-omr" id="mOmrBtn" onclick="toggleOmrDrawer(true)">OMR</button>
+    <button class="m-btn m-primary" onclick="nextQuestion()">அடுத்து →</button>
+  </div>
+</div>
+
+<!-- ==================== மதிப்பெண் & பகுப்பாய்வுத் திரை ==================== -->
+<div id="resultScreen" class="container hidden">
+  <div class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+      <div>
+        <h2 style="margin:0;" id="resultTitle">NEET-UG மதிப்பெண் அட்டை</h2>
+        <div style="font-size:13px; color:var(--muted);" id="resultSubtitle"></div>
+      </div>
+      <div class="no-print" style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn amber" id="retryWrongBtn" onclick="retryWrongOnly()">தவறான வினாக்களை மட்டும் மீண்டும் எழுது</button>
+        <button class="btn" onclick="window.print()">அச்சிடு (Print)</button>
+        <button class="btn primary" onclick="goHome()">புதிய தேர்வு</button>
+      </div>
+    </div>
+
+    <div class="score-grid">
+      <div class="score-box"><div class="score-val" id="resScore" style="color:var(--primary);">0</div><div class="score-lbl" id="resMax">NEET மதிப்பெண்</div></div>
+      <div class="score-box"><div class="score-val" id="resAccuracy" style="color:var(--blue);">0%</div><div class="score-lbl">துல்லியம் (Accuracy)</div></div>
+      <div class="score-box"><div class="score-val" id="resCorrect" style="color:#16a34a;">0</div><div class="score-lbl">சரி (+4)</div></div>
+      <div class="score-box"><div class="score-val" id="resWrong" style="color:#dc2626;">0</div><div class="score-lbl">தவறு (-1)</div></div>
+      <div class="score-box"><div class="score-val" id="resSkip" style="color:var(--muted);">0</div><div class="score-lbl">தவிர்த்தவை (0)</div></div>
+      <div class="score-box"><div class="score-val" id="resTime" style="color:var(--accent);">0:00</div><div class="score-lbl">எடுத்துக்கொண்ட நேரம்</div></div>
+    </div>
+
+    <div class="analytics-grid">
+      <div>
+        <div class="section-title">பிரிவு வாரியான துல்லியம் (1.1 – 1.14)</div>
+        <div id="secAnalytics"></div>
+      </div>
+      <div>
+        <div class="section-title">வினா வடிவம் வாரியான துல்லியம்</div>
+        <div id="fmtAnalytics"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+      <div class="section-title" style="margin:0;">விரிவான NCERT விடை &amp; விளக்கப் பார்வை</div>
+      <div class="chip-wrap no-print" style="margin:0;">
+        <button class="filter-chip selected" onclick="filterReview('all', this)">அனைத்தும்</button>
+        <button class="filter-chip" onclick="filterReview('wrong', this)">தவறானவை மட்டும்</button>
+        <button class="filter-chip" onclick="filterReview('skip', this)">தவிர்த்தவை</button>
+        <button class="filter-chip" onclick="filterReview('correct', this)">சரியானவை</button>
+        <button class="filter-chip" onclick="filterReview('marked', this)">மறுபரிசீலனை</button>
+      </div>
+    </div>
+    <div id="reviewList"></div>
+  </div>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"id": 1, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "ஒரு கம்பளித் துணியுடன் தேய்க்கப்பட்ட பாலித்தீன் துண்டு 3.2 × 10⁻⁷ C எதிர் மின்னூட்டத்தைப் பெறுகிறது. கம்பளியிலிருந்து பாலித்தீனுக்கு மாற்றப்பட்ட எலக்ட்ரான்களின் எண்ணிக்கை மற்றும் நிறை மாற்றம் (mₑ = 9.1 × 10⁻³¹ kg) ஆகியவற்றைக் கணக்கிடுக.", "opts": ["2 × 10¹³ எலக்ட்ரான்கள்; 1.82 × 10⁻¹⁷ kg கம்பளியிலிருந்து பாலித்தீனுக்கு", "2 × 10¹² எலக்ட்ரான்கள்; 1.82 × 10⁻¹⁸ kg கம்பளியிலிருந்து பாலித்தீனுக்கு", "5 × 10¹¹ எலக்ட்ரான்கள்; 4.55 × 10⁻¹⁹ kg கம்பளியிலிருந்து பாலித்தீனுக்கு", "2 × 10¹² எலக்ட்ரான்கள்; 1.82 × 10⁻¹⁸ kg பாலித்தீனிலிருந்து கம்பளிக்கு"], "ans": 1, "exp": "q = ne ⇒ n = (3.2 × 10⁻⁷) / (1.6 × 10⁻¹⁹) = 2 × 10¹². பாலித்தீன் எதிர் மின்னூட்டம் பெறுவதால் எலக்ட்ரான்கள் கம்பளியிலிருந்து பாலித்தீனுக்குச் செல்கின்றன. நிறை மாற்றம் Δm = n·mₑ = (2 × 10¹²)(9.1 × 10⁻³¹) = 1.82 × 10⁻¹⁸ kg (கம்பளியிலிருந்து பாலித்தீனுக்கு)."}, {"id": 2, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> மின்னூட்டம் என்பது சுழற்சிக்கு (rotation) உட்படாத ஸ்கேலர் அளவாக இருப்பதோடு, சார்பு இயக்கத்தில் உள்ள குறிப்பாயங்களிலும் (frames of reference in relative motion) மாறிலியாகும்.<br><b>காரணம் (R):</b> அனைத்து ஸ்கேலர் இயற்பியல் அளவுகளும் சார்பு இயக்கத்தில் உள்ள குறிப்பாயங்களில் மாறாமல் இருக்கும்.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 2, "exp": "NCERT 'Points to Ponder' (புள்ளி 6): மின்னூட்டம் சுழற்சி மற்றும் சார்பு இயக்கக் குறிப்பாயங்களில் மாறிலி (invariant). ஆனால் இயக்க ஆற்றல் போன்ற ஸ்கேலர் அளவுகள் சார்பு இயக்கக் குறிப்பாயங்களில் மாறுபடும். எனவே (A) சரி, (R) தவறு."}, {"id": 3, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "ஒரு பொருளிலிருந்து ஒவ்வொரு வினாடியும் 10⁹ எலக்ட்ரான்கள் மற்றொரு பொருளுக்கு இடம்பெயர்கின்றன எனில், மற்றொரு பொருளில் 1 C மொத்த மின்னூட்டம் சேரத் தேவையான காலம் தோராயமாக எவ்வளவு? (NCERT எடுத்துக்காட்டு 1.1)", "opts": ["3.15 × 10⁷ வினாடிகள்", "198 ஆண்டுகள்", "19.8 ஆண்டுகள்", "6.25 × 10¹⁰ ஆண்டுகள்"], "ans": 1, "exp": "1 வினாடியில் இடம்பெயரும் மின்னூட்டம் = 10⁹ × 1.6 × 10⁻¹⁹ = 1.6 × 10⁻¹⁰ C/s. 1 C சேர ஆகும் காலம் t = 1 / (1.6 × 10⁻¹⁰) = 6.25 × 10⁹ s = 6.25 × 10⁹ / (365 × 24 × 3600) ≈ 198 ஆண்டுகள்."}, {"id": 4, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "250 g நிறையுள்ள ஒரு கோப்பை தூய நீரில் (H₂O) உள்ள மொத்த நேர் மின்னூட்டத்தின் அளவு என்ன? (மோலார் நிறை = 18 g mol⁻¹, Nₐ = 6.02 × 10²³ mol⁻¹)", "opts": ["1.34 × 10⁶ C", "1.34 × 10⁷ C", "6.70 × 10⁶ C", "2.68 × 10⁷ C"], "ans": 1, "exp": "மூலக்கூறுகளின் எண்ணிக்கை N = (250/18) × 6.02 × 10²³. ஒவ்வொரு H₂O மூலக்கூறிலும் 10 புரோட்டான்கள் உள்ளன. மொத்த நேர் மின்னூட்டம் Q = N × 10 × 1.6 × 10⁻¹⁹ = (250/18) × 6.02 × 10²³ × 1.6 × 10⁻¹⁸ ≈ 1.34 × 10⁷ C (NCERT எடுத்துக்காட்டு 1.2)."}, {"id": 5, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "பல கூற்றுகள்", "q": "மின்னூட்டத்தின் அடிப்படைப் பண்புகள் குறித்து பின்வரும் கூற்றுகளைக் கருதுக:<br>I. ஒரு தனிமைப்படுத்தப்பட்ட அமைப்பில் மின்னூட்டம் சுமக்கும் துகள்களை உருவாக்கவோ அழிக்கவோ முடியாது.<br>II. ஒரு நியூட்ரான் சிதைந்து ஒரு புரோட்டான் மற்றும் ஒரு எலக்ட்ரானாக மாறும்போது நிகர மின்னூட்டம் பூச்சியமாகவே இருக்கும்.<br>III. மின்னூட்டத்தின் குவாண்டமாக்கல் முதன்முதலில் மில்லிகன் என்பவரால் மின்னாற்பகுப்பு விதிகள் மூலம் பரிந்துரைக்கப்பட்டது.<br>IV. 1 µC மின்னூட்டத்தில் தோராயமாக 6.25 × 10¹² அடிப்படை மின்னூட்டங்கள் (e) உள்ளன.<br>சரியான கூற்றுகள் எவை?", "opts": ["I, II மற்றும் IV மட்டும்", "I மற்றும் II மட்டும்", "II, III மற்றும் IV மட்டும்", "II மற்றும் IV மட்டும்"], "ans": 3, "exp": "கூற்று I தவறு: மின்னூட்டம் சுமக்கும் துகள்கள் (எ.கா. e⁻, p⁺) உருவாக்கப்படலாம் அல்லது அழிக்கப்படலாம்; ஆனால் நிகர மின்னூட்டம் மட்டுமே மாறாது. கூற்று III தவறு: குவாண்டமாக்கல் முதலில் ஃபாரடேயின் மின்னாற்பகுப்பு விதிகளால் பரிந்துரைக்கப்பட்டது, மில்லிகனால் 1912-இல் சோதனை மூலம் நிரூபிக்கப்பட்டது. II மற்றும் IV சரி."}, {"id": 6, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள வரலாற்று/சோதனை நிகழ்வுகளை பட்டியல் II-இல் உள்ள அறிவியலாளர்களுடன் பொருத்துக:<br><table class='match-tbl'><tr><th>பட்டியல் I</th><th>பட்டியல் II</th></tr><tr><td>A. ஆம்பர் தேய்க்கப்படும்போது இலேசான பொருள்களைக் கவர்வது (கி.மு. 600)</td><td>1. ராபர்ட் மில்லிகன் (1912)</td></tr><tr><td>B. நேர் மற்றும் எதிர் மின்னூட்டம் எனப் பெயரிட்டவர்</td><td>2. மைக்கேல் ஃபாரடே</td></tr><tr><td>C. மின்னாற்பகுப்பு விதிகள் மூலம் குவாண்டமாக்கலைப் பரிந்துரைத்தவர்</td><td>3. மைலட்டஸின் தேல்ஸ்</td></tr><tr><td>D. மின்னூட்டக் குவாண்டமாக்கலைச் சோதனை மூலம் நிரூபித்தவர்</td><td>4. பெஞ்சமின் பிராங்க்ளின்</td></tr></table>", "opts": ["A-3, B-2, C-4, D-1", "A-3, B-4, C-2, D-1", "A-2, B-4, C-3, D-1", "A-4, B-3, C-1, D-2"], "ans": 1, "exp": "தேல்ஸ் (கி.மு. 600) – ஆம்பர் ஈர்ப்பு; பெஞ்சமின் பிராங்க்ளின் – நேர்/எதிர் பெயரிடல்; ஃபாரடே – மின்னாற்பகுப்பு விதிகள்; மில்லிகன் (1912) – எண்ணெய்த்துளி சோதனை மூலம் குவாண்டமாக்கல் நிரூபணம்."}, {"id": 7, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "தவறான கூற்று", "q": "உராய்வு மின்னியல் (Frictional electricity) மற்றும் மின்னூட்ட முனைவுத்தன்மை குறித்துப் பின்வரும் கூற்றுகளில் தவறானது எது?", "opts": ["பட்டுத் துணியுடன் தேய்க்கப்பட்ட கண்ணாடித் தண்டு, பூனைத் தோலுடன் தேய்க்கப்பட்ட நெகிழித் தண்டைக் கவர்கிறது.", "பட்டுத் துணியுடன் தேய்க்கப்பட்ட கண்ணாடித் தண்டு, பூனைத் தோலை (cat's fur) விலக்குகிறது.", "பூனைத் தோலுடன் தேய்க்கப்பட்ட நெகிழித் தண்டு, கண்ணாடித் தண்டுடன் தேய்க்கப்பட்ட பட்டுத் துணியைக் கவர்கிறது.", "கண்ணாடித் தண்டையும் அதனுடன் தேய்க்கப்பட்ட பட்டுத் துணியையும் மீண்டும் தொட்டுவைத்தால் அவற்றின் மின்னூட்ட விளைவுகள் சமன் செய்யப்படுகின்றன."], "ans": 2, "exp": "மரபின்படி கண்ணாடித் தண்டு (+), பூனைத் தோல் (+), பட்டுத் துணி (–), நெகிழித் தண்டு (–). நெகிழித் தண்டும் (–) பட்டுத் துணியும் (–) ஒரே வகை மின்னூட்டம் கொண்டவை; எனவே அவை ஒன்றையொன்று விலக்கும், கவர மாட்டா."}, {"id": 8, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "NCERT நுணுக்கம்", "q": "நேர் மின்னூட்டம் பெற்ற ஒரு கண்ணாடித் தண்டை, ஏற்கனவே எதிர் மின்னூட்டம் பெற்றுத் தங்க இலைகள் விரிந்துள்ள தங்க இலை நிலைமின்காட்டியின் (gold-leaf electroscope) உலோகக் குமிழ் அருகே (தொடாமல்) கொண்டு வரும்போது, இலைகளின் விரிவு என்னவாகும்?", "opts": ["எந்த மாற்றமும் அடையாது", "உடனடியாக அதிகபட்ச விரிவை அடையும்", "மேலும் அதிகரிக்கும்", "முதலில் குறையும்; தண்டு மிக அருகில் வந்தால் பூச்சியமாகிப் பின் மீண்டும் விரியக்கூடும்"], "ans": 3, "exp": "எதிர் மின்னூட்டம் உள்ள இலைகளிலிருந்து எலக்ட்ரான்கள் நேர் மின்னூட்டத் தண்டால் கவரப்பட்டு மேல் குமிழுக்குச் செல்லும். இதனால் இலைகளில் எதிர் மின்னூட்டம் குறைந்து விரிவு குறையும். தண்டு மிக அருகே வந்தால் இலைகளில் நேர் மின்னூட்டம் தூண்டப்பட்டு மீண்டும் விரியலாம்."}, {"id": 9, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> மின்னூட்ட அழிவின்மை என்பது மின்னூட்டத்தின் ஸ்கேலர் தன்மையிலிருந்து நேரடியாகக் கிடைக்கும் ஒரு விளைவாகும்.<br><b>கூற்று II:</b> ஒரு இயற்பியல் அளவு ஸ்கேலராக இருந்தாலும் அழிவின்மை விதிக்கு உட்படாமல் இருக்கலாம், மேலும் ஒரு வெக்டர் அளவு அழிவின்மை விதிக்கு உட்படலாம்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "NCERT 'Points to Ponder' (புள்ளி 7): மின்னூட்ட அழிவின்மை என்பது அதன் ஸ்கேலர் தன்மையிலிருந்து முற்றிலும் சுயாதீனமான (independent) பண்பு. மீட்சியற்ற மோதலில் இயக்க ஆற்றல் ஸ்கேலராக இருந்தும் மாறாது; தனிமைப்படுத்தப்பட்ட அமைப்பின் கோண உந்தம் வெக்டராக இருந்தும் அழிவின்மைக்கு உட்படும். எனவே கூற்று I தவறு, கூற்று II சரி."}, {"id": 10, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "1 cm பக்க அளவு கொண்ட ஒரு கனசதுர செம்புத் துண்டில் (அடர்த்தி = 8.96 g/cm³, அணு நிறை = 63.5 g/mol, அணு எண் Z = 29) உள்ள மொத்த எலக்ட்ரான்களின் எண்ணிக்கை தோராயமாக எவ்வளவு? (NCERT எடுத்துக்காட்டு 1.1 குறிப்பு)", "opts": ["2.5 × 10²²", "2.5 × 10²⁴", "8.5 × 10²²", "6.0 × 10²³"], "ans": 1, "exp": "1 cm³ செம்பின் நிறை = 8.96 g. அணுக்களின் எண்ணிக்கை = (8.96 / 63.5) × 6.023 × 10²³ ≈ 8.5 × 10²². ஒரு செம்பு அணுவில் 29 எலக்ட்ரான்கள் உள்ளதால் மொத்த எலக்ட்ரான்கள் = 29 × 8.5 × 10²² ≈ 2.46 × 10²⁴ ≈ 2.5 × 10²⁴."}, {"id": 11, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "பின்வரும் மின்னூட்ட மதிப்புகளில் ஒரு தனித்த பொருளில் இயல்பாக இருக்க <b>முடியாத</b> மின்னூட்டம் எது?", "opts": ["4.8 × 10⁻¹⁹ C", "1.6 × 10⁻¹⁸ C", "2.4 × 10⁻¹⁹ C", "8.0 × 10⁻¹⁹ C"], "ans": 2, "exp": "மின்னூட்டக் குவாண்டமாக்கலின்படி q = ne, இங்கு n ஒரு முழு எண். 2.4 × 10⁻¹⁹ / 1.6 × 10⁻¹⁹ = 1.5 (முழு எண் அல்ல). மற்றவை n = 3, 5, 10 என முழு எண்கள்."}, {"id": 12, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "NCERT நுணுக்கம்", "q": "ஒரு உலோகக் கரண்டியைக் கையால் பிடித்துப் பட்டுத் துணியுடன் தேய்க்கும்போது அது மின்னூட்டம் பெற்றதாகத் தெரிவதில்லை; ஆனால் மரக் கைப்பிடி பொருத்தப்பட்ட உலோகத் தண்டின் உலோகப் பகுதியைத் தொடாமல் தேய்த்தால் அது மின்னூட்டம் பெறுகிறது. இதற்குக் காரணம் என்ன?", "opts": ["மரக் கைப்பிடி உலோகத்திற்குக் கூடுதல் எலக்ட்ரான்களை அளிக்கிறது", "உலோகங்களில் கட்டற்ற எலக்ட்ரான்கள் இல்லை", "கையால் பிடிக்கும்போது உலோகத்தில் உருவாகும் மின்னூட்டம் கடத்தியான மனித உடல் வழியே புவிக்குச் சென்றுவிடும்", "பட்டுத் துணி உலோகங்களுடன் உராய்வு மின்சாரத்தை உருவாக்காது"], "ans": 2, "exp": "NCERT பிரிவு 1.3: உலோகங்களும் மனித உடலும் மின்கடத்திகள் என்பதால் கையால் பிடித்த உலோகக் கரண்டியின் மின்னூட்டம் உடல் வழியே புவிக்குக் கசிந்துவிடும். மின்காப்பான மரக் கைப்பிடி இதனைத் தடுக்கிறது."}, {"id": 13, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> பேரளவு (macroscopic) நிலைமின்னியல் கணக்கீடுகளில் மின்னூட்டத்தின் குவாண்டமாக்கலைப் புறக்கணித்து, மின்னூட்டம் தொடர்ச்சியானது எனக் கருதலாம்.<br><b>காரணம் (R):</b> 1 µC அளவுள்ள பேரளவு மின்னூட்டத்தில் சுமார் 10¹³ மடங்கு அடிப்படை மின்னூட்டங்கள் (e) அடங்கியுள்ளதால், ஒரு e அளவு மாற்றம் தொடர்ச்சித் தன்மையைப் பாதிப்பதில்லை.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 0, "exp": "NCERT பிரிவு 1.4.3: 1 µC / 1.6 × 10⁻¹⁹ C ≈ 6.25 × 10¹² ≈ 10¹³ என்பதால் பேரளவில் மின்னூட்டத்தின் துகள் தன்மை புலப்படாமல் தொடர்ச்சியானதாகத் தோன்றும்."}, {"id": 14, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "மின்நடுநிலையான ஒரு தனிமைப்படுத்தப்பட்ட தாமிரக் கோளத்திலிருந்து 10¹⁴ எலக்ட்ரான்கள் நீக்கப்படுகின்றன. கோளத்தின் இறுதி மின்னூட்டம் மற்றும் அதன் நிறையில் ஏற்படும் மாற்றம் ஆகியவை முறையே:", "opts": ["–16 µC; நிறை 9.1 × 10⁻¹⁷ kg அதிகரிக்கும்", "+16 µC; நிறை 9.1 × 10⁻¹⁷ kg குறையும்", "+1.6 µC; நிறை 9.1 × 10⁻¹⁸ kg குறையும்", "+16 µC; நிறை 9.1 × 10⁻¹⁷ kg அதிகரிக்கும்"], "ans": 1, "exp": "எலக்ட்ரான்கள் நீக்கப்படுவதால் கோளம் நேர் மின்னூட்டம் பெறும்: q = +ne = +(10¹⁴)(1.6 × 10⁻¹⁹) = +1.6 × 10⁻⁵ C = +16 µC. எலக்ட்ரான்கள் வெளியேறுவதால் நிறை குறையும்: Δm = 10¹⁴ × 9.1 × 10⁻³¹ = 9.1 × 10⁻¹⁷ kg."}, {"id": 15, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "NCERT நுணுக்கம்", "q": "ஒரு கடத்திக்குச் சிறிது மின்னூட்டம் அளிக்கப்படும்போது அது அதன் முழுப் பரப்பிலும் உடனடியாகப் பரவுகிறது; ஆனால் ஒரு மின்காப்பானுக்கு (insulator) அளிக்கப்படும் மின்னூட்டம் அதே இடத்தில் தங்கிவிடுகிறது. மேலும், மின்பகுளிகளில் (electrolytes) மின்னோட்டத்திற்குக் காரணமான நகரும் மின்னூட்டங்கள் எவை?", "opts": ["கட்டற்ற எலக்ட்ரான்கள் மட்டும்", "புரோட்டான்கள் மற்றும் எலக்ட்ரான்கள்", "நேர் அயனிகள் மட்டும்", "நேர் மற்றும் எதிர் அயனிகள் இரண்டும்"], "ans": 3, "exp": "NCERT தொகுப்புரை (Summary 3): உலோகங்களில் நகரும் மின்னூட்டங்கள் எலக்ட்ரான்கள்; மின்பகுளிகளில் (electrolytes) நேர் மற்றும் எதிர் அயனிகள் இரண்டுமே நகரும் மின்னூட்டங்களாகும்."}, {"id": 16, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "பல கூற்றுகள்", "q": "தூண்டல் மூலம் மின்னூட்டமளித்தல் (Charging by induction) தொடர்பான பின்வரும் கூற்றுகளைக் கருதுக:<br>I. மின்காப்புத் தாங்கிகளில் தொட்டுக்கொண்டிருக்கும் இரு மின்நடுநிலை உலோகக் கோளங்கள் A மற்றும் B-இன் அருகே நேர் மின்னூட்டத் தண்டை A-பக்கத்தில் கொண்டு வந்து, பின்னர் கோளங்களைப் பிரித்து, தண்டை அகற்றினால் A எதிர் மின்னூட்டமும் B நேர் மின்னூட்டமும் பெறும்.<br>II. தண்டை அகற்றிய பிறகே கோளங்களைப் பிரித்தால் இரண்டும் மின்நடுநிலையாகவே இருக்கும்.<br>III. தூண்டல் முறையில் மின்னூட்டம் தூண்டும் தண்டு தனது மின்னூட்டத்தின் ஒரு பகுதியை இழக்கிறது.<br>IV. ஒரு மின்னூட்டம் பெற்ற பொருள் மின்நடுநிலையான மின்காப்பானையும் தூண்டல்/முனைவாக்கம் மூலம் கவர முடியும்.<br>சரியான கூற்றுகள் எவை?", "opts": ["I, II மற்றும் IV மட்டும்", "I, II மற்றும் III மட்டும்", "II, III மற்றும் IV மட்டும்", "I மற்றும் IV மட்டும்"], "ans": 0, "exp": "தூண்டல் முறையில் மின்னூட்டம் தூண்டும் பொருள் (தண்டு) தனது மின்னூட்டத்தை இழப்பதில்லை (கூற்று III தவறு). I, II மற்றும் IV அனைத்தும் சரியானவை."}, {"id": 17, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "ஒரு பொருளில் n₁ எலக்ட்ரான்களும் n₂ புரோட்டான்களும் உள்ளன. அதில் மேலும் 5 × 10¹² எலக்ட்ரான்கள் சேர்க்கப்பட்ட பின் அதன் மொத்த மின்னூட்டம் –2.4 µC எனில், ஆரம்பத்தில் (n₂ – n₁)-இன் மதிப்பு என்ன?", "opts": ["–2.0 × 10¹³", "+1.0 × 10¹³", "–1.5 × 10¹³", "–1.0 × 10¹³"], "ans": 3, "exp": "இறுதி மின்னூட்டம் q = (n₂ – n₁ – 5 × 10¹²)e = –2.4 × 10⁻⁶ C. ⇒ n₂ – n₁ – 5 × 10¹² = (–2.4 × 10⁻⁶)/(1.6 × 10⁻¹⁹) = –1.5 × 10¹³. ⇒ n₂ – n₁ = –1.5 × 10¹³ + 0.5 × 10¹³ = –1.0 × 10¹³."}, {"id": 18, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> மின்னூட்டத்தின் குவாண்டமாக்கல் இயற்கையின் அடிப்படை விதியாகும்; இதைப் போலவே நிறைக்கும் (mass) குவாண்டமாக்கல் விதி நிறுவப்பட்டுள்ளது.<br><b>கூற்று II:</b> நிறையும் மின்னூட்டமும் ஸ்கேலர் அளவுகள் என்றாலும், நிறை எப்போதும் நேர் மதிப்புடையது; ஆனால் மின்னூட்டம் நேர் அல்லது எதிர் மதிப்புடையதாக இருக்கலாம்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "NCERT 'Points to Ponder' (புள்ளி 8) மற்றும் பிரிவு 1.4.1: மின்னூட்டக் குவாண்டமாக்கலுக்கு இணையான நிறை குவாண்டமாக்கல் விதி எதுவும் இயற்கையில் இல்லை. எனவே கூற்று I தவறு, கூற்று II சரி."}, {"id": 19, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "ஒத்த அளவுடைய மூன்று உலோகக் கோளங்கள் A, B மற்றும் C முறையே +12 µC, –4 µC மற்றும் 0 மின்னூட்டங்களைக் கொண்டுள்ளன. முதலில் C-ஐ A-உடனும், பின்னர் பிரித்து B-உடனும் தொட்டுப் பிரித்தால், A, B, C-இன் இறுதி மின்னூட்டங்கள் முறையே:", "opts": ["+4 µC, +1 µC, +3 µC", "+4 µC, +4 µC, +4 µC", "+6 µC, +1 µC, +1 µC", "+6 µC, –2 µC, +4 µC"], "ans": 2, "exp": "C-ஐ A-உடன் தொட்டபின்: qₐ = q_c = (12 + 0)/2 = +6 µC. பின்னர் C (+6 µC)-ஐ B (–4 µC)-உடன் தொட்டபின்: q_b = q_c = (6 – 4)/2 = +1 µC. மொத்த மின்னூட்டம் = 6 + 1 + 1 = +8 µC (மாறவில்லை)."}, {"id": 20, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "பொருத்துக", "q": "மின்னூட்டத்தின் பண்புகளையும் அவற்றுடன் தொடர்புடைய கூற்றுகளையும் பொருத்துக:<br><table class='match-tbl'><tr><th>பட்டியல் I</th><th>பட்டியல் II</th></tr><tr><td>A. கூட்டல் பண்பு (Additivity)</td><td>1. q = ne</td></tr><tr><td>B. அழிவின்மை (Conservation)</td><td>2. தனிமைப்படுத்தப்பட்ட அமைப்பில் நேரத்தைப் பொறுத்து மாறாமை</td></tr><tr><td>C. குவாண்டமாக்கல் (Quantisation)</td><td>3. குறிகளுடன் கூடிய இயற்கணிதக் கூடுதல்</td></tr><tr><td>D. முனைவுத்தன்மை (Polarity)</td><td>4. இரு வகை மின்னூட்டங்களை வேறுபடுத்தும் பண்பு</td></tr></table>", "opts": ["A-3, B-2, C-1, D-4", "A-2, B-3, C-1, D-4", "A-4, B-2, C-1, D-3", "A-3, B-1, C-2, D-4"], "ans": 0, "exp": "கூட்டல் பண்பு → இயற்கணிதக் கூடுதல்; அழிவின்மை → நேரத்தைப் பொறுத்து மாறாமை; குவாண்டமாக்கல் → q = ne; முனைவுத்தன்மை → இரு வகை மின்னூட்டங்களை வேறுபடுத்தும் பண்பு."}, {"id": 21, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "NCERT நுணுக்கம்", "q": "SI அலகு முறையில் மின்னூட்டத்தின் அலகு 'கூலும் (C)' என்பது நேரடியாக எதன் அடிப்படையில் வரையறுக்கப்படுகிறது, மேலும் அதனால் நிலைமின்னியலுக்கு 1 C மிகப் பெரிய அலகாக இருப்பதற்கு NCERT தரும் காரணம் என்ன?", "opts": ["எலக்ட்ரான் மின்னூட்டம் e = 1.6 × 10⁻¹⁹ C எனத் தன்னிச்சையாகத் தேர்ந்தெடுக்கப்பட்டதால்", "மின்னோட்டத்தின் அலகு ஆம்பியர் (காந்த விசை அடிப்படையில்) மூலம் (1 C = 1 A·s); காந்த விசைகள் மின்விசைகளை விட மிகக் குறைவானவை என்பதால் 1 C நிலைமின்னியலுக்கு மிகப் பெரியதாக உள்ளது", "ஈர்ப்பு மாறிலி G-இன் மதிப்பு மிகச் சிறியதாக இருப்பதால்", "கூலும் விதியின் மூலம்; ஏனெனில் k = 1 என எடுத்துக்கொள்ளப்படுகிறது"], "ans": 1, "exp": "NCERT 'Points to Ponder' (புள்ளிகள் 3 & 4): SI-இல் ஆம்பியர் காந்த விளைவுகள் மூலம் வரையறுக்கப்படுகிறது, அதிலிருந்து 1 C = 1 A·s கிடைக்கிறது. காந்த விசைகள் மின்விசைகளை விட மிக வலிமை குறைந்தவை என்பதால், 1 A காந்தவியலுக்குப் பொருத்தமானதாகவும், 1 C நிலைமின்னியலுக்கு மிகப் பெரியதாகவும் அமைகிறது."}, {"id": 22, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "ஒரு தனிமைப்படுத்தப்பட்ட அமைப்பில் +3 µC, –5 µC, +7 µC, –2 µC மற்றும் +4 µC ஆகிய ஐந்து புள்ளி மின்னூட்டங்கள் உள்ளன. அமைப்பிற்குள் ஏற்படும் இடைவினைகளுக்குப் பிறகு நான்கு மின்னூட்டங்கள் முறையே +2 µC, –1 µC, +6 µC மற்றும் –3 µC என மாறினால், ஐந்தாவது மின்னூட்டத்தின் இறுதி மதிப்பு என்ன?", "opts": ["+5 µC", "+1 µC", "+3 µC", "–3 µC"], "ans": 2, "exp": "ஆரம்ப மொத்த மின்னூட்டம் = (+3) + (–5) + (+7) + (–2) + (+4) = +7 µC. மின்னூட்ட அழிவின்மை மற்றும் கூட்டல் பண்பின்படி: 2 – 1 + 6 – 3 + q₅ = +7 ⇒ 4 + q₅ = 7 ⇒ q₅ = +3 µC."}, {"id": 23, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "தவறான கூற்று", "q": "கடத்திகள், மின்காப்பான்கள் மற்றும் குறைக்கடத்திகள் குறித்துப் பின்வரும் கூற்றுகளில் தவறானது எது?", "opts": ["பொருள்களில் உள்ள அணுக்களைப் பிணைக்கும் விசை, பசையின் ஒட்டுவிசை மற்றும் பரப்பு இழுவிசை அனைத்தும் அடிப்படையில் மின்னியல் விசைகளே.", "பீங்கான் (porcelain), நைலான், கண்ணாடி மற்றும் மரம் ஆகியவை மின்காப்பான்களுக்கு எடுத்துக்காட்டுகள்.", "உலோகங்கள், மனித உடல், விலங்குகளின் உடல் மற்றும் புவி ஆகியவை மின்கடத்திகள்.", "ஒரு திடப்பொருளை நேர் மின்னூட்டம் பெறச் செய்ய, அதற்குப் புரோட்டான்கள் வெளிப்புறத்திலிருந்து சேர்க்கப்படுகின்றன."], "ans": 3, "exp": "NCERT பிரிவு 1.2: திடப்பொருள்களில் அணுவுடன் தளர்வாகப் பிணைக்கப்பட்ட எலக்ட்ரான்கள் மட்டுமே இடம்பெயர்கின்றன. எலக்ட்ரான்களை இழப்பதன் மூலமே ஒரு பொருள் நேர் மின்னூட்டம் பெறுகிறது; புரோட்டான்கள் இடம்பெயர்வதில்லை."}, {"id": 24, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "ஒரு தங்க இலை நிலைமின்காட்டியின் உலோகக் குமிழில் Q மின்னூட்டம் அளிக்கப்பட்டபோது இலைகள் 30° கோணத்தில் விரிகின்றன. அதனுடன் அதே அளவுள்ள மின்நடுநிலையான மற்றொரு நிலைமின்காட்டியை மெல்லிய கடத்தும் கம்பி மூலம் இணைத்தால், முதல் நிலைமின்காட்டியில் இருக்கும் மின்னூட்டம் மற்றும் அதன் இலைகளின் விரிவு என்னவாகும்?", "opts": ["Q; விரிவு மாறாது", "Q/2; விரிவு குறையும்", "0; இலைகள் முழுமையாக மூடிவிடும்", "2Q; விரிவு அதிகரிக்கும்"], "ans": 1, "exp": "ஒத்த இரு கடத்திகளை இணைக்கும்போது மின்னூட்டம் சமமாகப் பகிர்ந்துகொள்ளப்பட்டு ஒவ்வொன்றிலும் Q/2 ஆகும். மின்னூட்டம் குறைவதால் விலக்கு விசை குறைந்து தங்க இலைகளின் விரிவு குறையும்."}, {"id": 25, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> ஒரு பொருளின் மின்னூட்டத்தை அதன் திசைவேகத்தை ஒளியின் திசைவேகத்திற்கு அருகில் அதிகரிப்பதன் மூலம் அதிகரிக்கலாம்.<br><b>காரணம் (R):</b> சார்பியல் இயற்பியலில் பொருளின் நிறை திசைவேகத்தைப் பொறுத்து அதிகரித்தாலும், மின்னூட்டம் திசைவேகத்தைப் பொறுத்து மாறாமல் இருக்கும்.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 3, "exp": "மின்னூட்டம் சார்பு இயக்கத்திற்கு உட்படாத மாறிலி (relativistically invariant). எனவே திசைவேகத்தை அதிகரித்தாலும் மின்னூட்டம் மாறாது. (A) தவறு, (R) சரி."}, {"id": 26, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "ஒரு 100 g அலுமினியக் கோளத்தின் (அணு நிறை = 27 g/mol, Z = 13) ஒவ்வொரு 10⁹ அணுக்களிலிருந்தும் 1 எலக்ட்ரான் நீக்கப்பட்டால், கோளம் பெறும் நேர் மின்னூட்டம் தோராயமாக எவ்வளவு? (Nₐ = 6.02 × 10²³)", "opts": ["3.57 × 10⁻⁴ C", "4.64 × 10⁻³ C", "3.57 × 10⁻³ C", "1.60 × 10⁻⁴ C"], "ans": 0, "exp": "அணுக்களின் எண்ணிக்கை N = (100/27) × 6.02 × 10²³ = 2.23 × 10²⁴. நீக்கப்பட்ட எலக்ட்ரான்கள் n = N / 10⁹ = 2.23 × 10¹⁵. மின்னூட்டம் q = ne = 2.23 × 10¹⁵ × 1.6 × 10⁻¹⁹ = 3.57 × 10⁻⁴ C."}, {"id": 27, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "NCERT நுணுக்கம்", "q": "இரு மின்னூட்டம் பெற்ற பொருள்களை எப்போது 'புள்ளி மின்னூட்டங்கள்' (point charges) எனக் கருதலாம்?", "opts": ["அவை கோள வடிவத்தில் இருக்கும்போது மட்டும்", "அவை வெற்றிடத்தில் ஓய்வு நிலையில் இருக்கும்போது மட்டும்", "அவற்றின் மின்னூட்டம் 1 µC-ஐ விடக் குறைவாக இருக்கும்போது மட்டும்", "அவற்றின் நேரியல் பரிமாணங்கள் (sizes) அவற்றுக்கு இடையிலான தொலைவை விட மிகச் சிறியதாக இருக்கும்போது"], "ans": 3, "exp": "NCERT பிரிவு 1.4 & 1.5: மின்னூட்டம் பெற்ற பொருள்களின் அளவுகள் அவற்றுக்கு இடையிலான தொலைவுடன் ஒப்பிடுகையில் மிகச் சிறியதாக இருந்தால், அவற்றைப் புள்ளி மின்னூட்டங்களாகக் கருதலாம்."}, {"id": 28, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "கணக்கீடு", "q": "இரு ஒத்த உலோகக் கோளங்கள் A மற்றும் B சம நிறை m கொண்டுள்ளன. A-க்கு +Q மின்னூட்டமும் B-க்கு –Q மின்னூட்டமும் அளிக்கப்பட்டால், மின்னூட்டமளித்த பின் அவற்றின் நிறைகளுக்கு இடையிலான வேறுபாடு (m_B – m_A) எவ்வளவு?", "opts": ["(Q / 2e) mₑ", "(Q / e) mₑ", "(2Q / e) mₑ", "0"], "ans": 2, "exp": "A-இலிருந்து n = Q/e எலக்ட்ரான்கள் நீக்கப்படுவதால் m_A = m – n mₑ. B-க்கு n = Q/e எலக்ட்ரான்கள் சேர்க்கப்படுவதால் m_B = m + n mₑ. எனவே m_B – m_A = 2n mₑ = (2Q/e) mₑ."}, {"id": 29, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "படம் சார்ந்த வினா", "q": "தங்க இலை நிலைமின்காட்டியின் (NCERT படம் 1.2) அமைப்பைக் கருதுக. அதன் கண்ணாடிப் பெட்டியின் உள் சுவர்களில் அடிப்பகுதியில் தகரத் தகடுகள் (tin foils) பொருத்தப்பட்டு புவியுடன் இணைக்கப்படுவதன் நோக்கம் மற்றும் நேர் மின்னூட்டத் தண்டு உலோகக் குமிழைத் தொட்டபின் இலைகளின் செயல்பாடு யாது?", "opts": ["தகரத் தகடுகள் மின்னூட்டத்தைத் தடுக்கும்; புரோட்டான்கள் தண்டிலிருந்து இலைகளுக்குச் சென்று இலைகள் விரியும்", "தகரத் தகடுகள் உணர்திறனை அதிகரிக்கும்; குமிழைத் தொட்டபின் எலக்ட்ரான்கள் இலைகளிலிருந்து தண்டுக்குச் சென்று இலைகள் நேர் மின்னூட்டம் பெற்று விரியும்", "இலைகள் எதிர் மின்னூட்டம் பெற்று ஒன்றையொன்று கவரும்", "குமிழைத் தொட்டவுடன் மின்னூட்டம் முழுமையாகப் புவிக்குச் சென்று இலைகள் மூடிவிடும்"], "ans": 1, "exp": "நேர் மின்னூட்டத் தண்டு உலோகக் குமிழைத் தொடும்போது நிலைமின்காட்டியிலிருந்து எலக்ட்ரான்கள் தண்டுக்குச் செல்லும்; இதனால் உலோகத் தண்டு மற்றும் தங்க இலைகள் நேர் மின்னூட்டம் பெற்று ஒன்றையொன்று விலக்கி விரிகின்றன."}, {"id": 30, "sec": "1.1", "secName": "1.1–1.4 மின்னூட்டம் & பண்புகள்", "fmt": "பல கூற்றுகள்", "q": "மின்மயமாக்கல் சோதனைகள் (Electrification experiments) தொடர்பான கீழ்க்கண்ட கூற்றுகளில் எவை சரியானவை?<br>I. இரண்டு பொருள்கள் ஒன்றையொன்று கவர்ந்தால் அவை இரண்டும் கண்டிப்பாக எதிரெதிர் மின்னூட்டம் பெற்றிருக்க வேண்டும்.<br>II. இரண்டு பொருள்கள் ஒன்றையொன்று விலக்கினால் அவை இரண்டும் கண்டிப்பாக ஒரே வகை மின்னூட்டம் பெற்றிருக்க வேண்டும்.<br>III. மின்மயமாக்கலுக்கு விலக்கு விசையே (repulsion) உறுதியான சோதனையாகும்.<br>IV. உலர் காலநிலையில் செயற்கை ஆடைகளைக் கழற்றும்போது ஏற்படும் பொறி நிலைமின்னியல் மின்னிறக்கத்தால் (electrostatic discharge) நிகழ்கிறது.", "opts": ["II, III மற்றும் IV மட்டும்", "I மற்றும் IV மட்டும்", "I, II மற்றும் III மட்டும்", "I, II, III மற்றும் IV அனைத்தும்"], "ans": 0, "exp": "கூற்று I தவறு: ஒரு மின்னூட்டம் பெற்ற பொருள் மின்நடுநிலையான பொருளையும் தூண்டல் மூலம் கவர முடியும். எனவே விலக்கு விசையே (repulsion) மின்மயமாக்கலுக்கான உறுதியான சோதனையாகும். II, III, IV சரி."}, {"id": 31, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "0.4 µC மின்னூட்டம் கொண்ட ஒரு சிறிய கோளத்தின் மீது காற்றில் உள்ள –0.8 µC மின்னூட்டம் கொண்ட மற்றொரு சிறிய கோளம் செலுத்தும் நிலைமின்னியல் விசை 0.2 N ஆகும். இரு கோளங்களுக்கு இடையிலான தொலைவு மற்றும் இரண்டாவது கோளத்தின் மீது முதல் கோளம் செலுத்தும் விசை ஆகியவை முறையே: (NCERT பயிற்சி 1.2)", "opts": ["24 cm; 0.2 N கவர்ச்சி விசை", "6 cm; 0.2 N விலக்கு விசை", "12 cm; 0.4 N கவர்ச்சி விசை", "12 cm; 0.2 N கவர்ச்சி விசை"], "ans": 3, "exp": "F = k|q₁q₂|/r² ⇒ r² = (9 × 10⁹ × 0.4 × 10⁻⁶ × 0.8 × 10⁻⁶) / 0.2 = 144 × 10⁻⁴ m² ⇒ r = 0.12 m = 12 cm. நியூட்டனின் 3-ஆம் விதிப்படி இரண்டாவது கோளத்தின் மீதான விசையும் 0.2 N (கவர்ச்சி)."}, {"id": 32, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "ஒரு எலக்ட்ரானுக்கும் ஒரு புரோட்டானுக்கும் இடையிலான மின்விசைக்கும் ஈர்ப்பு விசைக்கும் உள்ள தகவு (Fₑ/F_G)₁ மற்றும் இரு புரோட்டான்களுக்கு இடையிலான தகவு (Fₑ/F_G)₂ ஆகியவற்றின் தோராய மதிப்புகள் முறையே: (NCERT எடுத்துக்காட்டு 1.3)", "opts": ["2.4 × 10³⁹ மற்றும் 1.3 × 10³⁶", "4.2 × 10⁴² மற்றும் 1.3 × 10³⁶", "1.3 × 10³⁶ மற்றும் 2.4 × 10³⁹", "2.4 × 10³⁶ மற்றும் 1.3 × 10³⁹"], "ans": 0, "exp": "NCERT எடுத்துக்காட்டு 1.3: எலக்ட்ரான்-புரோட்டான் இணைக்கு ke²/(G mₑ m_p) ≈ 2.4 × 10³⁹; புரோட்டான்-புரோட்டான் இணைக்கு ke²/(G m_p²) ≈ 1.3 × 10³⁶."}, {"id": 33, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "ஒரு அணுக்கருவின் உள்ளே ~10⁻¹⁵ m தொலைவில் உள்ள இரு புரோட்டான்களுக்கு இடையிலான கூலும் விலக்கு விசை மற்றும் ஈர்ப்பு விசை ஆகியவற்றின் தோராய மதிப்புகள் முறையே: (NCERT எடுத்துக்காட்டு 1.3)", "opts": ["2.3 × 10⁻⁸ N மற்றும் 1.9 × 10⁻³⁴ N", "230 N மற்றும் 1.9 × 10⁻³⁴ N", "23 N மற்றும் 1.9 × 10⁻³⁵ N", "2300 N மற்றும் 1.9 × 10⁻³² N"], "ans": 1, "exp": "Fₑ = k e² / r² = (9 × 10⁹)(1.6 × 10⁻¹⁹)² / (10⁻¹⁵)² ≈ 230 N. F_G = G m_p² / r² = (6.67 × 10⁻¹¹)(1.67 × 10⁻²⁷)² / 10⁻³⁰ ≈ 1.9 × 10⁻³⁴ N."}, {"id": 34, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "1 Å (10⁻¹⁰ m) தொலைவில் உள்ள ஒரு எலக்ட்ரானுக்கும் ஒரு புரோட்டானுக்கும் இடையிலான மின் கவர்ச்சி விசையால் எலக்ட்ரான் மற்றும் புரோட்டான் பெறும் முடுக்கங்களின் விகிதம் (aₑ / a_p) மற்றும் எலக்ட்ரானின் முடுக்கம் (aₑ) முறையே:", "opts": ["1/1833; 2.5 × 10²² m s⁻²", "1833; 1.4 × 10¹⁹ m s⁻²", "1; 2.5 × 10²² m s⁻²", "1833; 2.5 × 10²² m s⁻²"], "ans": 3, "exp": "இரு துகள்களின் மீதும் விசை சமம் (F = 2.3 × 10⁻⁸ N). எனவே aₑ / a_p = m_p / mₑ = (1.67 × 10⁻²⁷)/(9.11 × 10⁻³¹) ≈ 1833. aₑ = (2.3 × 10⁻⁸)/(9.11 × 10⁻³¹) ≈ 2.5 × 10²² m s⁻²."}, {"id": 35, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "NCERT நுணுக்கம்", "q": "மின்னூட்டத்தின் அளவை முன்பே அறியாமல், முறுக்குத் தராசு (torsion balance) மூலம் கூலும் தனது விதியைக் கண்டறியக் கையாண்ட உத்தி எது, மேலும் அதில் மறைமுகமாகப் பயன்படுத்தப்பட்ட அடிப்படைப் பண்புகள் எவை?", "opts": ["எண்ணெய்த்துளி சோதனை; குவாண்டமாக்கல் மற்றும் புவிஈர்ப்பு விதி", "தங்க இலை நிலைமின்காட்டி; தூண்டல் மற்றும் மேற்பொருந்துதல்", "மின்னூட்டம் பெற்ற உலோகக் கோளத்தை ஒத்த மின்நடுநிலைக் கோளத்துடன் தொட்டு q/2, q/4 எனப் பகுத்தல்; கூட்டல் பண்பு மற்றும் மின்னூட்ட அழிவின்மை", "மின்னோட்டத்தை அளந்து q = It கணக்கிடல்; ஓம் விதி மற்றும் குவாண்டமாக்கல்"], "ans": 2, "exp": "NCERT பிரிவு 1.5 அடிக்குறிப்பு: q மின்னூட்டக் கோளத்தை ஒத்த மின்நடுநிலைக் கோளத்துடன் தொட்டு சமச்சீராக q/2, q/4 எனப் பகுத்தார். இதில் கூட்டல் பண்பு மற்றும் மின்னூட்ட அழிவின்மை மறைமுகமாகப் பயன்படுகின்றன."}, {"id": 36, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "இரு மின்னூட்டம் பெற்ற உலோகக் கோளங்கள் A மற்றும் B-இன் மையங்களுக்கு இடையிலான தொலைவு 10 cm ஆக இருக்கும்போது அவற்றுக்கு இடையிலான விலக்கு விசை F ஆகும். A-உடன் ஒத்த மின்நடுநிலைக் கோளம் C-ஐயும், B-உடன் ஒத்த மின்நடுநிலைக் கோளம் D-ஐயும் தொட்டுப் பிரித்தபின், A மற்றும் B-க்கு இடையிலான தொலைவு 5 cm ஆகக் குறைக்கப்பட்டால் புதிய விலக்கு விசை என்ன? (NCERT எடுத்துக்காட்டு 1.4)", "opts": ["2F", "F / 2", "F", "F / 4"], "ans": 2, "exp": "C மற்றும் D-உடன் தொட்டபின் q_A' = q_A/2, q_B' = q_B/2. தொலைவு r' = r/2. எனவே F' = k(q_A/2)(q_B/2) / (r/2)² = k q_A q_B / r² = F (மாறாது)."}, {"id": 37, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "l பக்க அளவு கொண்ட ஒரு சமபக்க முக்கோணம் ABC-இன் முனைகள் A, B, C-இல் முறையே +q, +q, –q மின்னூட்டங்கள் வைக்கப்பட்டுள்ளன. இரு மின்னூட்டங்களுக்கு இடையிலான விசையின் எண்மதிப்பு F = kq²/l² எனில், A, B, C ஆகிய மூன்று மின்னூட்டங்களின் மீது செயல்படும் தொகுபயன் விசைகளின் எண்மதிப்புகள் முறையே: (NCERT எடுத்துக்காட்டு 1.6)", "opts": ["2F, 2F, √3 F", "F, F, √3 F", "F, √3 F, F", "√3 F, √3 F, F"], "ans": 1, "exp": "A (+q)-இல் B-ஆல் விலக்கு விசையும் C-ஆல் கவர்ச்சி விசையும் 120° கோணத்தில் செயல்படுவதால் F_A = √(F²+F²+2F²cos120°) = F. அதேபோல் F_B = F. C (–q)-இல் A, B இரண்டாலும் கவர்ச்சி விசைகள் 60° கோணத்தில் செயல்படுவதால் F_C = √(F²+F²+2F²cos60°) = √3 F."}, {"id": 38, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "ஒரு சமபக்க முக்கோணத்தின் மூன்று முனைகளிலும் தலா +q மின்னூட்டங்கள் வைக்கப்பட்டுள்ளன. அம்முக்கோணத்தின் நடுக்கோட்டு மையத்தில் (centroid) எவ்வளவு மின்னூட்டம் Q வைத்தால், மொத்த நான்கு மின்னூட்ட அமைப்பும் சமநிலையில் இருக்கும்?", "opts": ["–q / √3", "–q / 3", "+q / √3", "–√3 q"], "ans": 0, "exp": "மையத்தில் உள்ள Q மீது தொகுபயன் விசை எப்போதும் பூச்சியம். ஒரு முனை (+q) மீது மற்ற இரு முனைகளால் ஏற்படும் தொகுபயன் விலக்கு விசை = √3 (kq²/l²). மையத்திலிருந்து முனைக்குத் தொலைவு r = l/√3. சமநிலைக்கு kq|Q|/(l/√3)² = √3 kq²/l² ⇒ 3|Q| = √3 q ⇒ Q = –q/√3."}, {"id": 39, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "10 cm பக்க அளவு கொண்ட சதுரம் ABCD-இன் நான்கு மூலைகளிலும் q_A = +2 µC, q_B = –5 µC, q_C = +2 µC, q_D = –5 µC ஆகிய மின்னூட்டங்கள் உள்ளன. சதுரத்தின் மையத்தில் வைக்கப்பட்டுள்ள +1 µC மின்னூட்டத்தின் மீது செயல்படும் தொகுபயன் விசை எவ்வளவு? (NCERT பயிற்சி 1.6)", "opts": ["7.2 N", "3.6 N", "1.8 N", "பூச்சியம்"], "ans": 3, "exp": "எதிரெதிர் மூலைகளான A மற்றும் C-இல் சம மின்னூட்டங்கள் (+2 µC) உள்ளதால் அவற்றின் விசைகள் சமம் மற்றும் எதிர்த்திசையில் செயல்பட்டு ஒன்றையொன்று சமன் செய்யும். அதேபோல் B மற்றும் D (–5 µC)-இன் விசைகளும் சமன் செய்யும். எனவே தொகுபயன் விசை = 0."}, {"id": 40, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "d தொலைவில் வைக்கப்பட்டுள்ள +4q மற்றும் +q ஆகிய இரு நிலையான புள்ளி மின்னூட்டங்களை இணைக்கும் கோட்டில், மூன்றாவது மின்னூட்டம் Q-ஐ எங்கு, என்ன மதிப்புடன் வைத்தால் மூன்று மின்னூட்ட அமைப்பும் சமநிலையில் இருக்கும்?", "opts": ["+q-இலிருந்து d/3 தொலைவில் (இரு மின்னூட்டங்களுக்கு இடையில்); Q = –4q/9", "+q-இலிருந்து d/3 தொலைவில் (இரு மின்னூட்டங்களுக்கு இடையில்); Q = +4q/9", "+4q-இலிருந்து d/3 தொலைவில் (இரு மின்னூட்டங்களுக்கு இடையில்); Q = –4q/9", "+q-இலிருந்து d/3 தொலைவில் (வெளியில்); Q = –4q/9"], "ans": 0, "exp": "+q-இலிருந்து x தொலைவில் Q சமநிலையில் இருக்க: k(4q)Q/(d–x)² = kqQ/x² ⇒ d–x = 2x ⇒ x = d/3 (+q-இலிருந்து). +q சமநிலையில் இருக்க: k(4q)(q)/d² + kqQ/(d/3)² = 0 ⇒ 4q/d² + 9Q/d² = 0 ⇒ Q = –4q/9."}, {"id": 41, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> மேற்பொருந்துதல் தத்துவத்தை (Superposition principle) வெறும் வெக்டர் கூட்டல் விதிக்குச் சமமானது எனக் கருதக் கூடாது.<br><b>காரணம் (R):</b> ஒரு மின்னூட்டத்தின் மீது மற்றொரு மின்னூட்டம் செலுத்தும் விசை பிற மின்னூட்டங்களின் இருப்பால் பாதிக்கப்படுவதில்லை என்பதையும், மூன்று-பொருள் அல்லது நான்கு-பொருள் கூடுதல் விசைகள் (additional three-body forces) உருவாவதில்லை என்பதையும் இது உணர்த்துகிறது.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 0, "exp": "NCERT 'Points to Ponder' (புள்ளி 9): மேற்பொருந்துதல் தத்துவம் வெறும் வெக்டர் கூட்டல் அல்ல; இரு மின்னூட்டங்களுக்கு இடையிலான விசை மூன்றாவது மின்னூட்டத்தால் பாதிக்கப்படாது மற்றும் கூடுதல் பல-பொருள் விசைகள் இல்லை என்பதே இதன் சோதனை உண்மை."}, {"id": 42, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "இரு புள்ளி மின்னூட்டங்கள் q₁ மற்றும் q₂ காற்றில் r தொலைவில் இருக்கும்போது அவற்றுக்கு இடையிலான விசை F ஆகும். அவை ε_r = 4 மின்காப்பு மாறிலி கொண்ட ஊடகத்தில் r/2 தொலைவில் வைக்கப்பட்டால் புதிய விசை என்னவாகும்?", "opts": ["2F", "F", "4F", "F / 4"], "ans": 1, "exp": "F' = (1 / 4πε₀ε_r) · (q₁q₂ / (r/2)²) = (1 / 4) · (4 k q₁q₂ / r²) = F."}, {"id": 43, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "50 cm தொலைவில் காற்றில் வைக்கப்பட்டுள்ள இரு மின்காப்பிடப்பட்ட செம்புக் கோளங்கள் A மற்றும் B ஒவ்வொன்றிலும் 6.5 × 10⁻⁷ C மின்னூட்டம் உள்ளது. ஒவ்வொரு கோளத்தின் மின்னூட்டத்தையும் இருமடங்காக்கி, அவற்றுக்கு இடையிலான தொலைவைப் பாதியாகக் குறைத்து, மின்காப்பு மாறிலி ε_r = 80 கொண்ட நீரில் மூழ்கடித்தால் புதிய விலக்கு விசை எவ்வளவு? (NCERT பயிற்சி 1.12 நீட்சி)", "opts": ["1.52 × 10⁻² N", "6.08 × 10⁻³ N", "0.243 N", "3.04 × 10⁻³ N"], "ans": 3, "exp": "ஆரம்ப விசை F = (9×10⁹)(6.5×10⁻⁷)² / (0.5)² = 1.521 × 10⁻² N. மின்னூட்டம் இருமடங்கு (×4), தொலைவு பாதி (×4), ε_r = 80 (÷80) ⇒ F' = F × 16 / 80 = F / 5 = 1.521 × 10⁻² / 5 = 3.04 × 10⁻³ N."}, {"id": 44, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "NCERT நுணுக்கம்", "q": "வெக்டர் வடிவிலான கூலும் விதி F₂₁ = (1/4πε₀) (q₁q₂ / r₂₁²) r̂₂₁ குறித்துப் பின்வரும் கூற்றுகளில் சரியானது எது? (இங்கு r₂₁ = r₂ – r₁)", "opts": ["q₁q₂ > 0 எனில் F₂₁ என்பது r̂₁₂ திசையில் இருக்கும்", "F₂₁ = +F₁₂ என்பதால் இது நியூட்டனின் 3-ஆம் விதியை மீறுகிறது", "q₁q₂ < 0 எனில் F₂₁ என்பது –r̂₂₁ (= r̂₁₂) திசையில் இருக்கும்; இது கவர்ச்சி விசையைக் குறிக்கும்", "இச்சமன்பாடு நேர் மின்னூட்டங்களுக்கு மட்டுமே பொருந்தும்; எதிர் மின்னூட்டங்களுக்குத் தனிச் சமன்பாடு தேவை"], "ans": 2, "exp": "NCERT பிரிவு 1.5: q₁q₂ > 0 (ஓரின) எனில் F₂₁ ஆனது r̂₂₁ திசையில் (விலக்கு); q₁q₂ < 0 (வேற்றின) எனில் –r̂₂₁ = r̂₁₂ திசையில் (கவர்ச்சி). மேலும் F₁₂ = –F₂₁ (நியூட்டனின் 3-ஆம் விதி)."}, {"id": 45, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "மொத்த மின்னூட்டம் Q-ஐ q மற்றும் (Q – q) என இரு பகுதிகளாகப் பிரித்து r தொலைவில் வைக்கும்போது அவற்றுக்கு இடையிலான விலக்கு விசை பெருமமாக இருக்க வேண்டுமெனில் q / Q விகிதம் என்னவாக இருக்க வேண்டும்?", "opts": ["1 / 4", "1 / 2", "1 / √2", "1 / 3"], "ans": 1, "exp": "F = k q(Q – q)/r². பெரும விசைக்கு dF/dq = 0 ⇒ Q – 2q = 0 ⇒ q = Q/2 ⇒ q/Q = 1/2."}, {"id": 46, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "l பக்க அளவு கொண்ட சதுரத்தின் நான்கு மூலைகளிலும் தலா +q மின்னூட்டங்கள் வைக்கப்பட்டுள்ளன. சதுரத்தின் மையத்தில் எவ்வளவு மின்னூட்டம் Q வைத்தால் மொத்த ஐந்து மின்னூட்ட அமைப்பும் சமநிலையில் இருக்கும்?", "opts": ["–q(2√2 + 1) / 2", "–q(√2 + 1) / 4", "+q(2√2 + 1) / 4", "–q(2√2 + 1) / 4"], "ans": 3, "exp": "ஒரு மூலையில் (+q) மற்ற மூன்றால் ஏற்படும் தொகுபயன் விலக்கு விசை F₁ = √2(kq²/l²) + kq²/(√2 l)² = (kq²/l²)(√2 + 1/2). மையத்திலிருந்து மூலைக்குத் தொலைவு l/√2. சமநிலைக்கு kq|Q|/(l²/2) = (kq²/l²)(2√2 + 1)/2 ⇒ 2|Q| = q(2√2 + 1)/2 ⇒ Q = –q(2√2 + 1)/4."}, {"id": 47, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "ஒரே புள்ளியிலிருந்து சம நீளமுள்ள இரு மின்காப்பு நூல்களால் தொங்கவிடப்பட்ட, சம மின்னூட்டம் மற்றும் ρ அடர்த்தி கொண்ட இரு ஒத்த சிறிய கோளங்கள் காற்றில் சமநிலையில் θ கோணத்தை உருவாக்குகின்றன. இவ்வமைப்பை σ அடர்த்தி கொண்ட ஒரு மின்காப்புத் திரவத்தில் மூழ்கடித்த பிறகும் கோணம் θ மாறாமல் இருந்தால், அத்திரவத்தின் மின்காப்பு மாறிலி (ε_r) என்ன?", "opts": ["ρ / σ", "(ρ – σ) / ρ", "ρ / (ρ – σ)", "σ / (ρ – σ)"], "ans": 2, "exp": "காற்றில் tan(θ/2) = F_air / mg. திரவத்தில் F_liq = F_air / ε_r மற்றும் தோற்ற எடை W' = mg(1 – σ/ρ). கோணம் மாறாததால் F_air / mg = (F_air / ε_r) / [mg(1 – σ/ρ)] ⇒ ε_r = 1 / (1 – σ/ρ) = ρ / (ρ – σ)."}, {"id": 48, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "காற்றில் 30 cm தொலைவில் வைக்கப்பட்டுள்ள 2 × 10⁻⁷ C மற்றும் 3 × 10⁻⁷ C மின்னூட்டங்கள் கொண்ட இரு சிறிய கோளங்களுக்கு இடையிலான விசை எவ்வளவு? (NCERT பயிற்சி 1.1)", "opts": ["6 × 10⁻³ N (விலக்கு)", "6 × 10⁻⁴ N (விலக்கு)", "6 × 10⁻³ N (கவர்ச்சி)", "1.8 × 10⁻³ N (விலக்கு)"], "ans": 0, "exp": "F = (9 × 10⁹ × 2 × 10⁻⁷ × 3 × 10⁻⁷) / (0.3)² = (54 × 10⁻⁵) / 0.09 = 6 × 10⁻³ N. இரண்டும் நேர் மின்னூட்டங்கள் என்பதால் விலக்கு விசை."}, {"id": 49, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "வெற்றிடத்தின் விடுதிறன் ε₀-இன் பரிமாண வாய்பாடு (Dimensional formula) மற்றும் SI அலகு முறையே:", "opts": ["[M⁻¹ L⁻² T⁴ A²] மற்றும் C² N⁻¹ m⁻²", "[M⁻¹ L⁻³ T⁴ A²] மற்றும் C² N⁻¹ m⁻²", "[M L³ T⁻⁴ A⁻²] மற்றும் N m² C⁻²", "[M⁻¹ L⁻³ T² A²] மற்றும் C² N⁻¹ m⁻²"], "ans": 1, "exp": "ε₀ = q₁q₂ / (4π F r²). பரிமாணம் = [AT]² / ([MLT⁻²][L²]) = [M⁻¹ L⁻³ T⁴ A²]. SI அலகு: C² N⁻¹ m⁻² (மதிப்பு 8.854 × 10⁻¹²)."}, {"id": 50, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "ஆய அச்சுகளில் q₁ = +4 µC மின்னூட்டம் (0, 0) புள்ளியிலும், q₂ = –1 µC மின்னூட்டம் (3 m, 4 m) புள்ளியிலும் வைக்கப்பட்டுள்ளன. q₂ மீது q₁ செலுத்தும் விசை வெக்டர் F₂₁ என்ன?", "opts": ["(–1.44 î – 1.92 ĵ) × 10⁻³ N", "(–14.4 î – 19.2 ĵ) × 10⁻⁴ N", "(–8.64 î – 11.52 ĵ) × 10⁻⁴ N", "(+8.64 î + 11.52 ĵ) × 10⁻⁴ N"], "ans": 2, "exp": "r₂₁ = 3î + 4ĵ m, |r₂₁| = 5 m. F₂₁ = k q₁q₂ r₂₁ / |r₂₁|³ = (9×10⁹)(4×10⁻⁶)(–1×10⁻⁶)(3î + 4ĵ) / 125 = (–36×10⁻³/125)(3î + 4ĵ) = –2.88×10⁻⁴(3î + 4ĵ) = (–8.64 î – 11.52 ĵ) × 10⁻⁴ N."}, {"id": 51, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> ஈர்ப்பு விசை மின்விசையை விடப் பல மடங்கு வலிமை குறைந்ததாக இருந்தபோதிலும், பேரண்ட அளவில் (large-scale) ஈர்ப்பு விசையே ஆதிக்கம் செலுத்துகிறது.<br><b>காரணம் (R):</b> ஈர்ப்பு விசை எப்போதும் கவர்ச்சித் தன்மை கொண்ட ஒரே குறியை உடையது; ஆனால் கூலும் விசை கவர்ச்சி மற்றும் விலக்கு ஆகிய இரு குறிகளையும் கொண்டிருப்பதால் பெரிய பொருள்களில் மின்விசைகள் ஒன்றையொன்று சமன் செய்துகொள்கின்றன.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 0, "exp": "NCERT 'Points to Ponder' (புள்ளி 2): ஈர்ப்பு விசைக்கு ஒரே குறி (கவர்ச்சி) மட்டுமே உள்ளதால் பெரிய நிறைகள் சேரச் சேர விசை கூடுகிறது; மின்னூட்டங்கள் நேர்/எதிர் என உள்ளதால் பெருமளவில் சமன் செய்யப்படுகின்றன."}, {"id": 52, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "இரு ஒத்த உலோகக் கோளங்கள் +Q மற்றும் +Q மின்னூட்டங்களுடன் r தொலைவில் வைக்கப்படும்போது விலக்கு விசை F ஆகும். மூன்றாவது ஒத்த மின்நடுநிலைக் கோளம் முதலில் முதல் கோளத்தையும், பின்னர் இரண்டாவது கோளத்தையும் தொட்டுவிட்டு அகற்றப்பட்டால், முதல் இரு கோளங்களுக்கு இடையிலான புதிய விசை என்ன?", "opts": ["3F / 8", "F / 2", "F / 4", "3F / 4"], "ans": 0, "exp": "முதல் கோளத்தைத் தொட்டபின் q₁' = Q/2, q₃ = Q/2. பின்னர் q₃ (Q/2)-ஐ இரண்டாவது கோளத்துடன் (Q) தொட்டபின் q₂' = (Q + Q/2)/2 = 3Q/4. புதிய விசை F' = k(Q/2)(3Q/4)/r² = (3/8)F."}, {"id": 53, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "r தொலைவில் உள்ள –9q மற்றும் +q ஆகிய இரு நிலையான மின்னூட்டங்களை இணைக்கும் கோட்டில், மூன்றாவது மின்னூட்டம் Q சமநிலையில் இருக்க வேண்டுமெனில் அதன் நிலை எங்கு இருக்கும்?", "opts": ["–9q-இலிருந்து r/2 தொலைவில் (வெளியில்)", "+q-இலிருந்து r/4 தொலைவில் (வெளியில்)", "+q-இலிருந்து r/2 தொலைவில் (இரு மின்னூட்டங்களுக்கு இடையில்)", "+q-இலிருந்து r/2 தொலைவில் (–9q-க்கு எதிர்ப்புறத்தில்)"], "ans": 3, "exp": "வேற்றின மின்னூட்டங்களுக்குச் சமநிலைப்புள்ளி சிறிய எண்மதிப்பு கொண்ட மின்னூட்டத்திற்கு (+q) வெளியில் அமையும். +q-இலிருந்து x தொலைவில்: k(9q)Q/(r + x)² = kqQ/x² ⇒ r + x = 3x ⇒ x = r/2 (+q-இன் வெளிப்புறம்)."}, {"id": 54, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "பல கூற்றுகள்", "q": "கூலும் விதி மற்றும் அதன் வரலாற்றுப் பின்னணி குறித்த பின்வரும் கூற்றுகளைக் கருதுக:<br>I. கூலும் 1785-இல் எதிர்-இருமடி விதியை (inverse square law) முறுக்குத் தராசு மூலம் கண்டறிந்தார்.<br>II. கூலுமுக்கு முன்பே பிரீஸ்ட்லி மற்றும் கேவென்டிஷ் ஆகியோர் இவ்விதியை முன்கணித்திருந்தனர்; ஆனால் கேவென்டிஷ் தனது முடிவுகளை வெளியிடவில்லை.<br>III. கூலும் விதி பேரளவில் மட்டுமே சரிபார்க்கப்பட்டுள்ளது; அணுக்கருவுக்குக் கீழான அளவில் (r ~ 10⁻¹⁰ m) செல்லுபடியாகாது.<br>IV. சமபக்க முக்கோணத்தில் உள்ள மூன்று மின்னூட்டங்களின் மீதான தொகுபயன் விசைகளின் கூடுதல் F₁ + F₂ + F₃ = 0 என்பது நியூட்டனின் 3-ஆம் விதியின் விளைவாகும்.<br>சரியான கூற்றுகள் எவை?", "opts": ["I, II, III மற்றும் IV அனைத்தும்", "II, III மற்றும் IV மட்டும்", "I, II மற்றும் IV மட்டும்", "I மற்றும் IV மட்டும்"], "ans": 2, "exp": "கூற்று III தவறு: NCERT பிரிவு 1.5-இன்படி கூலும் விதி அணு அளவு வரை (r ~ 10⁻¹⁰ m மற்றும் அதற்கும் கீழ்) சோதனை மூலம் நிறுவப்பட்டுள்ளது. I, II மற்றும் IV அனைத்தும் NCERT பாடத்திலிருந்து எடுக்கப்பட்ட சரியான கூற்றுகள்."}, {"id": 55, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "X-அச்சில் x = 1 m, 2 m, 4 m, 8 m, ... ∞ ஆகிய புள்ளிகளில் தலா +q மின்னூட்டங்கள் வைக்கப்பட்டுள்ளன. ஆதிப்புள்ளியில் (x = 0) உள்ள +q₀ மின்னூட்டத்தின் மீது செயல்படும் தொகுபயன் விசை எவ்வளவு?", "opts": ["(4/3) k q q₀", "2 k q q₀", "(4/5) k q q₀", "(3/4) k q q₀"], "ans": 0, "exp": "F = k q q₀ [1/1² + 1/2² + 1/4² + 1/8² + ...] = k q q₀ [1 + 1/4 + 1/16 + ...]. இது பொது விகிதம் r = 1/4 கொண்ட முடிவிலாப் பெருக்குத் தொடர். கூடுதல் = 1 / (1 – 1/4) = 4/3. எனவே F = (4/3) k q q₀."}, {"id": 56, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "X-அச்சில் x = 1 m, 2 m, 4 m, 8 m, ... ∞ ஆகிய புள்ளிகளில் மாறி மாறி +q, –q, +q, –q, ... மின்னூட்டங்கள் வைக்கப்பட்டுள்ளன. ஆதிப்புள்ளியில் (x = 0) உள்ள +q₀ மின்னூட்டத்தின் மீது செயல்படும் தொகுபயன் விசையின் எண்மதிப்பு எவ்வளவு?", "opts": ["(4/3) k q q₀", "(4/5) k q q₀", "(3/5) k q q₀", "(2/3) k q q₀"], "ans": 1, "exp": "F = k q q₀ [1/1² – 1/2² + 1/4² – 1/8² + ...] = k q q₀ [1 – 1/4 + 1/16 – ...]. பொது விகிதம் r = –1/4. கூடுதல் = 1 / (1 – (–1/4)) = 4/5. எனவே |F| = (4/5) k q q₀."}, {"id": 57, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "தவறான கூற்று", "q": "கூலும் விசை மற்றும் அணுக்கரு விசை குறித்துப் பின்வரும் கூற்றுகளில் தவறானது எது?", "opts": ["அணுக்கருவின் உள்ளே நேர் மின்னூட்டம் கொண்ட புரோட்டான்களை ஒன்றாகப் பிணைத்து வைத்திருக்கும் வலிய அணுக்கரு விசையின் செயல் எல்லை ~10⁻¹⁴ m ஆகும்.", "இரு மின்னூட்டங்களுக்கு இடையில் மூன்றாவது மின்னூட்டம் கொண்டுவரப்பட்டால், முதல் இரு மின்னூட்டங்களுக்கு இடையிலான தனிப்பட்ட கூலும் விசை மாறிவிடும்.", "குவாண்டம் இயக்கவியல் விதிகளின் காரணமாகவே எலக்ட்ரான்கள் அணுக்கருவின் உள்ளே புரோட்டான்களின் மீது அமர முடிவதில்லை.", "கூலும் விசை என்பது இரு மின்னூட்டங்களை இணைக்கும் கோட்டின் வழியே செயல்படும் மைய விசையாகும் (central force)."], "ans": 1, "exp": "மேற்பொருந்துதல் தத்துவத்தின்படி (NCERT பிரிவு 1.6), இரு மின்னூட்டங்களுக்கு இடையிலான தனிப்பட்ட கூலும் விசை மூன்றாவது மின்னூட்டத்தின் இருப்பால் ஒருபோதும் பாதிக்கப்படுவதில்லை; தொகுபயன் விசை மட்டுமே மாறும். எனவே B தவறு."}, {"id": 58, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள நிலைமின்னியல் அளவுகளை பட்டியல் II-இல் உள்ள அவற்றின் மதிப்புகள்/தொடர்புகளுடன் பொருத்துக:<br><table class='match-tbl'><tr><th>பட்டியல் I</th><th>பட்டியல் II</th></tr><tr><td>A. வெற்றிடத்தின் விடுதிறன் (ε₀)</td><td>1. 2.4 × 10³⁹</td></tr><tr><td>B. கூலும் மாறிலி (k = 1/4πε₀)</td><td>2. 1.3 × 10³⁶</td></tr><tr><td>C. எலக்ட்ரான்–புரோட்டான் Fₑ/F_G தகவு</td><td>3. 8.854 × 10⁻¹² C² N⁻¹ m⁻²</td></tr><tr><td>D. புரோட்டான்–புரோட்டான் Fₑ/F_G தகவு</td><td>4. 9 × 10⁹ N m² C⁻²</td></tr></table>", "opts": ["A-3, B-4, C-2, D-1", "A-4, B-3, C-1, D-2", "A-3, B-1, C-4, D-2", "A-3, B-4, C-1, D-2"], "ans": 3, "exp": "ε₀ = 8.854 × 10⁻¹² C² N⁻¹ m⁻²; k ≈ 9 × 10⁹ N m² C⁻²; (Fₑ/F_G)_{e-p} ≈ 2.4 × 10³⁹; (Fₑ/F_G)_{p-p} ≈ 1.3 × 10³⁶."}, {"id": 59, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கணக்கீடு", "q": "இரு புள்ளி மின்னூட்டங்கள் q₁ மற்றும் q₂ இடையிலான தொலைவு r ஆகும். அவற்றுக்கு இடையிலான இடத்தில் t தடிமனும் K மின்காப்பு மாறிலியும் கொண்ட மின்காப்புப் பலகை செங்குத்தாக வைக்கப்பட்டால், அவற்றுக்கு இடையிலான நிலைமின்னியல் விசை எதற்குச் சமம்?", "opts": ["(1/4πε₀K) · q₁q₂ / r²", "(1/4πε₀) · q₁q₂ / [r – t + t/√K]²", "(1/4πε₀) · q₁q₂ / [r – t + t√K]²", "(1/4πε₀) · q₁q₂ / [r + t(K – 1)]²"], "ans": 2, "exp": "K மின்காப்பு மாறிலி கொண்ட ஊடகத்தில் t தடிமன் என்பது காற்றில் t√K சமானத் தொலைவுக்குச் சமம். எனவே சமானக் காற்றுத் தொலைவு r_eff = (r – t) + t√K. ஆகவே F = (1/4πε₀) q₁q₂ / [r – t + t√K]²."}, {"id": 60, "sec": "1.5", "secName": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> இரு மின்னூட்டங்கள் q₁ மற்றும் q₂ வெற்றிடத்திற்குப் பதிலாக ஒரு பருப்பொருள் ஊடகத்தில் (matter) வைக்கப்பட்டால், அவற்றுக்கு இடையிலான நிகர விசை ஊடகத்தின் மின்னூட்டம் பெற்ற உட்கூறுகளின் முனைவாக்கத்தால் குறைகிறது.<br><b>கூற்று II:</b> பருப்பொருள் ஊடகத்திலும் q₁ மற்றும் q₂-க்கு இடையிலான நேரடி கூலும் இடைவினை (1/4πε₀)(q₁q₂/r²) மாறாமல் இருக்கும்; ஆனால் ஊடகத்தின் தூண்டப்பட்ட மின்னூட்டங்களால் ஏற்படும் எதிர்த்திசை விசை நிகர விசையைக் குறைக்கிறது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "இரு கூற்றுகளும் சரி. மேற்பொருந்துதல் தத்துவப்படி இரு புள்ளி மின்னூட்டங்களுக்கு இடையிலான நேரடி கூலும் விசை மாறாது; ஆனால் ஊடகத்தின் முனைவாக்கப்பட்ட மின்னூட்டங்கள் செலுத்தும் கூடுதல் விசையால் நிகர விசை ε_r மடங்கு குறைகிறது."}, {"id": 61, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு எலக்ட்ரான் 2.0 × 10⁴ N C⁻¹ எண்மதிப்பு கொண்ட சீரான மின்புலத்தில் 1.5 cm தொலைவு கீழ்நோக்கி விழுகிறது. மின்புலத்தின் திசையை மட்டும் மாற்றி அதே தொலைவு ஒரு புரோட்டான் விழச் செய்யப்பட்டால், எலக்ட்ரான் மற்றும் புரோட்டான் விழ எடுத்துக்கொள்ளும் நேரங்களின் விகிதம் (tₑ / t_p) தோராயமாக எவ்வளவு? (NCERT எடுத்துக்காட்டு 1.7)", "opts": ["1 / 1833", "1 / 42.8", "1", "42.8"], "ans": 1, "exp": "h = (1/2)at² = (1/2)(eE/m)t² ⇒ t = √(2hm / eE) ⇒ t ∝ √m. எனவே tₑ / t_p = √(mₑ / m_p) = √(9.11 × 10⁻³¹ / 1.67 × 10⁻²⁷) = 1 / √1833 ≈ 1 / 42.8. (tₑ = 2.9 × 10⁻⁹ s, t_p = 1.3 × 10⁻⁷ s)."}, {"id": 62, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "வெற்றிடத்தில் 20 cm தொலைவில் வைக்கப்பட்டுள்ள q_A = +3 µC மற்றும் q_B = –3 µC மின்னூட்டங்களை இணைக்கும் கோட்டின் நடுப்புள்ளி O-இல் உள்ள மின்புலம் மற்றும் அப்புள்ளியில் வைக்கப்படும் –1.5 × 10⁻⁹ C எதிர் சோதனை மின்னூட்டத்தின் மீது செயல்படும் விசை ஆகியவை முறையே: (NCERT பயிற்சி 1.8)", "opts": ["2.7 × 10⁶ N C⁻¹ (OB திசையில்); 4.05 × 10⁻³ N (OA திசையில்)", "5.4 × 10⁶ N C⁻¹ (OA திசையில்); 8.1 × 10⁻³ N (OB திசையில்)", "பூச்சியம்; பூச்சியம்", "5.4 × 10⁶ N C⁻¹ (OB திசையில்); 8.1 × 10⁻³ N (OA திசையில்)"], "ans": 3, "exp": "r = 10 cm = 0.1 m. E_A = E_B = (9×10⁹)(3×10⁻⁶)/(0.1)² = 2.7 × 10⁶ N C⁻¹ (இரண்டும் O-இலிருந்து B நோக்கி). எனவே E_O = 2 × 2.7 × 10⁶ = 5.4 × 10⁶ N C⁻¹ (OB திசையில்). எதிர் மின்னூட்டத்தின் மீதான விசை F = q₀E = 1.5×10⁻⁹ × 5.4×10⁶ = 8.1 × 10⁻³ N (மின்புலத்திற்கு எதிர்த்திசையில், அதாவது OA திசையில்)."}, {"id": 63, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "q₁ = +10⁻⁸ C மற்றும் q₂ = –10⁻⁸ C ஆகிய இரு புள்ளி மின்னூட்டங்கள் 0.1 m தொலைவில் வைக்கப்பட்டுள்ளன. q₁ மற்றும் q₂-இன் நடுப்புள்ளி A, q₁-க்கு இடப்புறம் 0.05 m தொலைவில் உள்ள புள்ளி B, மற்றும் இரு மின்னூட்டங்களிலிருந்தும் தலா 0.1 m தொலைவில் உள்ள புள்ளி C ஆகியவற்றில் மின்புல எண்மதிப்புகள் (E_A, E_B, E_C) முறையே: (NCERT எடுத்துக்காட்டு 1.8)", "opts": ["7.2 × 10⁴, 3.2 × 10⁴, 9 × 10³ N C⁻¹", "7.2 × 10⁴, 3.2 × 10⁴, 9√3 × 10³ N C⁻¹", "7.2 × 10⁴, 4.0 × 10⁴, 1.8 × 10⁴ N C⁻¹", "3.6 × 10⁴, 3.2 × 10⁴, 9 × 10³ N C⁻¹"], "ans": 0, "exp": "E_A = 2 × (9×10⁹ × 10⁻⁸)/(0.05)² = 7.2 × 10⁴ N C⁻¹. E_B = 3.6×10⁴ – (9×10⁹ × 10⁻⁸)/(0.15)² = 3.6×10⁴ – 0.4×10⁴ = 3.2 × 10⁴ N C⁻¹. C-இல் E₁ = E₂ = 9×10³ N C⁻¹ (கோணம் 120°) ⇒ E_C = 9 × 10³ N C⁻¹."}, {"id": 64, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> மின்புலத்தின் வரையறை E = lim(q₀→0) F / q₀ என்பதில் சோதனை மின்னூட்டம் q₀ மிகச் சிறியதாக (q₀ → 0) இருக்க வேண்டும்.<br><b>காரணம் (R):</b> சோதனை மின்னூட்டம் q₀ பெரிதாக இருந்தால், அது மூல மின்னூட்டம் Q-இன் மீது விசையைச் செலுத்தி அதன் ஆரம்ப அமைவிடத்தைக் கலைத்துவிடும்.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 0, "exp": "NCERT பிரிவு 1.7: மூல மின்னூட்டம் Q அதன் இடத்திலிருந்து நகராமல் இருக்க q₀ மிகச் சிறியதாக இருக்க வேண்டும். நடைமுறையில் Q-ஐ அதன் இடத்தில் நிறுத்திவைக்கும் குறிப்பிடப்படாத விசைகளால் இது சமாளிக்கப்படுகிறது."}, {"id": 65, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "NCERT நுணுக்கம்", "q": "மின்புலத்தின் உண்மையான இயற்பியல் முக்கியத்துவம் (true physical significance of electric field) எப்போது முழுமையாக வெளிப்படுகிறது?", "opts": ["சோதனை மின்னூட்டத்தின் மதிப்பைத் துல்லியமாக அளவிடும்போது", "கடத்திகளின் உள்ளே மின்புலம் பூச்சியமாகும்போது மட்டும்", "நிலையான மின்னூட்டங்களுக்கு இடையிலான கூலும் விசையைக் கணக்கிடும்போது மட்டும்", "நேரத்தைப் பொறுத்து மாறும் மின்காந்த நிகழ்வுகளில், முடுக்கப்பட்ட மின்னூட்டம் உருவாக்கும் மின்காந்த அலைகள் ஒளியின் வேகம் c-இல் பயணித்து கால தாமதத்துடன் (time delay) ஆற்றலைக் கடத்தும்போது"], "ans": 3, "exp": "NCERT பிரிவு 1.7.2: நிலைமின்னியலில் மின்புலம் வசதியானது மட்டுமே; ஆனால் முடுக்கப்பட்ட மின்னூட்டங்களில் ஏற்படும் விளைவு உடனடியாக அல்லாமல் ஒளியின் வேகம் c-இல் கால தாமதத்துடன் மின்காந்த அலைகளாக ஆற்றலைக் கடத்திச் செல்வதால் மின்புலம் ஒரு சுயாதீன இயற்பியல் உண்மையாகிறது."}, {"id": 66, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "படம் சார்ந்த வினா", "q": "NCERT பயிற்சி 1.13 (படம் 1.30)-இல் இரு இணையான மின்னூட்டத் தகடுகளுக்கு (மேல் தகடு +, கீழ் தகடு –) இடையிலான சீரான மின்புலத்தில் 1, 2, 3 ஆகிய மூன்று துகள்கள் ஒரே கிடைமட்டத் திசைவேகத்துடன் நுழைகின்றன. துகள்கள் 1 மற்றும் 2 மேல் தகட்டை நோக்கியும், துகள் 3 கீழ் தகட்டை நோக்கியும் (மிக அதிக செங்குத்து விலக்கத்துடன்) வளைகின்றன. இவற்றின் மின்னூட்டக் குறிகள் மற்றும் மிக அதிக மின்னூட்ட–நிறை விகிதம் (q/m) கொண்ட துகள் முறையே:", "opts": ["1: எதிர், 2: எதிர், 3: நேர்; அதிக q/m கொண்டது துகள் 3", "1: எதிர், 2: நேர், 3: எதிர்; அதிக q/m கொண்டது துகள் 1", "1: நேர், 2: நேர், 3: எதிர்; அதிக q/m கொண்டது துகள் 3", "1: எதிர், 2: எதிர், 3: நேர்; அதிக q/m கொண்டது துகள் 2"], "ans": 0, "exp": "மேல் தகடு (+) நோக்கி வளையும் 1 மற்றும் 2 எதிர் மின்னூட்டம் கொண்டவை; கீழ் தகடு (–) நோக்கி வளையும் 3 நேர் மின்னூட்டம் கொண்டது. செங்குத்து விலக்கம் y = (1/2)(q/m)E(x/v₀)² ⇒ y ∝ (q/m). துகள் 3 மிக அதிக விலக்கம் அடைவதால் அதற்கு அதிக q/m உள்ளது."}, {"id": 67, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு சீரான மின்புலம் E = 4000 N C⁻¹-இல், m = 10⁻³ kg நிறையும் q = 2 µC மின்னூட்டமும் கொண்ட ஒரு சிறிய ஊசல் குண்டு L நீளமுள்ள நூலில் தொங்கவிடப்பட்டுள்ளது. மின்புலம் கிடைமட்டமாகச் செயல்பட்டால், சமநிலையில் நூல் செங்குத்துடன் உருவாக்கும் கோணம் θ மற்றும் நூலில் ஏற்படும் இழுவிசை T ஆகியவை (g = 10 m s⁻²):", "opts": ["tan⁻¹(0.4); 1.08 × 10⁻² N", "tan⁻¹(0.8); 1.28 × 10⁻² N", "tan⁻¹(1.25); 1.28 × 10⁻² N", "tan⁻¹(0.8); 1.80 × 10⁻² N"], "ans": 1, "exp": "mg = 10⁻³ × 10 = 10⁻² N. qE = (2 × 10⁻⁶)(4000) = 0.8 × 10⁻² N. tan θ = qE / mg = 0.8 ⇒ θ = tan⁻¹(0.8). T = √[(mg)² + (qE)²] = 10⁻² √(1 + 0.64) = 1.28 × 10⁻² N."}, {"id": 68, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "பல கூற்றுகள்", "q": "மின்புலக் கோடுகளின் (Electric field lines) பண்புகள் குறித்து பின்வரும் கூற்றுகளைக் கருதுக:<br>I. மின்னூட்டமற்ற பகுதியில் நிலைமின்னியல் மின்புலக் கோடுகள் எவ்வித முறிவுகளும் இன்றி தொடர்ச்சியான வளைகோடுகளாக இருக்கும்.<br>II. இரு மின்புலக் கோடுகள் ஒருபோதும் ஒன்றையொன்று வெட்டிக்கொள்ளா.<br>III. நிலைமின்னியல் மின்புலக் கோடுகள் மூடிய வளையங்களை (closed loops) உருவாக்க மாட்டா; இது மின்புலத்தின் ஆற்றல் மாற்றாத் தன்மையின் (conservative nature) விளைவாகும்.<br>IV. மின்புலக் கோடுகள் ஒரு தளத்தில் மட்டும் அமையும் இருபரிமாண வளைகோடுகள் ஆகும்.<br>சரியான கூற்றுகள் எவை?", "opts": ["II, III மற்றும் IV மட்டும்", "I மற்றும் II மட்டும்", "I, II மற்றும் III மட்டும்", "I, II, III மற்றும் IV அனைத்தும்"], "ans": 2, "exp": "கூற்று IV தவறு: NCERT பிரிவு 1.8-இன்படி மின்புலக் கோடுகள் முப்பரிமாண வெளிக் கோடுகள் (space curves in 3D); நாம் தாளில் இருபரிமாணமாக வரைகிறோம். I, II மற்றும் III சரி."}, {"id": 69, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "NCERT நுணுக்கம்", "q": "ஒரு புள்ளி மின்னூட்டத்திலிருந்து r₁ மற்றும் r₂ தொலைவுகளில் ஒரு குறிப்பிட்ட திண்மக் கோணம் (solid angle) ΔΩ-ஐத் தாங்கும் இரு செங்குத்துப் பரப்புக் கூறுகள் ΔS₁ = r₁² ΔΩ மற்றும் ΔS₂ = r₂² ΔΩ வழியே செல்லும் மின்புலக் கோடுகளின் எண்ணிக்கை n சமமாக உள்ளது. இதிலிருந்து அலகுப் பரப்பு வழியே செல்லும் கோடுகளின் அடர்த்தி எவ்வாறு மாறுபடுகிறது? (NCERT படம் 1.13)", "opts": ["1/r² எனக் குறையும்; இது மின்புலத்தின் 1/r² சார்பைக் காட்டுகிறது", "தொலைவைப் பொறுத்து மாறாது", "1/r எனக் குறையும்", "1/r³ எனக் குறையும்"], "ans": 0, "exp": "NCERT பிரிவு 1.8: அலகுப் பரப்புக்கான கோடுகளின் எண்ணிக்கை = n / (r² ΔΩ). n மற்றும் ΔΩ மாறாததால் கோடுகளின் அடர்த்தி ∝ 1/r², இதுவே |E| ∝ 1/r² என்பதை விளக்குகிறது."}, {"id": 70, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "9 cm தொலைவில் உள்ள +16 µC மற்றும் –4 µC ஆகிய இரு புள்ளி மின்னூட்டங்களை இணைக்கும் கோட்டில் மின்புலம் பூச்சியமாகும் புள்ளி (null point) எங்கு அமையும்?", "opts": ["–4 µC-இலிருந்து 6 cm தொலைவில் (வெளியில்)", "–4 µC-இலிருந்து 3 cm தொலைவில் (இரு மின்னூட்டங்களுக்கு இடையில்)", "+16 µC-இலிருந்து 9 cm தொலைவில் (வெளியில்)", "–4 µC-இலிருந்து 9 cm தொலைவில் (+16 µC-க்கு எதிர்ப்புறம்)"], "ans": 3, "exp": "வேற்றின மின்னூட்டங்களுக்குச் சுழி மின்புலப் புள்ளி சிறிய மின்னூட்டத்திற்கு (–4 µC) வெளியில் அமையும். k(16)/(9 + x)² = k(4)/x² ⇒ 4/(9 + x) = 2/x ⇒ 2x = 9 + x ⇒ x = 9 cm (–4 µC-இலிருந்து வெளிப்புறம்)."}, {"id": 71, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "L நீளமுள்ள ஒரு தனி ஊசலின் குண்டு m நிறையும் +q மின்னூட்டமும் கொண்டது. இது கீழ்நோக்கிய சீரான மின்புலம் E-இல் அலைவுறும்போது அலைவு நேரம் T₁ ஆகவும், அதே மின்புலம் மேல்நோக்கி (qE < mg) திருப்பப்படும்போது அலைவு நேரம் T₂ ஆகவும் இருந்தால், (T₂ / T₁)² எதற்குச் சமம்?", "opts": ["√[(mg + qE) / (mg – qE)]", "(mg + qE) / (mg – qE)", "(mg – qE) / (mg + qE)", "1"], "ans": 1, "exp": "கீழ்நோக்கிய E-இல் g_eff1 = g + qE/m; மேல்நோக்கிய E-இல் g_eff2 = g – qE/m. T = 2π√(L/g_eff) ⇒ T² ∝ 1/g_eff. எனவே (T₂ / T₁)² = g_eff1 / g_eff2 = (mg + qE) / (mg – qE)."}, {"id": 72, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> தனித்த (discrete) மின்னூட்ட அமைப்பால் உருவாகும் மின்புலம், அத்தனித்த மின்னூட்டங்கள் அமைந்துள்ள புள்ளிகளிலேயே வரையறுக்கப்படாது.<br><b>கூற்று II:</b> ஒரு தொடர் பரப்பு மின்னூட்டப் பரவலுக்கு (surface charge distribution), அப்பரப்பைக் கடக்கும்போது மின்புலம் தொடர்ச்சியற்றதாக (discontinuous) இருக்கும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "NCERT 'Points to Ponder' (புள்ளி 10): தனித்த மின்னூட்டத்தின் இடத்தில் E → ∞ என்பதால் வரையறுக்கப்படாது; தொடர் பருமப் பரவலில் உள்ளே வரையறுக்கப்படும்; பரப்பு மின்னூட்டப் பரவலில் பரப்பின் இருபுறமும் E தொடர்ச்சியற்று மாறும். இரண்டும் சரி."}, {"id": 73, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு ஒழுங்கு அறுகோணத்தின் (regular hexagon) ஆறு முனைகளில் ஐந்து முனைகளில் தலா +q மின்னூட்டமும், ஆறாவது முனையில் –q மின்னூட்டமும் வைக்கப்பட்டுள்ளன. அறுகோணத்தின் மையத்தில் உருவாகும் தொகுபயன் மின்புலத்தின் எண்மதிப்பு எவ்வளவு?", "opts": ["6 k q / R²", "k q / R²", "2 k q / R²", "பூச்சியம்"], "ans": 2, "exp": "எதிரெதிர் முனைகளில் உள்ள இரு (+q, +q) இணைகளின் மின்புலங்கள் ஒன்றையொன்று சமன் செய்யும். மீதமுள்ள எதிரெதிர் இணையில் ஒரு முனையில் +q மற்றும் எதிரே –q உள்ளதால், இரண்டின் மின்புலங்களும் ஒரே திசையில் (–q நோக்கி) கூடும்: E = kq/R² + kq/R² = 2kq/R²."}, {"id": 74, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "படம் சார்ந்த வினா", "q": "இரு புள்ளி மின்னூட்டங்கள் q₁ மற்றும் q₂-ஐச் சுற்றியுள்ள மின்புலக் கோடுகள் வரையப்பட்டுள்ளன. q₁-இலிருந்து 12 கோடுகள் வெளிநோக்கிச் செல்கின்றன; அவற்றில் 4 கோடுகள் q₂-இல் முடிவடைகின்றன, மீதி 8 கோடுகள் முடிவிலிக்குச் செல்கின்றன. எனில் q₁ / q₂ விகிதம் என்ன?", "opts": ["+3", "–3", "–2", "–1 / 3"], "ans": 1, "exp": "மின்னூட்டத்தின் எண்மதிப்பு அதிலிருந்து புறப்படும்/முடிவடையும் கோடுகளின் எண்ணிக்கைக்கு நேர்விகிதத்தில் இருக்கும். q₁-இலிருந்து 12 கோடுகள் புறப்படுவதால் q₁ > 0 (+12 அலகு). q₂-இல் 4 கோடுகள் முடிவடைவதால் q₂ < 0 (–4 அலகு). எனவே q₁ / q₂ = +12 / (–4) = –3."}, {"id": 75, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "NCERT நுணுக்கம்", "q": "மைக்கேல் ஃபாரடே அறிமுகப்படுத்திய 'விசைக்கோடுகள்' (lines of force) என்ற பெயரை விட 'புலக்கோடுகள்' (field lines) என்பதே மிகவும் பொருத்தமானது என NCERT குறிப்பிடுவதன் முக்கியக் காரணம் என்ன?", "opts": ["மின்புலக் கோடுகளின் எண்ணிக்கை முடிவிலியாக இருப்பதால்", "மின்புலக் கோடுகள் எப்போதும் நேர்கோடுகளாக இருப்பதால்", "குறிப்பாகக் காந்தப்புலங்களில் விசையின் திசை புலக்கோட்டின் திசையில் அல்லாமல் அதற்குச் செங்குத்தாக இருப்பதால் 'விசைக்கோடுகள்' என்பது தவறான புரிதலைத் தரும்", "மின்புலக் கோடுகள் கற்பனையானவை என்பதால்"], "ans": 2, "exp": "NCERT பிரிவு 1.8: ஃபாரடே இவற்றை 'lines of force' என்றார்; ஆனால் குறிப்பாகக் காந்தப்புலங்களில் (F = qv × B) விசை புலத்திற்குச் செங்குத்தாக உள்ளதால் அச்சொல் தவறான புரிதலைத் தரும். எனவே 'field lines' என்பதே சிறந்தது."}, {"id": 76, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "v₀ கிடைமட்டத் திசைவேகத்துடன் ஒரு எலக்ட்ரான், L நீளமுள்ள இரு இணையான தகடுகளுக்கு இடையிலான செங்குத்துச் சீரான மின்புலம் E-க்குள் நுழைகிறது. தகடுகளை விட்டு வெளியேறும்போது எலக்ட்ரானின் பாதை கிடைமட்டத்துடன் உருவாக்கும் விலக்கக் கோணம் θ எனில், tan θ எதற்குச் சமம்?", "opts": ["e E L / (m v₀²)", "e E L² / (m v₀²)", "e E L / (2 m v₀²)", "2 e E L / (m v₀²)"], "ans": 0, "exp": "கிடைமட்டத் திசைவேகம் v_x = v₀ மாறாது; கடக்கும் நேரம் t = L / v₀. செங்குத்துத் திசைவேகம் v_y = a_y t = (eE/m)(L/v₀). எனவே tan θ = v_y / v_x = eEL / (m v₀²)."}, {"id": 77, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> ஒரு வளைந்த மின்புலக் கோட்டின் மீது ஓய்வு நிலையிலிருந்து விடப்படும் நேர் சோதனை மின்னூட்டம், அம்மின்புலக் கோட்டின் பாதையிலேயே எப்போதும் நகரும்.<br><b>காரணம் (R):</b> மின்புலக் கோட்டின் ஒவ்வொரு புள்ளியிலும் வரையப்படும் தொடுகோடு அப்புள்ளியில் மின்புலத்தின் (எனவே மின்விசை மற்றும் முடுக்கத்தின்) திசையைத் தருகிறது.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 3, "exp": "வளைந்த மின்புலக் கோட்டில் தொடுகோடு முடுக்கத்தின் திசையைத் தரும்; ஆனால் துகளுக்கு ஏற்கனவே கிடைத்த திசைவேகமும் வளைவின் மையநோக்குத் தேவையும் காரணமாக துகளின் பாதை வளைந்த மின்புலக் கோட்டைப் பின்பற்றாது (நேர்கோட்டு மின்புலக் கோட்டில் மட்டுமே பின்பற்றும்). எனவே (A) தவறு, (R) சரி."}, {"id": 78, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "q = +2 × 10⁻⁹ C மின்னூட்டம் கொண்ட ஒரு புள்ளி மின்னூட்டம் ஆதிப்புள்ளியில் உள்ளது. P(3 m, 4 m, 0) என்ற புள்ளியில் மின்புல வெக்டர் E என்ன?", "opts": ["(0.576 î + 0.432 ĵ) N C⁻¹", "(0.72 î + 0.96 ĵ) N C⁻¹", "(2.16 î + 2.88 ĵ) N C⁻¹", "(0.432 î + 0.576 ĵ) N C⁻¹"], "ans": 3, "exp": "r = 3î + 4ĵ m, |r| = 5 m. E = kq r / |r|³ = (9×10⁹)(2×10⁻⁹)(3î + 4ĵ) / 125 = (18/125)(3î + 4ĵ) = 0.144(3î + 4ĵ) = (0.432 î + 0.576 ĵ) N C⁻¹."}, {"id": 79, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "தவறான கூற்று", "q": "மின்புலம் மற்றும் அதன் பண்புகள் குறித்துப் பின்வரும் கூற்றுகளில் தவறானது எது?", "opts": ["ஒரு புள்ளி மின்னூட்டத்தால் உருவாகும் மின்புலத்தின் எண்மதிப்பு அதை மையமாகக் கொண்ட கோளப் பரப்பின் மீது எல்லாப் புள்ளிகளிலும் சமமாக இருக்கும் (கோளச் சமச்சீர்).", "மின்புலம் சோதனை மின்னூட்டம் q₀ கொண்டு வரையறுக்கப்பட்டாலும், அதன் மதிப்பு q₀-ஐச் சார்ந்ததல்ல.", "சீரான மின்புலப் பகுதியில் மின்புலக் கோடுகள் சம இடைவெளியுள்ள இணையான நேர்கோடுகளாக இருக்கும்.", "மின்புலத்தின் SI அலகு N C⁻¹ அல்லது V m⁻¹ மற்றும் அதன் பரிமாண வாய்பாடு [M L T⁻² A⁻¹] ஆகும்."], "ans": 3, "exp": "E = F / q ⇒ [E] = [MLT⁻²] / [AT] = [M L T⁻³ A⁻¹]. விருப்பம் D-இல் T⁻² எனத் தவறாக உள்ளது."}, {"id": 80, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு எண்ணெய்த்துளி m = 9.6 × 10⁻¹⁵ kg நிறையும், 12 அதிகப்படியான எலக்ட்ரான்களையும் கொண்டுள்ளது. அது புவியீர்ப்பு விசையை எதிர்த்து காற்றில் சமநிலையில் மிதக்கத் தேவையான சீரான செங்குத்து மின்புலத்தின் எண்மதிப்பு மற்றும் திசை யாது? (g = 10 m s⁻²)", "opts": ["6 × 10⁵ N C⁻¹, கீழ்நோக்கி", "5 × 10³ N C⁻¹, கீழ்நோக்கி", "5 × 10⁴ N C⁻¹, மேல்நோக்கி", "5 × 10⁴ N C⁻¹, கீழ்நோக்கி"], "ans": 3, "exp": "q = 12 × 1.6 × 10⁻¹⁹ = 1.92 × 10⁻¹⁸ C (எதிர் மின்னூட்டம்). சமநிலைக்கு qE = mg ⇒ E = (9.6 × 10⁻¹⁵ × 10) / (1.92 × 10⁻¹⁸) = 5 × 10⁴ N C⁻¹. எதிர் மின்னூட்டத்திற்கு மேல்நோக்கிய விசை கிடைக்க மின்புலம் கீழ்நோக்கிச் செயல்பட வேண்டும்."}, {"id": 81, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "பொருத்துக", "q": "பல்வேறு மின்னூட்ட அமைப்புகளை அவற்றின் மின்புலக் கோடுகளின் வடிவமைப்புடன் (NCERT படம் 1.14) பொருத்துக:<br><table class='match-tbl'><tr><th>பட்டியல் I (மின்னூட்ட அமைப்பு)</th><th>பட்டியல் II (மின்புலக் கோடுகள்)</th></tr><tr><td>A. தனித்த நேர் மின்னூட்டம் (+q)</td><td>1. சம இடைவெளியுள்ள இணையான நேர்கோடுகள்</td></tr><tr><td>B. இரு சம நேர் மின்னூட்டங்கள் (+q, +q)</td><td>2. ஆரவழியாக வெளிநோக்கிய நேர்கோடுகள்</td></tr><tr><td>C. மின் இருமுனை (+q, –q)</td><td>3. நடுவில் சுழிப்புள்ளியுடன் விலகிச் செல்லும் வளைகோடுகள்</td></tr><tr><td>D. சீரான மின்புலம்</td><td>4. +q-இல் தொடங்கி –q-இல் முடியும் கவர்ச்சி வளைகோடுகள்</td></tr></table>", "opts": ["A-3, B-2, C-4, D-1", "A-2, B-3, C-4, D-1", "A-2, B-4, C-3, D-1", "A-2, B-3, C-1, D-4"], "ans": 1, "exp": "+q → ஆரவழி வெளிநோக்கிய நேர்கோடுகள்; (+q, +q) → நடுவில் சுழிப்புள்ளியுடன் விலகும் வளைகோடுகள்; (+q, –q) → +q-இல் தொடங்கி –q-இல் முடியும் கோடுகள்; சீரான மின்புலம் → சம இடைவெளி இணை நேர்கோடுகள்."}, {"id": 82, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "a பக்க அளவு கொண்ட ஒரு சதுரத்தின் நான்கு மூலைகளில் கடிகாரத் திசையில் வரிசையாக +q, +2q, +3q மற்றும் +4q மின்னூட்டங்கள் வைக்கப்பட்டுள்ளன. சதுரத்தின் மையத்தில் தொகுபயன் மின்புலத்தின் எண்மதிப்பு எவ்வளவு?", "opts": ["2√2 k q / a²", "4 k q / a²", "4√2 k q / a²", "8 k q / a²"], "ans": 2, "exp": "மூலைக்கும் மையத்திற்கும் தொலைவு r = a/√2 ⇒ r² = a²/2. எதிரெதிர் (+q, +3q) இணையால் நிகர புலம் E₁ = k(3q–q)/(a²/2) = 4kq/a². மற்ற எதிரெதிர் (+2q, +4q) இணையால் E₂ = k(4q–2q)/(a²/2) = 4kq/a². E₁ மற்றும் E₂ ஒன்றுக்கொன்று 90° கோணத்தில் உள்ளதால் E_net = √(E₁² + E₂²) = 4√2 kq/a²."}, {"id": 83, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "Q மொத்த மின்னூட்டம் சீராகப் பரவியுள்ள R ஆரம் கொண்ட ஒரு மெல்லிய வட்ட வளையத்தின் அச்சில், அதன் மையத்திலிருந்து x தொலைவில் உள்ள புள்ளியில் மின்புலம் E = kQx / (R² + x²)³/² ஆகும். அச்சில் மின்புலம் பெருமமாக (maximum) இருக்கும் தொலைவு x மற்றும் அதன் பெரும மதிப்பு முறையே:", "opts": ["x = ±R / √2; E_max = 2 k Q / (3√3 R²)", "x = ±R / 2; E_max = 4 k Q / (5√5 R²)", "x = ±R; E_max = k Q / (2√2 R²)", "x = 0; E_max = k Q / R²"], "ans": 0, "exp": "dE/dx = 0 ⇒ (R² + x²)³/² – x · (3/2)(R² + x²)¹/²(2x) = 0 ⇒ R² + x² = 3x² ⇒ x = ±R/√2. பிரதியிட: E_max = kQ(R/√2) / (3R²/2)³/² = 2 kQ / (3√3 R²)."}, {"id": 84, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "படம் சார்ந்த வினா", "q": "ஒரு சீரற்ற மின்புலத்தில் வலப்புறம் செல்லச் செல்ல மின்புலக் கோடுகள் ஒன்றுக்கொன்று நெருக்கமாகக் குவிந்து செல்கின்றன (இடப்புறம் R-இல் இடைவெளி அதிகம், வலப்புறம் S-இல் இடைவெளி குறைவு). R மற்றும் S புள்ளிகளில் சம அளவுள்ள செங்குத்துப் பரப்புக் கூறுகள் வைக்கப்பட்டால், எது சரி?", "opts": ["E_S > E_R மற்றும் S-இல் வைக்கப்படும் சோதனை மின்னூட்டம் R-ஐ விட அதிக விசையை உணரும்", "மின்புலக் கோடுகளின் நெருக்கம் மின்புல வலிமையைக் குறிக்காது", "E_R > E_S", "E_R = E_S, ஆனால் திசைகள் மட்டும் மாறும்"], "ans": 0, "exp": "NCERT பிரிவு 1.8 (படம் 1.13): மின்புலக் கோடுகள் நெருக்கமாக உள்ள இடத்தில் (S) மின்புல வலிமை அதிகமாகவும், விலகி உள்ள இடத்தில் (R) குறைவாகவும் இருக்கும். எனவே E_S > E_R."}, {"id": 85, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "m நிறையும் +q மின்னூட்டமும் கொண்ட ஒரு துகள், சீரான மின்புலம் E-இல் ஓய்வு நிலையிலிருந்து விடப்பட்டு d தொலைவு நகர்கிறது. அது அடையும் இயக்க ஆற்றல் K மற்றும் உந்தம் p ஆகியவை முறையே:", "opts": ["q E d மற்றும் 2 m q E d", "q E / d மற்றும் √(2 m q E / d)", "(1/2) q E d மற்றும் √(m q E d)", "q E d மற்றும் √(2 m q E d)"], "ans": 3, "exp": "விசை F = qE. செய்யப்பட்ட வேலை = இயக்க ஆற்றல் K = F·d = qEd. உந்தம் p = √(2mK) = √(2mqEd)."}, {"id": 86, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "NCERT நுணுக்கம்", "q": "நேரத்தைப் பொறுத்து மாறும் மின்காந்தப் புலத்தின் மூலம் ஒன்று குறுகிய காலத்திற்கு இயக்கப்பட்டுப் பின்னர் அணைக்கப்பட்டால் (switched off), என்ன நிகழும் என NCERT (பிரிவு 1.7.2) கூறுகிறது?", "opts": ["அனைத்து மின்காந்தப் புலங்களும் விண்வெளியில் உடனடியாக மறைந்துவிடும்", "நிலைமின்னியல் புலம் மட்டும் எஞ்சியிருக்கும்", "அது ஆற்றலைக் கடத்திச் செல்லும் பரவும் மின்காந்தப் புலங்களை (propagating electromagnetic fields) விட்டுச் செல்லும்", "மின்னூட்டங்கள் அழிந்துவிடும்"], "ans": 2, "exp": "NCERT பிரிவு 1.7.2: மின் மற்றும் காந்தப் புலங்களுக்குத் தமக்கென சுயாதீன இயக்கவியல் (independent dynamics) உண்டு; எனவே மூலம் அணைக்கப்பட்ட பின்னரும் ஆற்றலைக் கடத்தும் பரவும் மின்காந்த அலைகள் விண்வெளியில் தொடர்ந்து செல்லும்."}, {"id": 87, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> ஒரு அமைப்பின் மொத்த மின்னூட்டம் பூச்சியமாக இருந்தால், அவ்வமைப்பைச் சுற்றியுள்ள அனைத்துப் புள்ளிகளிலும் மின்புலம் பூச்சியமாக இருக்க வேண்டும்.<br><b>கூற்று II:</b> மொத்த மின்னூட்டம் பூச்சியமான அமைப்பால் உருவாகும் மின்புலம், அமைப்பின் அளவை விட மிக அதிகத் தொலைவுகளில் 1/r²-ஐ விட வேகமாகக் குறையும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "NCERT 'Points to Ponder' (புள்ளி 11): மொத்த மின்னூட்டம் பூச்சியமான மின் இருமுனை போன்ற அமைப்புகளுக்கு மின்புலம் பூச்சியமல்ல; ஆனால் அதிகத் தொலைவில் அது 1/r²-ஐ விட வேகமாக (இருமுனைக்கு 1/r³) குறையும். கூற்று I தவறு, கூற்று II சரி."}, {"id": 88, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "y-அச்சில் y = +a மற்றும் y = –a புள்ளிகளில் தலா +q மின்னூட்டங்கள் வைக்கப்பட்டுள்ளன. x-அச்சில் உள்ள ஒரு புள்ளி (x, 0)-இல் தொகுபயன் மின்புலம் எவ்வளவு?", "opts": ["[2 k q x / (x² + a²)] î", "[2 k q x / (x² + a²)³/²] î", "[2 k q a / (x² + a²)³/²] î", "[k q x / (x² + a²)³/²] î"], "ans": 1, "exp": "ஒவ்வொரு மின்னூட்டத்தாலும் புலம் E₀ = kq / (x² + a²). y-கூறுகள் சமன் செய்யும்; x-கூறுகள் கூடும்: E = 2 E₀ cos θ î = 2 [kq / (x² + a²)] · [x / √(x² + a²)] î = [2kqx / (x² + a²)³/²] î."}, {"id": 89, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு சீரான மின்புலத்தில் ஒரு எலக்ட்ரான் மற்றும் ஒரு ஆல்ஃபா துகள் (m_α ≈ 4 m_p, q_α = +2e) ஒரே ஓய்வு நிலையிலிருந்து சம தொலைவு நகர அனுமதிக்கப்பட்டால், அவற்றின் இறுதி இயக்க ஆற்றல்களின் விகிதம் (K_e / K_α) மற்றும் எடுத்துக்கொள்ளும் நேரங்களின் விகிதம் (t_e / t_α) ஆகியவை முறையே:", "opts": ["1 : 2 மற்றும் √(m_e / 2 m_p)", "1 : 1 மற்றும் √(m_e / 4 m_p)", "1 : 2 மற்றும் √(2 m_e / m_p)", "2 : 1 மற்றும் √(m_e / 2 m_p)"], "ans": 0, "exp": "K = qEd ⇒ K_e / K_α = e / (2e) = 1 : 2. t = √(2dm / qE) ⇒ t_e / t_α = √[(m_e / e) / (4 m_p / 2e)] = √(m_e / 2 m_p)."}, {"id": 90, "sec": "1.7", "secName": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்", "fmt": "பல கூற்றுகள்", "q": "ஒரு நேர் புள்ளி மின்னூட்டம் +q-இலிருந்து வரும் மின்புலக் கோடுகள் குறித்துப் பின்வரும் கூற்றுகளைக் கருதுக:<br>I. மின்புலக் கோடுகள் +q-இல் தொடங்கி முடிவிலியில் (infinity) முடிவடையும்.<br>II. +q-ஐ மையமாகக் கொண்ட r மற்றும் 2r ஆரமுள்ள இரு கோளங்களைக் கடக்கும் மொத்த மின்புலக் கோடுகளின் எண்ணிக்கை சமமாக இருக்கும்.<br>III. 2r ஆரமுள்ள கோளத்தின் அலகுப் பரப்பைக் கடக்கும் கோடுகளின் எண்ணிக்கை, r ஆரமுள்ள கோளத்தில் உள்ளதை விட 1/4 பங்கு இருக்கும்.<br>IV. ஒரு மின்புலக் கோடு திடீரென இடையில் முறிந்தால், அப்புள்ளியில் மின்புலம் பூச்சியமாக இருக்க வேண்டும்.<br>சரியான கூற்றுகள் எவை?", "opts": ["II மற்றும் III மட்டும்", "I, II, III மற்றும் IV அனைத்தும்", "I, II மற்றும் III மட்டும்", "I மற்றும் II மட்டும்"], "ans": 2, "exp": "NCERT பிரிவு 1.8 & பயிற்சி 1.7: மின்னூட்டமற்ற பகுதியில் மின்புலக் கோடுகள் திடீரென முறிய முடியாது (முறிந்தால் அங்கு மின்புலம் பூச்சியம் என்பது அல்ல, மின்னூட்டம் இல்லாமல் கோடு முடிவடையாது; இது முரண்பாடு). I, II மற்றும் III சரியானவை."}, {"id": 91, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "சீரான மின்புலம் E = 3 × 10³ î N C⁻¹-இல், 10 cm பக்க அளவு கொண்ட ஒரு சதுரத்தின் தளம் yz-தளத்திற்கு இணையாக உள்ளபோது அதன் வழியே செல்லும் மின்பாயம் φ₁ மற்றும் அதன் தளத்தின் செங்குத்து x-அச்சுடன் 60° கோணம் உருவாக்கும்போது மின்பாயம் φ₂ ஆகியவை முறையே: (NCERT பயிற்சி 1.14)", "opts": ["15 N m² C⁻¹ மற்றும் 30 N m² C⁻¹", "30 N m² C⁻¹ மற்றும் 15√3 N m² C⁻¹", "30 N m² C⁻¹ மற்றும் 15 N m² C⁻¹", "300 N m² C⁻¹ மற்றும் 150 N m² C⁻¹"], "ans": 2, "exp": "S = (0.1)² = 10⁻² m². yz-தளத்திற்கு இணை எனில் பரப்பு வெக்டர் x-அச்சு வழியே (θ = 0°): φ₁ = E S cos 0° = (3 × 10³)(10⁻²) = 30 N m² C⁻¹. θ = 60° எனில் φ₂ = 30 cos 60° = 15 N m² C⁻¹."}, {"id": 92, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "ஒரு சீரான மின்புலம் E = (6î + 3ĵ + 4k̂) N C⁻¹ ஆனது yz-தளத்தில் அமைந்துள்ள 20 m² பரப்பளவு கொண்ட ஒரு சமதளப் பரப்பின் வழியே செல்கிறது. அப்பரப்பின் வழியே செல்லும் மின்பாயம் எவ்வளவு?", "opts": ["60 N m² C⁻¹", "80 N m² C⁻¹", "260 N m² C⁻¹", "120 N m² C⁻¹"], "ans": 3, "exp": "yz-தளத்தில் உள்ள பரப்பு வெக்டர் S = 20 î m². மின்பாயம் φ = E · S = (6î + 3ĵ + 4k̂) · (20î) = 120 N m² C⁻¹."}, {"id": 93, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "மின்பாயத்தின் (Electric flux) பரிமாண வாய்பாடு மற்றும் SI அலகுகள் முறையே:", "opts": ["[M L³ T⁻³ A⁻²]; N m² C⁻²", "[M L³ T⁻² A⁻¹]; V m⁻¹", "[M L³ T⁻³ A⁻¹]; N m² C⁻¹ அல்லது V m", "[M L² T⁻³ A⁻¹]; N m C⁻¹"], "ans": 2, "exp": "NCERT இயற்பியல் அளவுகள் அட்டவணை: φ = E·S ⇒ [φ] = [MLT⁻³A⁻¹][L²] = [M L³ T⁻³ A⁻¹]. SI அலகு: N m² C⁻¹ அல்லது V·m."}, {"id": 94, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "20 cm பக்க அளவு கொண்ட ஒரு கனசதுரத்தின் முகங்கள் ஆய அச்சுத் தளங்களுக்கு இணையாக உள்ளன. இது E = 3 × 10³ î N C⁻¹ என்ற சீரான மின்புலத்தில் வைக்கப்பட்டால், கனசதுரத்தின் வழியே செல்லும் நிகர மின்பாயம் எவ்வளவு? (NCERT பயிற்சி 1.15)", "opts": ["120 N m² C⁻¹", "பூச்சியம்", "240 N m² C⁻¹", "–120 N m² C⁻¹"], "ans": 1, "exp": "சீரான மின்புலத்தில் மூடிய கனசதுரத்தின் இடது முகத்தில் உள்ளே நுழையும் மின்பாயம் (–ES) மற்றும் வலது முகத்தில் வெளியேறும் மின்பாயம் (+ES) சமம் மற்றும் எதிரெதிர்; மற்ற 4 முகங்களில் φ = 0. எனவே நிகர மின்பாயம் = 0."}, {"id": 95, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு அரைக்கோளக் கிண்ணம் (open hemisphere), அதன் அடிவட்டத் தளத்திற்குச் செங்குத்தான சீரான மின்புலம் E-இல் வைக்கப்பட்டுள்ளது (மின்புலம் அடிவட்டம் வழியே நுழைந்து வளைந்த பரப்பு வழியே வெளியேறுகிறது). வளைந்த பரப்பின் வழியே செல்லும் மின்பாயம் எவ்வளவு?", "opts": ["πR² E", "4πR² E", "2πR² E", "பூச்சியம்"], "ans": 0, "exp": "மூடிய அரைக்கோளத்திற்கு உள்ளே மின்னூட்டம் இல்லாததால் φ_flat + φ_curved = 0. அடிவட்டப் பரப்பில் நுழையும் மின்பாயம் φ_flat = –E(πR²). எனவே வளைந்த பரப்பின் வழியே வெளியேறும் மின்பாயம் φ_curved = +πR² E (இது செங்குத்து வீழல் பரப்பு πR² × E-க்குச் சமம்)."}, {"id": 96, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "R ஆரம் மற்றும் h உயரம் கொண்ட ஒரு மூடிய கூம்பின் (cone) அச்சுக்குச் செங்குத்தாகச் சீரான மின்புலம் E செயல்படுகிறது. கூம்பின் அடிப்பரப்பு வழியே செல்லும் மின்பாயம் மற்றும் வளைபரப்பின் (curved surface) வழியே வெளியேறும் நிகர மின்பாயம் ஆகியவை முறையே:", "opts": ["0 மற்றும் E·R·h", "EπR² மற்றும் –EπR²", "0 மற்றும் 0", "E·R·h மற்றும் –E·R·h"], "ans": 2, "exp": "மின்புலம் கூம்பின் அச்சுக்குச் செங்குத்தாக (அடிவட்டத் தளத்திற்கு இணையாக) உள்ளதால் அடிப்பரப்பு வழியே φ_base = 0. மூடிய கூம்பின் மொத்த நிகர மின்பாயம் 0 என்பதால், வளைபரப்பின் வழியே நிகர மின்பாயமும் 0 ஆகும் (ஒரு பாதி வழியே நுழைந்து மறு பாதி வழியே வெளியேறும்)."}, {"id": 97, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> மின்பாயம் என்பது ஒரு ஸ்கேலர் அளவு, ஆனால் அதன் வரையறையில் பரப்புக் கூறு ΔS ஒரு வெக்டர் அளவாகக் கருதப்படுகிறது.<br><b>காரணம் (R):</b> மின்பாயம் Δφ = E · ΔS என்பது இரு வெக்டர்களின் புள்ளிப் பெருக்கமாகும் (dot product); ஒரு மூடிய பரப்பில் ஒவ்வொரு பரப்புக் கூறின் திசையும் மரபின்படி வெளிநோக்கிய செங்குத்து (outward normal) திசையில் எடுத்துக்கொள்ளப்படுகிறது.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 0, "exp": "NCERT பிரிவு 1.9: Δφ = E·ΔS = E ΔS cos θ என்பது இரு வெக்டர்களின் ஸ்கேலர் பெருக்கம். மூடிய பரப்பில் ΔS = ΔS n̂ என்பதில் n̂ எப்போதும் வெளிநோக்கிய செங்குத்து ஆகும்."}, {"id": 98, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "ஒரு சதுரத் தகட்டின் பரப்பளவு 0.2 m². அதன் தளம் E = 500 N C⁻¹ என்ற சீரான மின்புலத்துடன் 30° கோணத்தை உருவாக்குகிறது. அத்தகட்டின் வழியே செல்லும் மின்பாயம் எவ்வளவு?", "opts": ["50 N m² C⁻¹", "50√3 N m² C⁻¹", "25 N m² C⁻¹", "100 N m² C⁻¹"], "ans": 0, "exp": "கவனம் (Trap!): தளம் மின்புலத்துடன் உருவாக்கும் கோணம் 30° எனில், தளத்தின் செங்குத்து (பரப்பு வெக்டர்) மின்புலத்துடன் உருவாக்கும் கோணம் θ = 90° – 30° = 60°. எனவே φ = E S cos 60° = 500 × 0.2 × (1/2) = 50 N m² C⁻¹."}, {"id": 99, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "NCERT நுணுக்கம்", "q": "திரவப் பாய்விற்கும் (liquid flux v·ΔS) மின்பாயத்திற்கும் (electric flux E·ΔS) இடையிலான முக்கிய வேறுபாடு மற்றும் மின்புலக் கோடுகளின் எண்ணிக்கைக்கும் E·ΔS-க்கும் இடையிலான தொடர்பு குறித்து NCERT (பிரிவு 1.9) எதை வலியுறுத்துகிறது?", "opts": ["மின்பாயம் ஒரு வெக்டர் அளவு, திரவப் பாய்வு ஒரு ஸ்கேலர் அளவு", "மின்பாயத்தில் மின்னூட்டத் துகள்கள் இயற்பியல் ரீதியாகப் பாய்கின்றன; கோடுகளின் எண்ணிக்கை துல்லியமாக E·ΔS-க்குச் சமம்", "மின்பாயம் பரப்பின் திசையமைப்பைச் (orientation) சார்ந்ததல்ல", "மின்பாயத்தில் இயற்பியல் ரீதியாக எந்தப் பொருளும் பாய்வதில்லை; கோடுகளின் எண்ணிக்கை E·ΔS-க்கு நேர்விகிதத்தில் மட்டுமே உள்ளது (சமம் அல்ல), ஏனெனில் வரையும் கோடுகளின் எண்ணிக்கை நம் விருப்பத்தைப் பொறுத்தது"], "ans": 3, "exp": "NCERT பிரிவு 1.9 & அடிக்குறிப்பு: திரவப் பாய்வைப் போலல்லாமல் மின்பாயத்தில் எந்த இயற்பியல் பொருளும் பாய்வதில்லை. மேலும் கோடுகளின் எண்ணிக்கை EΔS-க்குச் சமம் எனக் கூறுவது தவறு; அது EΔS-க்கு நேர்விகிதத்தில் (proportional) உள்ளது."}, {"id": 100, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு உருளையின் அச்சு x-அச்சின் வழியே உள்ளது. அதன் இரு வட்ட முகங்கள் x = 0 மற்றும் x = L ஆகிய இடங்களில் உள்ளன. மின்புலம் E = E₀ (x/L) î எனில், உருளையின் வழியே செல்லும் நிகர வெளிநோக்கிய மின்பாயம் எவ்வளவு?", "opts": ["2 π R² E₀", "π R² E₀", "0", "π R² E₀ / 2"], "ans": 1, "exp": "வளைபரப்பில் E ⊥ dS ⇒ φ_curved = 0. இடது முகத்தில் (x = 0) E = 0 ⇒ φ_L = 0. வலது முகத்தில் (x = L) E = E₀ î மற்றும் dS = +πR² î ⇒ φ_R = π R² E₀. நிகர மின்பாயம் = π R² E₀."}, {"id": 101, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "a பக்க அளவு கொண்ட ஒரு கனசதுரத்தின் ஒரு மூலை ஆதிப்புள்ளியிலும், அதன் விளிம்புகள் +x, +y, +z அச்சுகளின் வழியேயும் அமைந்துள்ளன. மின்புலம் E = (αx î + βy ĵ) N C⁻¹ எனில், கனசதுரத்தின் வழியே செல்லும் நிகர மின்பாயம் எவ்வளவு?", "opts": ["(α + β) a³", "0", "(α – β) a³", "(α + β) a²"], "ans": 0, "exp": "x = 0 முகத்தில் E_x = 0; x = a முகத்தில் φ_x = (αa)(a²) = αa³. அதேபோல் y = 0 முகத்தில் E_y = 0; y = a முகத்தில் φ_y = (βa)(a²) = βa³. z-முகங்களில் E_z = 0. மொத்த மின்பாயம் = (α + β)a³."}, {"id": 102, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "ஒரு சீரான மின்புலம் E = 100 N C⁻¹-இல், R = 0.1 m ஆரம் கொண்ட ஒரு வட்டத் தகடு வைக்கப்பட்டுள்ளது. தகட்டின் பரப்பு வெக்டர் மின்புலத்துடன் உருவாக்கும் கோணம் 0°-லிருந்து 60°-ஆக மாற்றப்பட்டால், அதன் வழியே செல்லும் மின்பாயத்தில் ஏற்படும் சதவீதக் குறைவு எவ்வளவு?", "opts": ["25%", "13.4%", "50%", "86.6%"], "ans": 2, "exp": "φ₁ = ES cos 0° = ES. φ₂ = ES cos 60° = 0.5 ES. சதவீதக் குறைவு = [(ES – 0.5 ES) / ES] × 100% = 50%."}, {"id": 103, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "தவறான கூற்று", "q": "மின்பாயம் மற்றும் பரப்பு வெக்டர் குறித்துப் பின்வரும் கூற்றுகளில் தவறானது எது?", "opts": ["ஒரு வளைந்த பரப்பை மிகச் சிறிய சமதளப் பரப்புக் கூறுகளாகப் பிரித்து ஒவ்வொன்றிற்கும் பரப்பு வெக்டர் வரையறுக்கப்படுகிறது.", "θ = 90° எனும்போது மின்புலக் கோடுகள் பரப்புக்கு இணையாகச் செல்வதால் மின்பாயம் பூச்சியமாகும்.", "E ΔS cos θ என்பதை E⊥ ΔS (பரப்பின் செங்குத்து திசையில் உள்ள மின்புலக் கூறு × பரப்பு) எனவும் கருதலாம்.", "ஒரு மூடிய பரப்பிற்குள் மின்புலக் கோடுகள் நுழையும்போது அக்கூறின் மின்பாயம் நேர் (+) குறியுடனும், வெளியேறும்போது எதிர் (–) குறியுடனும் இருக்கும்."], "ans": 3, "exp": "மூடிய பரப்பில் பரப்பு வெக்டர் வெளிநோக்கிய செங்குத்து ஆகும். எனவே கோடுகள் உள்ளே நுழையும்போது θ > 90° ⇒ மின்பாயம் எதிர் (–); வெளியேறும்போது θ < 90° ⇒ மின்பாயம் நேர் (+). ஆகவே நான்காவது கூற்று தவறு."}, {"id": 104, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "மின்புலம் E = (2î + 4ĵ + 7k̂) N C⁻¹ கொண்ட பகுதியில், பரப்பு வெக்டர் S = (10ĵ – 5k̂) m² வழியே செல்லும் மின்பாயம் எவ்வளவு?", "opts": ["+75 N m² C⁻¹", "–5 N m² C⁻¹", "+35 N m² C⁻¹", "+5 N m² C⁻¹"], "ans": 3, "exp": "φ = E · S = (2)(0) + (4)(10) + (7)(–5) = 0 + 40 – 35 = +5 N m² C⁻¹."}, {"id": 105, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 1.23-இல் காட்டப்பட்டுள்ளபடி, சீரான மின்புலம் E-க்கு இணையாக அச்சு கொண்ட மூடிய உருளையின் இடது வட்ட முகம் (1), வலது வட்ட முகம் (2) மற்றும் வளைபரப்பு (3) ஆகியவற்றின் வழியே செல்லும் மின்பாயங்கள் (φ₁, φ₂, φ₃) முறையே (வட்டப் பரப்பு S):", "opts": ["–ES, +ES, E(2πrl)", "–ES, +ES, 0", "0, 0, E(2πrl)", "+ES, –ES, 0"], "ans": 1, "exp": "முகம் 1-இல் வெளிநோக்கிய செங்குத்து E-க்கு எதிர்த்திசையில் (θ = 180°) ⇒ φ₁ = –ES. முகம் 2-இல் E திசையில் (θ = 0°) ⇒ φ₂ = +ES. வளைபரப்பு 3-இல் E-க்கு செங்குத்து (θ = 90°) ⇒ φ₃ = 0."}, {"id": 106, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "x = a மற்றும் x = 2a ஆகிய தளங்களுக்கு இடையில் அமைந்துள்ள a = 0.1 m பக்க அளவு கொண்ட கனசதுரத்தில், மின்புலம் E_x = α x¹/², E_y = E_z = 0 (α = 800 N C⁻¹ m⁻¹/²) எனில், கனசதுரத்தின் வழியே செல்லும் நிகர மின்பாயம் எவ்வளவு? (NCERT எடுத்துக்காட்டு 1.10)", "opts": ["3.57 N m² C⁻¹", "2.10 N m² C⁻¹", "1.05 N m² C⁻¹", "0.525 N m² C⁻¹"], "ans": 2, "exp": "φ_net = E_R a² – E_L a² = α a² [(2a)¹/² – a¹/²] = α a⁵/² (√2 – 1) = 800 × (0.1)⁵/² × 0.414 = 800 × 0.003162 × 0.414 ≈ 1.05 N m² C⁻¹."}, {"id": 107, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> φ ≈ Σ E·ΔS என்ற கூடுதல் ΔS → 0 என்ற எல்லையில் மட்டுமே கணித ரீதியாகத் துல்லியமான தொகையீடாக (integral) மாறும்.<br><b>கூற்று II:</b> ஒரு மூடிய பரப்பின் வழியே செல்லும் நிகர மின்பாயம் பூச்சியமாக இருந்தால், அப்பரப்பின் ஒவ்வொரு புள்ளியிலும் மின்புலம் E பூச்சியமாக இருக்க வேண்டும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 1, "exp": "கூற்று I சரி (NCERT பிரிவு 1.9). கூற்று II தவறு: சீரான மின்புலத்தில் (E ≠ 0) உள்ள மூடிய உருளை அல்லது கனசதுரத்தின் நிகர மின்பாயம் பூச்சியமாகும், ஆனால் பரப்பில் E பூச்சியமல்ல."}, {"id": 108, "sec": "1.9", "secName": "1.9 மின்பாயம் (Electric Flux)", "fmt": "கணக்கீடு", "q": "x > 0 பகுதிக்கு E = +200 î N C⁻¹ மற்றும் x < 0 பகுதிக்கு E = –200 î N C⁻¹ என உள்ளது. 20 cm நீளமும் 5 cm ஆரமும் கொண்ட ஒரு நேர்வட்ட உருளையின் மையம் ஆதிப்புள்ளியிலும், அதன் அச்சு x-அச்சு வழியேயும் இருந்தால், உருளையின் வழியே செல்லும் மொத்த வெளிநோக்கிய மின்பாயம் எவ்வளவு? (NCERT எடுத்துக்காட்டு 1.11)", "opts": ["6.28 N m² C⁻¹", "0", "1.57 N m² C⁻¹", "3.14 N m² C⁻¹"], "ans": 3, "exp": "இரு தட்டையான முகங்களிலும் E மற்றும் வெளிநோக்கிய ΔS ஒரே திசையில் உள்ளதால் φ_L = φ_R = +200 × π(0.05)² = +1.57 N m² C⁻¹. வளைபரப்பில் φ = 0. மொத்த மின்பாயம் = 1.57 + 1.57 = 3.14 N m² C⁻¹."}, {"id": 109, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "A(0, 0, –15 cm) புள்ளியில் q_A = +2.5 × 10⁻⁷ C மற்றும் B(0, 0, +15 cm) புள்ளியில் q_B = –2.5 × 10⁻⁷ C ஆகிய இரு மின்னூட்டங்கள் உள்ளன. அமைப்பின் மொத்த மின்னூட்டம் மற்றும் மின் இருமுனைத் திருப்புத்திறன் வெக்டர் (p) முறையே: (NCERT பயிற்சி 1.9)", "opts": ["0; –7.5 × 10⁻⁸ k̂ C m", "0; –3.75 × 10⁻⁸ k̂ C m", "5 × 10⁻⁷ C; –7.5 × 10⁻⁸ k̂ C m", "0; +7.5 × 10⁻⁸ k̂ C m"], "ans": 0, "exp": "மொத்த மின்னூட்டம் = q_A + q_B = 0. தொலைவு 2a = 30 cm = 0.30 m. p = q × 2a = 2.5×10⁻⁷ × 0.30 = 7.5 × 10⁻⁸ C m. திசை எப்போதும் –q (B, +z) இலிருந்து +q (A, –z) நோக்கி, அதாவது –k̂ திசையில்! எனவே p = –7.5 × 10⁻⁸ k̂ C m."}, {"id": 110, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "5.0 mm இடைவெளியில் வைக்கப்பட்டுள்ள ±10 µC மின்னூட்டங்களால் ஆன மின் இருமுனையின் மையத்திலிருந்து 15 cm தொலைவில், (a) அச்சுக்கோட்டில் (+q பக்கத்தில்) மற்றும் (b) நடுவரைத் தளத்தில் உள்ள மின்புலங்களின் எண்மதிப்புகள் முறையே: (NCERT எடுத்துக்காட்டு 1.9)", "opts": ["1.33 × 10⁵ N C⁻¹ மற்றும் 2.6 × 10⁵ N C⁻¹", "2.6 × 10⁵ N C⁻¹ மற்றும் 1.33 × 10⁵ N C⁻¹", "2.6 × 10⁶ N C⁻¹ மற்றும் 1.33 × 10⁶ N C⁻¹", "5.2 × 10⁵ N C⁻¹ மற்றும் 2.6 × 10⁵ N C⁻¹"], "ans": 1, "exp": "p = 10⁻⁵ × 5 × 10⁻³ = 5 × 10⁻⁸ C m; r = 0.15 m (r >> a). E_axial = 2kp / r³ = 2(9×10⁹)(5×10⁻⁸)/(0.15)³ ≈ 2.67 × 10⁵ N C⁻¹ (NCERT: 2.6 × 10⁵). E_eq = E_axial / 2 ≈ 1.33 × 10⁵ N C⁻¹."}, {"id": 111, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "4 × 10⁻⁹ C m இருமுனைத் திருப்புத்திறன் கொண்ட ஒரு மின் இருமுனை, 5 × 10⁴ N C⁻¹ எண்மதிப்பு கொண்ட சீரான மின்புலத்துடன் 30° கோணத்தில் அமைந்துள்ளது. அதன் மீது செயல்படும் திருப்புவிசையின் எண்மதிப்பு எவ்வளவு? (NCERT பயிற்சி 1.10)", "opts": ["2 × 10⁻⁴ N m", "10⁻⁵ N m", "10⁻⁴ N m", "1.732 × 10⁻⁴ N m"], "ans": 2, "exp": "τ = p E sin θ = (4 × 10⁻⁹)(5 × 10⁴) sin 30° = 2 × 10⁻⁴ × (1/2) = 10⁻⁴ N m."}, {"id": 112, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "ஒரு சிறிய மின் இருமுனையின் அச்சுக்கோட்டில் r தொலைவில் உள்ள மின்புலம் E₁-ம், நடுவரைத் தளத்தில் r தொலைவில் உள்ள மின்புலம் E₂-ம் ஆகும். E₁ மற்றும் E₂ வெக்டர்களுக்கு இடையிலான கோணம் மற்றும் |E₁| / |E₂| விகிதம் முறையே:", "opts": ["180° மற்றும் 2", "90° மற்றும் 2", "0° மற்றும் 2", "180° மற்றும் 1/2"], "ans": 0, "exp": "E_axial = +2kp / r³ (p திசையில்) மற்றும் E_eq = –kp / r³ (p-க்கு எதிர்த்திசையில்). எனவே E₁ மற்றும் E₂ எதிரெதிர் திசைகளில் (180°) உள்ளன; |E₁|/|E₂| = 2."}, {"id": 113, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "NCERT நுணுக்கம்", "q": "'புள்ளி இருமுனை' (Point dipole) என்பது எவ்வாறு வரையறுக்கப்படுகிறது?", "opts": ["சீரான மின்புலத்தில் உள்ள எந்தவொரு முனைவற்ற மூலக்கூறும்", "2a → 0 மற்றும் q → ∞ ஆகிய எல்லைகளில், பெருக்கற்பலன் p = 2aq ஒரு வரையறுக்கப்பட்ட (finite) மதிப்பாக இருக்கும் இருமுனை; இதற்கு E = 2kp/r³ அனைத்து r-க்கும் துல்லியமானது", "2a = 1 m மற்றும் q = 1 C கொண்ட இருமுனை", "2a → 0 மற்றும் q → 0 ஆகும்போது p = 0 ஆகும் இருமுனை"], "ans": 1, "exp": "NCERT பிரிவு 1.10.1: 2a → 0 மற்றும் q → ∞ ஆகும்போது p = 2aq வரையறுக்கப்பட்ட மதிப்பாக இருக்கும் அமைப்பே புள்ளி இருமுனை. இதற்கு r >> a தோராயமின்றி அனைத்து r-க்கும் 1/r³ வாய்பாடுகள் துல்லியமாகப் பொருந்தும்."}, {"id": 114, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "ஒரு சிறிய மின் இருமுனையின் அச்சுக்கோட்டில் r₁ தொலைவிலும், நடுவரைத் தளத்தில் r₂ தொலைவிலும் மின்புலங்களின் எண்மதிப்புகள் சமமாக இருந்தால், r₁ / r₂ விகிதம் எவ்வளவு?", "opts": ["2²/³", "2", "2¹/²", "2¹/³"], "ans": 3, "exp": "2kp / r₁³ = kp / r₂³ ⇒ (r₁ / r₂)³ = 2 ⇒ r₁ / r₂ = 2¹/³."}, {"id": 115, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> உலர்ந்த தலைமுடியில் சீவிய நெகிழிச் சீப்பு, மின்நடுநிலையான சிறிய காகிதத் துண்டுகளைக் கவர்கிறது.<br><b>காரணம் (R):</b> மின்னூட்டம் பெற்ற சீப்பு காகிதத் துண்டில் மின்புலத்தின் திசையில் ஒரு நிகர இருமுனைத் திருப்புத்திறனைத் தூண்டுகிறது (முனைவாக்கம்); மேலும் சீப்பின் மின்புலம் சீரற்றதாக (non-uniform) இருப்பதால் அத்தூண்டப்பட்ட இருமுனை அதிகரிக்கும் மின்புலத் திசையில் (சீப்பை நோக்கி) நிகர கவர்ச்சி விசையை உணர்கிறது.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 0, "exp": "NCERT பிரிவு 1.11: சீப்பு காகிதத்தை முனைவாக்கம் செய்து p || E இருமுனையைத் தூண்டுகிறது. சீப்பின் புலம் சீரற்றது என்பதால் p || E நிலையில் இருமுனை அதிகரிக்கும் புலத்தின் திசையில் (சீப்பை நோக்கி) நிகர விசையைப் பெறுகிறது."}, {"id": 116, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "ஒரு மின் இருமுனையின் மையத்திலிருந்து r தொலைவில், இருமுனைத் திருப்புத்திறன் வெக்டர் p-உடன் θ கோணம் உருவாக்கும் பொதுவான புள்ளி P-இல் உள்ள மின்புலத்தின் எண்மதிப்பு E = (kp/r³)√(1 + 3 cos²θ) ஆகும். அப்புள்ளியில் தொகுபயன் மின்புலம் E ஆனது நிலை வெக்டர் r-உடன் உருவாக்கும் கோணம் α எனில், tan α எதற்குச் சமம்?", "opts": ["(1/2) cot θ", "tan θ", "2 tan θ", "(1/2) tan θ"], "ans": 3, "exp": "ஆரவழிக் கூறு E_r = 2kp cos θ / r³, செங்குத்துக் கூறு E_θ = kp sin θ / r³. எனவே tan α = E_θ / E_r = (sin θ) / (2 cos θ) = (1/2) tan θ."}, {"id": 117, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள இருமுனை நிலைகளை பட்டியல் II-இல் உள்ள விசை/திருப்புவிசை விளைவுகளுடன் பொருத்துக:<br><table class='match-tbl'><tr><th>பட்டியல் I</th><th>பட்டியல் II</th></tr><tr><td>A. சீரான மின்புலத்தில் θ = 0°</td><td>1. τ = 0, F = 0 (நிலையற்ற சமநிலை)</td></tr><tr><td>B. சீரான மின்புலத்தில் θ = 180°</td><td>2. τ = 0, அதிகரிக்கும் E திசையில் நிகர விசை</td></tr><tr><td>C. சீரற்ற மின்புலத்தில் p || E</td><td>3. τ = 0, குறையும் E திசையில் நிகர விசை</td></tr><tr><td>D. சீரற்ற மின்புலத்தில் p எதிர்-இணை E</td><td>4. τ = 0, F = 0 (நிலையான சமநிலை)</td></tr></table>", "opts": ["A-4, B-1, C-2, D-3", "A-4, B-1, C-3, D-2", "A-2, B-3, C-4, D-1", "A-1, B-4, C-2, D-3"], "ans": 0, "exp": "NCERT பிரிவு 1.11 (படம் 1.20): சீரான புலத்தில் θ=0° நிலையான சமநிலை, θ=180° நிலையற்ற சமநிலை. சீரற்ற புலத்தில் p || E எனில் அதிகரிக்கும் புலத் திசையிலும், p எதிர்-இணை E எனில் குறையும் புலத் திசையிலும் நிகர விசை செயல்படும்."}, {"id": 118, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "l பக்க அளவு கொண்ட சமபக்க முக்கோணத்தின் மூன்று முனைகளிலும் +q, +q மற்றும் –2q மின்னூட்டங்கள் வைக்கப்பட்டுள்ளன. இவ்வமைப்பின் தொகுபயன் மின் இருமுனைத் திருப்புத்திறனின் எண்மதிப்பு எவ்வளவு?", "opts": ["√2 q l", "q l", "√3 q l", "2 q l"], "ans": 2, "exp": "–2q என்பதை இரு –q மின்னூட்டங்களாகப் பிரித்தால், 60° கோணத்தில் அமைந்த தலா p = ql மதிப்புடைய இரு இருமுனைகள் கிடைக்கும். தொகுபயன் p_net = √(p² + p² + 2p² cos 60°) = √3 p = √3 ql."}, {"id": 119, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "p = (3î + 4ĵ) × 10⁻⁹ C m என்ற மின் இருமுனை, E = (2î – 5ĵ) × 10⁴ N C⁻¹ என்ற சீரான மின்புலத்தில் வைக்கப்பட்டுள்ளது. அதன் மீது செயல்படும் திருப்புவிசை வெக்டர் τ என்ன?", "opts": ["–0.7 × 10⁻⁴ k̂ N m", "–2.3 × 10⁻⁴ k̂ N m", "+2.3 × 10⁻⁴ k̂ N m", "–1.4 × 10⁻⁴ k̂ N m"], "ans": 1, "exp": "τ = p × E = [(3î + 4ĵ) × (2î – 5ĵ)] × 10⁻⁵ = [(3)(–5) – (4)(2)] k̂ × 10⁻⁵ = (–15 – 8) × 10⁻⁵ k̂ = –23 × 10⁻⁵ k̂ = –2.3 × 10⁻⁴ k̂ N m."}, {"id": 120, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "பல கூற்றுகள்", "q": "முனைவுள்ள (polar) மற்றும் முனைவற்ற (non-polar) மூலக்கூறுகள் குறித்துப் பின்வரும் கூற்றுகளைக் கருதுக (NCERT பிரிவு 1.10.2):<br>I. CO₂ மற்றும் CH₄ ஆகியவற்றில் நேர் மற்றும் எதிர் மின்னூட்ட மையங்கள் ஒன்றாகப் பொருந்துவதால் அவற்றின் நிரந்தர இருமுனைத் திருப்புத்திறன் பூச்சியமாகும்.<br>II. முனைவற்ற மூலக்கூறுகளில் புற மின்புலம் செலுத்தப்பட்டாலும் அவை இருமுனைத் திருப்புத்திறனைப் பெறுவதில்லை.<br>III. நீர் மூலக்கூறு (H₂O) ஒரு முனைவுள்ள மூலக்கூறாகும்; புற மின்புலம் இல்லாதபோதும் இதற்கு நிரந்தர இருமுனைத் திருப்புத்திறன் உண்டு.<br>IV. நேர் புள்ளி மின்னூட்டத் தொகுப்பின் மையம் r_cm = (Σ q_i r_i) / (Σ q_i) என நிறை மையத்தைப் போலவே வரையறுக்கப்படுகிறது.<br>சரியான கூற்றுகள் எவை?", "opts": ["I மற்றும் III மட்டும்", "I, II, III மற்றும் IV அனைத்தும்", "I, III மற்றும் IV மட்டும்", "II, III மற்றும் IV மட்டும்"], "ans": 2, "exp": "கூற்று II தவறு: முனைவற்ற மூலக்கூறுகள் (CO₂, CH₄) புற மின்புலம் செலுத்தப்படும்போது தூண்டப்பட்ட இருமுனைத் திருப்புத்திறனைப் பெறுகின்றன. I, III மற்றும் IV அனைத்தும் சரி."}, {"id": 121, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "p இருமுனைத் திருப்புத்திறனும் I நிலைமத் திருப்புத்திறனும் கொண்ட ஒரு மின் இருமுனை, சீரான மின்புலம் E-இல் அதன் நிலையான சமநிலையிலிருந்து மிகச் சிறிய கோணம் θ திருப்பி விடப்படுகிறது. அதன் தனிச்சீரிசை அலைவுகளின் (SHM) அலைவு நேரம் T எவ்வளவு?", "opts": ["2π √(I / pE)", "π √(I / pE)", "2π √(pE / I)", "2π √(I / 2pE)"], "ans": 0, "exp": "மீள் திருப்புவிசை τ = –pE sin θ ≈ –pE θ (சிறிய θ-க்கு). I α = –pE θ ⇒ ω² = pE / I ⇒ T = 2π / ω = 2π √(I / pE)."}, {"id": 122, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "2 cm நீளமுள்ள ஒரு மின் இருமுனை, சீரான மின்புலம் E = 10⁵ N C⁻¹-உடன் 30° கோணத்தில் உள்ளபோது 4 N m திருப்புவிசையை உணர்கிறது. இருமுனையில் உள்ள ஒவ்வொரு மின்னூட்டத்தின் எண்மதிப்பு எவ்வளவு?", "opts": ["2 mC", "4 mC", "8 mC", "0.4 mC"], "ans": 1, "exp": "τ = q (2a) E sin 30° ⇒ 4 = q × (2 × 10⁻²) × 10⁵ × (1/2) = 1000 q ⇒ q = 4 × 10⁻³ C = 4 mC."}, {"id": 123, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "NCERT நுணுக்கம்", "q": "சீரான மின்புலத்தில் உள்ள மின் இருமுனையின் மீது செயல்படும் திருப்புவிசை (couple) குறித்து NCERT பிரிவு 1.11 குறிப்பிடும் முக்கிய இயக்கவியல் பண்பு எது?", "opts": ["திருப்புவிசை எப்போதும் மின்புலத்தின் திசையிலேயே செயல்படும்", "திருப்புவிசை இருமுனையை மின்புலத்திற்குச் செங்குத்தாக நிலைநிறுத்த முயலும்", "திருப்புவிசையின் மதிப்பு ஆதிப்புள்ளியின் (origin) தேர்வைப் பொறுத்து மாறுபடும்", "நிகர விசை பூச்சியமாக உள்ளதால், திருப்புவிசை (இரட்டை) ஆதிப்புள்ளியின் தேர்வைச் சார்ந்ததல்ல (independent of origin)"], "ans": 3, "exp": "NCERT பிரிவு 1.11: ஒரு அமைப்பின் மீதான நிகர விசை பூச்சியமாக இருக்கும்போது, அதன் மீதான திருப்புவிசை (couple) ஆதிப்புள்ளியின் தேர்வைச் சார்ந்ததல்ல. மேலும் அது இருமுனையை E திசையில் நிலைநிறுத்த முயலும்."}, {"id": 124, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "2a நீளமுள்ள இருமுனையின் அச்சுக்கோட்டில் மையத்திலிருந்து r = 2a தொலைவில் உள்ள புள்ளியில், துல்லியமான மின்புல வாய்பாடு E_exact மற்றும் குறுகிய இருமுனை தோராய வாய்பாடு E_approx ஆகியவற்றின் விகிதம் (E_exact / E_approx) என்ன?", "opts": ["1", "4 / 3", "16 / 9", "9 / 16"], "ans": 2, "exp": "E_exact = 2kpr / (r² – a²)²; E_approx = 2kp / r³. விகிதம் = r⁴ / (r² – a²)² = [r² / (r² – a²)]². r = 2a எனில் [4a² / 3a²]² = (4/3)² = 16/9."}, {"id": 125, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "இரு சிறிய மின் இருமுனைகள் p₁ மற்றும் p₂ ஆகியவை ஒரே அச்சில் (coaxial) r தொலைவில் ஒரே திசையில் வைக்கப்பட்டுள்ளன. அவற்றுக்கு இடையிலான நிலைமின்னியல் கவர்ச்சி விசையின் எண்மதிப்பு எதற்குச் சமம்?", "opts": ["6 k p₁ p₂ / r⁴", "3 k p₁ p₂ / r⁴", "2 k p₁ p₂ / r³", "6 k p₁ p₂ / r³"], "ans": 0, "exp": "p₁-ஆல் r தொலைவில் அச்சுக்கோட்டில் புலம் E = 2kp₁/r³. சீரற்ற புலத்தில் p₂ மீதான விசை F = p₂ (dE/dr) = p₂ · (–6kp₁ / r⁴). எண்மதிப்பு |F| = 6 k p₁ p₂ / r⁴ (கவர்ச்சி)."}, {"id": 126, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "p = 10⁻⁷ C m இருமுனைத் திருப்புத்திறன் கொண்ட ஒரு மின் இருமுனை z-அச்சு வழியே உள்ளது. z-அச்சு வழியே மின்புலம் சீராக அதிகரிக்கிறது (dE/dz = 10⁵ N C⁻¹ m⁻¹). இருமுனையின் மீது செயல்படும் நிகர விசை மற்றும் திருப்புவிசை ஆகியவை முறையே:", "opts": ["10⁻² N (–z திசையில்); 0", "10⁻¹² N (+z திசையில்); 0", "0; 10⁻² N m", "10⁻² N (+z திசையில்); 0"], "ans": 3, "exp": "p || E என்பதால் θ = 0° ⇒ திருப்புவிசை τ = 0. நிகர விசை F = p (dE/dz) = 10⁻⁷ × 10⁵ = 10⁻² N (அதிகரிக்கும் மின்புலத் திசையில், அதாவது +z திசையில்)."}, {"id": 127, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "ஒரு மின் இருமுனையின் திருப்புத்திறன் பரிமாண வாய்பாடு (Dimensional formula) மற்றும் அதன் CGS நடைமுறை அலகு 'டிபை' (Debye) ஆகியவை குறித்து எது சரி?", "opts": ["[L T⁻¹ A] மற்றும் SI அலகு C m⁻¹", "[L T A] மற்றும் SI அலகு C m", "[M L T A] மற்றும் SI அலகு N m", "[L² T A] மற்றும் SI அலகு C m²"], "ans": 1, "exp": "NCERT இயற்பியல் அளவுகள் அட்டவணை: p = q × 2a ⇒ [p] = [AT][L] = [L T A]; SI அலகு: C m."}, {"id": 128, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "தவறான கூற்று", "q": "மின் இருமுனையின் மின்புலம் குறித்துப் பின்வரும் கூற்றுகளில் தவறானது எது?", "opts": ["அதிகத் தொலைவுகளில் (r >> a) இருமுனையின் மின்புலம் 1/r³ எனக் குறைகிறது.", "இருமுனையின் மின்புலத்தின் எண்மதிப்பு மற்றும் திசை ஆகியவை தொலைவு r-ஐ மட்டுமல்லாமல், நிலை வெக்டர் r-க்கும் இருமுனைத் திருப்புத்திறன் p-க்கும் இடையிலான கோணத்தையும் சார்ந்துள்ளன.", "இருமுனையின் நடுவரைத் தளத்தில் (equatorial plane) எந்தவொரு புள்ளியிலும் மின்புலம் இருமுனைத் திருப்புத்திறன் p-க்கு இணையாக (அதே திசையில்) இருக்கும்.", "இருமுனையின் அச்சுக்கோட்டில் (+q பக்கத்திலும் –q பக்கத்திலும்) வெளியில் உள்ள புள்ளிகளில் மின்புலம் p-இன் திசையிலேயே இருக்கும்."], "ans": 2, "exp": "நடுவரைத் தளத்தில் E = –kp/r³, அதாவது மின்புலம் p-க்கு எதிர்த்திசையில் (antiparallel) இருக்கும், அதே திசையில் அல்ல. எனவே மூன்றாவது கூற்று தவறு."}, {"id": 129, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "p மற்றும் √3 p ஆகிய இருமுனைத் திருப்புத்திறன்கள் கொண்ட இரு சிறிய மின் இருமுனைகள் ஆதிப்புள்ளியில் ஒன்றுக்கொன்று செங்குத்தாக (முறையே x மற்றும் y அச்சுகளின் வழியே) வைக்கப்பட்டுள்ளன. அவற்றின் தொகுபயன் இருமுனைத் திருப்புத்திறன் x-அச்சுடன் உருவாக்கும் கோணம் மற்றும் தொகுபயன் மதிப்பு முறையே:", "opts": ["60° மற்றும் 2p", "30° மற்றும் 2p", "60° மற்றும் 4p", "45° மற்றும் √4 p"], "ans": 0, "exp": "p_net = √(p² + (√3 p)²) = √(4p²) = 2p. tan θ = (√3 p) / p = √3 ⇒ θ = 60°."}, {"id": 130, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> ஒரு சீரான மின்புலத்தில் உள்ள மின் இருமுனையின் மீது நிகர விசை எப்போதும் பூச்சியமாக இருக்கும்; ஆனால் திருப்புவிசை பூச்சியமாகவோ அல்லது பூச்சியமற்றதாகவோ இருக்கலாம்.<br><b>கூற்று II:</b> ஒரு சீரற்ற மின்புலத்தில் உள்ள மின் இருமுனையின் மீது திருப்புவிசை எப்போதும் பூச்சியமற்றதாகவே இருக்கும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 1, "exp": "NCERT பிரிவு 1.11: சீரற்ற மின்புலத்தில் p ஆனது E-க்கு இணையாகவோ (0°) அல்லது எதிர்-இணையாகவோ (180°) இருந்தால் திருப்புவிசை பூச்சியமாக இருக்கும் (ஆனால் நிகர விசை பூச்சியமல்ல). எனவே கூற்று I சரி, கூற்று II தவறு."}, {"id": 131, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "ஒரு மின் இருமுனையின் மையத்தில் (–q மற்றும் +q-இன் நடுப்புள்ளி, தொலைவு 2a) உள்ள மின்புலத்தின் எண்மதிப்பு மற்றும் திசை யாது?", "opts": ["பூச்சியம்", "k q / a²; p-க்கு எதிர்த்திசையில்", "2 k q / a²; p-க்கு எதிர்த்திசையில்", "2 k q / a²; p-இன் திசையில்"], "ans": 2, "exp": "நடுப்புள்ளியில் +q-ஆல் உருவாகும் புலம் –q நோக்கியும் (–p̂), –q-ஆல் உருவாகும் புலம் –q நோக்கியும் (–p̂) செயல்படும். எனவே E = kq/a² + kq/a² = 2kq/a² (p-க்கு எதிர்த்திசையில், அதாவது +q-இலிருந்து –q நோக்கி)."}, {"id": 132, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "படம் சார்ந்த வினா", "q": "ஒரு மின் இருமுனையின் மையத்திலிருந்து r தொலைவில் (r >> a) உள்ள புள்ளியில், மின்புலம் E-இன் எண்மதிப்புக்கும் தொலைவு r-க்கும் இடையிலான வரைபடத்தில் log E vs log r நேர்கோட்டின் சாய்வு (slope) எவ்வளவு?", "opts": ["+3", "–3", "–2", "–1"], "ans": 1, "exp": "E ∝ r⁻³ ⇒ log E = C – 3 log r. எனவே log E vs log r வரைபடத்தின் சாய்வு = –3. (புள்ளி மின்னூட்டத்திற்கு இது –2 ஆகும்)."}, {"id": 133, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "ஒரு சிறிய மின் இருமுனை p-இன் நடுவரைத் தளத்தில் r தொலைவில் உள்ள ஒரு புள்ளி மின்னூட்டம் +Q-இன் மீது செயல்படும் விசை F ஆகும். தொலைவை 2r ஆக உயர்த்தினால் புதிய விசை என்னவாகும்?", "opts": ["F / 16", "F / 4", "F / 2", "F / 8"], "ans": 3, "exp": "F = Q E_eq = Q (kp / r³) ⇒ F ∝ 1/r³. தொலைவு 2r ஆனால் விசை F' = F / 2³ = F / 8."}, {"id": 134, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "சீரான மின்புலம் E-இல் உள்ள ஒரு மின் இருமுனையின் திருப்புவிசை, பெருமத் திருப்புவிசையில் சரிபாதியாக (τ_max / 2) இருக்கும்போது, p மற்றும் E-க்கு இடையிலான கோணம் θ எவ்வளவு?", "opts": ["60° அல்லது 120°", "30° அல்லது 150°", "45° அல்லது 135°", "30° மட்டும்"], "ans": 1, "exp": "τ = τ_max sin θ = (1/2) τ_max ⇒ sin θ = 1/2 ⇒ θ = 30° அல்லது 150°."}, {"id": 135, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "கணக்கீடு", "q": "ஒரு மின் இருமுனை p = 2 × 10⁻⁸ C m, சீரான மின்புலம் E = 10⁵ N C⁻¹-இல் உள்ளது. இருமுனையை நிலையான சமநிலையிலிருந்து (θ = 0°) நிலையற்ற சமநிலைக்கு (θ = 180°) சுழற்றத் தேவையான வேலை (W) எவ்வளவு?", "opts": ["0", "1 × 10⁻³ J", "4 × 10⁻³ J", "2 × 10⁻³ J"], "ans": 2, "exp": "W = ∫₀^π pE sin θ dθ = pE (1 – cos 180°) = 2pE = 2 × (2 × 10⁻⁸) × 10⁵ = 4 × 10⁻³ J."}, {"id": 136, "sec": "1.10", "secName": "1.10–1.11 மின் இருமுனை & திருப்புவிசை", "fmt": "NCERT நுணுக்கம்", "q": "ஒரு நேர் புள்ளி மின்னூட்டம் +Q-இன் மின்புலத்தில், அதிலிருந்து r தொலைவில் உள்ள ஒரு மின் இருமுனை, அதன் இருமுனைத் திருப்புத்திறன் வெக்டர் p ஆனது +Q-இலிருந்து வெளிநோக்கிய மின்புலத்தின் திசையிலேயே (p || E) இருக்குமாறு வைக்கப்பட்டுள்ளது. அவ்விருமுனையின் மீது செயல்படும் நிகர விசை எந்தத் திசையில் இருக்கும்?", "opts": ["+Q-ஐ நோக்கி (கவர்ச்சி)", "r-க்குச் செங்குத்தாக", "பூச்சியம்", "+Q-இலிருந்து விலகி (விலக்கு)"], "ans": 0, "exp": "+Q-இன் மின்புலம் +Q-க்கு அருகில் அதிகமாகவும் தொலைவில் குறைவாகவும் இருக்கும் (அதிகரிக்கும் புலம் +Q நோக்கி உள்ளது). p || E எனில் –q மின்னூட்டம் +Q-க்கு அருகிலும் +q தொலைவிலும் இருக்கும்; எனவே –q மீதான கவர்ச்சி விசை +q மீதான விலக்கு விசையை விட அதிகம் ⇒ நிகர விசை +Q-ஐ நோக்கி இருக்கும்."}, {"id": 137, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "பொருத்துக", "q": "தொடர் மின்னூட்ட அடர்த்திகளை அவற்றின் SI அலகுகள் மற்றும் பரிமாண வாய்பாடுகளுடன் பொருத்துக (NCERT பிரிவு 1.12):<br><table class='match-tbl'><tr><th>பட்டியல் I</th><th>பட்டியல் II</th></tr><tr><td>A. நீள மின்னூட்ட அடர்த்தி (λ)</td><td>1. C m⁻³ ; [L⁻³ T A]</td></tr><tr><td>B. பரப்பு மின்னூட்ட அடர்த்தி (σ)</td><td>2. C m⁻¹ ; [L⁻¹ T A]</td></tr><tr><td>C. பரும மின்னூட்ட அடர்த்தி (ρ)</td><td>3. C m⁻² ; [L⁻² T A]</td></tr><tr><td>D. பரப்புக் கூறு வெக்டர் (ΔS)</td><td>4. m² ; [L²]</td></tr></table>", "opts": ["A-3, B-2, C-1, D-4", "A-2, B-1, C-3, D-4", "A-1, B-3, C-2, D-4", "A-2, B-3, C-1, D-4"], "ans": 3, "exp": "λ = ΔQ/Δl (C m⁻¹, [L⁻¹TA]); σ = ΔQ/ΔS (C m⁻², [L⁻²TA]); ρ = ΔQ/ΔV (C m⁻³, [L⁻³TA]); ΔS (m², [L²])."}, {"id": 138, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> தொடர் மின்னூட்டப் பரவலில் வரையறுக்கப்படும் பரப்பு மின்னூட்ட அடர்த்தி σ = ΔQ / ΔS என்பது நுண்ணளவு (microscopic) மின்னூட்டக் குவாண்டமாக்கலையும் தொடர்ச்சியின்மையையும் புறக்கணிக்கிறது.<br><b>காரணம் (R):</b> ΔS என்ற பரப்புக் கூறு பேரளவில் மிகச் சிறியதாகவும், அதே சமயம் நுண்ணளவில் மிக அதிக எண்ணிக்கையிலான எலக்ட்ரான்களை உள்ளடக்கும் அளவு பெரியதாகவும் தேர்ந்தெடுக்கப்படுகிறது.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 0, "exp": "NCERT பிரிவு 1.12: Δl, ΔS, ΔV ஆகிய கூறுகள் பேரளவில் மிகச் சிறியதாகவும், நுண்ணளவில் ஏராளமான மின்னூட்டத் துகள்களை உள்ளடக்கியதாகவும் எடுத்துக்கொள்ளப்படுவதால் σ, λ, ρ ஆகியவை பேரளவு சராசரி அடர்த்திகளாகும்."}, {"id": 139, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு மின்காப்புக் கோளத்தில் பரும மின்னூட்ட அடர்த்தி ρ(r) = k r என ஆரத்தைப் பொறுத்து மாறுகிறது (இங்கு k ஒரு மாறிலி). அக்கோளத்தில் உள்ள மொத்த மின்னூட்டம் Q எவ்வளவு?", "opts": ["2 π k R⁴", "4 π k R⁴ / 3", "π k R⁴", "π k R³"], "ans": 2, "exp": "dQ = ρ(r) · 4πr² dr = (kr)(4πr² dr) = 4πk r³ dr. தொகையிட: Q = ∫₀^R 4πk r³ dr = 4πk (R⁴ / 4) = π k R⁴."}, {"id": 140, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கணக்கீடு", "q": "λ என்ற சீரான நீள மின்னூட்ட அடர்த்தி கொண்ட R ஆரமுள்ள ஒரு அரைவட்டக் கம்பி வில்லின் (semicircular arc) மையத்தில் உருவாகும் மின்புலத்தின் எண்மதிப்பு எவ்வளவு?", "opts": ["λ / (2πε₀ R)", "√2 λ / (4πε₀ R)", "λ / (4πε₀ R)", "λ / (πε₀ R)"], "ans": 0, "exp": "மைய கோணம் α கொண்ட வில்லின் மையத்தில் மின்புலம் E = (2kλ / R) sin(α/2). அரைவட்டத்திற்கு α = π ⇒ sin(π/2) = 1. எனவே E = 2kλ / R = 2λ / (4πε₀ R) = λ / (2πε₀ R)."}, {"id": 141, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கணக்கீடு", "q": "L நீளமுள்ள ஒரு மெல்லிய நேர்க் கம்பியில் x = 0 முதல் x = L வரை நீள மின்னூட்ட அடர்த்தி λ(x) = λ₀ (x / L)² என மாறுகிறது. அக்கம்பியில் உள்ள மொத்த மின்னூட்டம் எவ்வளவு?", "opts": ["λ₀ L / 2", "λ₀ L / 3", "λ₀ L / 4", "λ₀ L"], "ans": 1, "exp": "Q = ∫₀^L λ(x) dx = (λ₀ / L²) ∫₀^L x² dx = (λ₀ / L²) (L³ / 3) = λ₀ L / 3."}, {"id": 142, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கணக்கீடு", "q": "R₁ மற்றும் R₂ ஆரங்கள் கொண்ட இரு கோளகக் கூடுகளில் சம அளவு மின்னூட்டம் Q சீராகப் பரவியுள்ளது. அவற்றின் பரப்பு மின்னூட்ட அடர்த்திகளின் விகிதம் (σ₁ / σ₂) எவ்வளவு?", "opts": ["R₁ / R₂", "(R₁ / R₂)²", "R₂ / R₁", "(R₂ / R₁)²"], "ans": 3, "exp": "σ = Q / (4πR²) ⇒ σ ∝ 1 / R². எனவே σ₁ / σ₂ = (R₂ / R₁)²."}, {"id": 143, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு கால்வட்ட (quarter-circle) கம்பி வில்லின் மீது Q மின்னூட்டம் சீராகப் பரவியுள்ளது. அவ்வில்லின் மையத்தில் உருவாகும் மின்புலத்தின் எண்மதிப்பு எவ்வளவு?", "opts": ["2√2 k Q / (π R²)", "4 k Q / (π R²)", "√2 k Q / (π R²)", "2 k Q / (π R²)"], "ans": 0, "exp": "கால்வட்ட நீளம் l = πR/2 ⇒ λ = 2Q/(πR). E = (2kλ/R) sin(45°) = [2k(2Q/πR)/R](1/√2) = 2√2 kQ / (πR²)."}, {"id": 144, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "NCERT நுணுக்கம்", "q": "பரும மின்னூட்ட அடர்த்தி ρ(r) கொண்ட ஒரு தொடர் மின்னூட்டப் பரவலால், r' தொலைவில் உள்ள புள்ளி P-இல் உருவாகும் தொகுபயன் மின்புலத்திற்கான சரியான கோவை (NCERT சமன்பாடு 1.27) எது?", "opts": ["E ≈ (1/4πε₀) Σ (ρ / r'²) r̂'", "E ≈ (1/4πε₀) Σ (ρ ΔV / r'³) r̂'", "E ≈ (1/4πε₀) Σ (ρ ΔV / r') r̂'", "E ≈ (1/4πε₀) Σ (ρ ΔV / r'²) r̂'"], "ans": 3, "exp": "NCERT சமன்பாடு 1.27: ΔV பருமக் கூறிலுள்ள மின்னூட்டம் ρΔV. அதனால் புள்ளி P-இல் மின்புலம் ΔE = (1/4πε₀)(ρΔV / r'²) r̂', இங்கு r̂' என்பது மின்னூட்டக் கூறிலிருந்து P நோக்கிய அலகு வெக்டர். அனைத்துக் கூறுகளுக்கும் கூட்ட வேண்டும்."}, {"id": 145, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு மெல்லிய வட்ட வளையத்தில் முதல் அரைவட்டத்தில் +λ நீள மின்னூட்ட அடர்த்தியும், இரண்டாம் அரைவட்டத்தில் –λ நீள மின்னூட்ட அடர்த்தியும் சீராகப் பரவியுள்ளன. வளையத்தின் மையத்தில் தொகுபயன் மின்புலத்தின் எண்மதிப்பு எவ்வளவு?", "opts": ["2λ / (πε₀ R)", "λ / (2πε₀ R)", "λ / (πε₀ R)", "பூச்சியம்"], "ans": 2, "exp": "+λ அரைவட்டத்தின் புலம் λ/(2πε₀R) (–λ பக்கம் நோக்கி); –λ அரைவட்டத்தின் புலமும் அதே திசையில் λ/(2πε₀R). இரண்டும் கூடி E_net = 2 × [λ/(2πε₀R)] = λ / (πε₀ R)."}, {"id": 146, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> தொடர் மின்னூட்டப் பரவலின் கருத்தாக்கம் என்பது இயந்திரவியலில் நாம் திரவங்களின் அடர்த்தியைத் தொடர்ச்சியான பாய்மமாகக் கருதுவதைப் போன்றதே ஆகும்.<br><b>கூற்று II:</b> கூலும் விதி மற்றும் மேற்பொருந்துதல் தத்துவத்தைப் பயன்படுத்தி தனித்த மின்னூட்டங்களுக்கு மட்டுமே மின்புலம் காண முடியும்; தொடர் மின்னூட்டப் பரவல்களுக்கு அவற்றைப் பயன்படுத்த முடியாது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 1, "exp": "NCERT பிரிவு 1.12: கூற்று I சரி. கூற்று II தவறு: கூலும் விதி மற்றும் மேற்பொருந்துதல் தத்துவத்தைப் பயன்படுத்தி தனித்த, தொடர் அல்லது இரண்டும் கலந்த எந்தவொரு மின்னூட்டப் பரவலுக்கும் மின்புலத்தைக் காண முடியும்."}, {"id": 147, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு மெல்லிய வட்டத் தகட்டில் பரப்பு மின்னூட்ட அடர்த்தி σ(r) = σ₀ (1 – r/R) என மாறுகிறது. அத்தகட்டின் மீதுள்ள மொத்த மின்னூட்டம் எவ்வளவு?", "opts": ["π R² σ₀", "π R² σ₀ / 3", "π R² σ₀ / 2", "2 π R² σ₀ / 3"], "ans": 1, "exp": "dQ = σ(r) · 2πr dr = 2πσ₀ (r – r²/R) dr. Q = 2πσ₀ [r²/2 – r³/(3R)]₀^R = 2πσ₀ (R²/2 – R²/3) = 2πσ₀ (R²/6) = π R² σ₀ / 3."}, {"id": 148, "sec": "1.12", "secName": "1.12 தொடர் மின்னூட்டப் பரவல்", "fmt": "கணக்கீடு", "q": "a ஆரம் கொண்ட ஒரு திண்மக் கோளத்தில் சீரான பரும மின்னூட்ட அடர்த்தி ρ உள்ளது. இக்கோளத்தை உருக்கி சம அளவுள்ள 8 சிறிய கோளங்களாக மாற்றும்போது மொத்த மின்னூட்டம் மாறாமல் இருந்தால், ஒவ்வொரு சிறிய கோளத்தின் பரும மின்னூட்ட அடர்த்தி மற்றும் பரப்பு மின்னூட்ட அடர்த்தி (மின்னூட்டம் மேற்பரப்பில் மட்டும் இருந்தால்) எவ்வாறு மாறும்?", "opts": ["ρ மாறாது; σ இருமடங்காகும்", "ρ மாறாது; σ பாதியாகும்", "ρ பாதியாகும்; σ பாதியாகும்", "ρ எட்டு மடங்காகும்; σ மாறாது"], "ans": 1, "exp": "8 × (4/3)πr³ = (4/3)πa³ ⇒ r = a/2. ஒவ்வொரு சிறிய கோளத்தின் மின்னூட்டம் q = Q/8, பருமன் V' = V/8 ⇒ ρ' = q/V' = ρ (மாறாது). மேற்பரப்பில் இருந்தால் σ' = (Q/8) / [4π(a/2)²] = (Q/8)/(πa²) = (1/2)[Q/(4πa²)] = σ/2 (பாதியாகும்)."}, {"id": 149, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "10 cm பக்க அளவு கொண்ட ஒரு சதுரத்தின் மையத்திற்கு நேர் மேலே 5 cm தொலைவில் +10 µC புள்ளி மின்னூட்டம் வைக்கப்பட்டுள்ளது. அச்சதுரத்தின் வழியே செல்லும் மின்பாயத்தின் எண்மதிப்பு எவ்வளவு? (NCERT பயிற்சி 1.17)", "opts": ["1.88 × 10⁵ N m² C⁻¹", "9.42 × 10⁴ N m² C⁻¹", "3.76 × 10⁵ N m² C⁻¹", "1.13 × 10⁶ N m² C⁻¹"], "ans": 0, "exp": "இச்சதுரத்தை 10 cm விளிம்பு கொண்ட கனசதுரத்தின் ஒரு முகமாகக் கருதினால், +10 µC அதன் மையத்தில் உள்ளது. ஒரு முகத்தின் வழியே φ = q / (6ε₀) = (10 × 10⁻⁶) / (6 × 8.854 × 10⁻¹²) ≈ 1.88 × 10⁵ N m² C⁻¹."}, {"id": 150, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு புள்ளி மின்னூட்டம் q ஆனது a பக்க அளவு கொண்ட கனசதுரத்தின் ஒரு மூலையில் (corner) வைக்கப்பட்டுள்ளது. அக்கனசதுரத்தின் வழியே செல்லும் மொத்த மின்பாயம் மற்றும் அம்மூலையைத் தொடாத (opposite) ஒரு முகத்தின் வழியே செல்லும் மின்பாயம் ஆகியவை முறையே:", "opts": ["q / (4ε₀) மற்றும் q / (12ε₀)", "q / (8ε₀) மற்றும் q / (48ε₀)", "q / (8ε₀) மற்றும் q / (24ε₀)", "q / (6ε₀) மற்றும் q / (24ε₀)"], "ans": 2, "exp": "மூலையில் உள்ள q-ஐ முழுமையாக மூட 8 கனசதுரங்கள் தேவை ⇒ ஒரு கனசதுரத்தின் வழியே φ_cube = q / (8ε₀). மூலையைத் தொடும் 3 முகங்களில் E || முகம் என்பதால் φ = 0. மீதமுள்ள சமச்சீரான 3 எதிர் முகங்களில் பாயம் சமமாகப் பிரிவதால் ஒரு எதிர் முகத்தின் வழியே φ_face = (1/3)(q / 8ε₀) = q / (24ε₀)."}, {"id": 151, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு கருப்புப் பெட்டியின் (black box) மேற்பரப்பில் அளக்கப்பட்ட நிகர வெளிநோக்கிய மின்பாயம் 8.0 × 10³ N m² C⁻¹ ஆகும். பெட்டியின் உள்ளே உள்ள நிகர மின்னூட்டம் என்ன? மேலும் நிகர வெளிநோக்கிய மின்பாயம் பூச்சியமாக இருந்தால் என்ன முடிவு செய்யலாம்? (NCERT பயிற்சி 1.16)", "opts": ["0.70 µC; உள்ளே மின்னூட்டமே இல்லை", "0.07 µC; உள்ளே மின்னூட்டமே இல்லை என உறுதியாகக் கூறலாம்", "7.08 × 10⁻⁹ C; உள்ளே நிகர மின்னூட்டம் பூச்சியம்", "0.07 µC; உள்ளே உள்ள நிகர மின்னூட்டம் பூச்சியம் என மட்டுமே கூறலாம் (சம அளவு + மற்றும் – மின்னூட்டங்கள் இருக்கலாம்)"], "ans": 3, "exp": "q = ε₀ φ = (8.854 × 10⁻¹²)(8.0 × 10³) = 7.08 × 10⁻⁸ C ≈ 0.07 µC. φ = 0 எனில் q_net = 0 என்று மட்டுமே கூறலாம்; உள்ளே மின்னூட்டங்களே இல்லை என்று கூற முடியாது."}, {"id": 152, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "10.0 cm ஆரமுள்ள கோள காஸியன் பரப்பின் மையத்தில் உள்ள புள்ளி மின்னூட்டம் –1.0 × 10³ N m² C⁻¹ மின்பாயத்தை உருவாக்குகிறது. கோளத்தின் ஆரம் இருமடங்காக்கப்பட்டால் (20.0 cm) புதிய மின்பாயம் என்ன, மேலும் புள்ளி மின்னூட்டத்தின் மதிப்பு என்ன? (NCERT பயிற்சி 1.19)", "opts": ["–1.0 × 10³ N m² C⁻¹ மற்றும் –8.85 nC", "–2.5 × 10² N m² C⁻¹ மற்றும் +8.85 nC", "–1.0 × 10³ N m² C⁻¹ மற்றும் –8.85 µC", "–4.0 × 10³ N m² C⁻¹ மற்றும் –8.85 nC"], "ans": 0, "exp": "காஸ் விதிப்படி மின்பாயம் மூடிய பரப்பின் அளவைச் சார்ந்ததல்ல; எனவே ஆரம் இருமடங்கானாலும் φ = –1.0 × 10³ N m² C⁻¹ மாறாது. q = ε₀ φ = (8.854 × 10⁻¹²)(–10³) = –8.854 × 10⁻⁹ C = –8.85 nC."}, {"id": 153, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கூற்று – காரணம்", "q": "<b>கூற்று (A):</b> காஸ் விதி ∮ E · dS = q_in / ε₀ என்பதில் இடதுபுறம் உள்ள மின்புலம் E என்பது காஸியன் பரப்பிற்கு உள்ளே உள்ள மின்னூட்டங்களால் மட்டுமே உருவாகிறது.<br><b>காரணம் (R):</b> காஸியன் பரப்பிற்கு வெளியே உள்ள மின்னூட்டங்கள் அப்பரப்பின் வழியே பூச்சிய நிகர மின்பாயத்தை மட்டுமே பங்களிக்கின்றன.", "opts": ["(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-வின் சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-வின் சரியான விளக்கமல்ல", "(A) சரி, ஆனால் (R) தவறு", "(A) தவறு, ஆனால் (R) சரி"], "ans": 3, "exp": "NCERT பிரிவு 1.13 (புள்ளி iii): மிக முக்கியமான நுணுக்கம்! இடதுபுறம் உள்ள மின்புலம் E என்பது உள்ளே மற்றும் வெளியே உள்ள <b>அனைத்து</b> மின்னூட்டங்களாலும் உருவாகும் தொகுபயன் மின்புலம் ஆகும். ஆனால் வலதுபுறம் q_in உள்ளே உள்ள மின்னூட்டம் மட்டுமே. எனவே (A) தவறு, (R) சரி."}, {"id": 154, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "பல கூற்றுகள்", "q": "காஸ் விதி மற்றும் காஸியன் பரப்பு குறித்துப் பின்வரும் கூற்றுகளைக் கருதுக (NCERT பிரிவு 1.13):<br>I. காஸ் விதி எந்தவொரு வடிவம் அல்லது அளவு கொண்ட மூடிய பரப்பிற்கும் பொருந்தும்.<br>II. காஸியன் பரப்பு எந்தவொரு தனித்த (discrete) மின்னூட்டத்தின் வழியேயும் செல்லக் கூடாது.<br>III. காஸியன் பரப்பு ஒரு தொடர் மின்னூட்டப் பரவலின் (continuous charge distribution) வழியே செல்லலாம்.<br>IV. காஸ் விதி மீறப்பட்டால், அது கூலும் விதியின் எதிர்-இருமடி (1/r²) சார்பிலிருந்து விலகுவதைக் குறிக்கும்.<br>சரியான கூற்றுகள் எவை?", "opts": ["I மற்றும் IV மட்டும்", "I, II, III மற்றும் IV அனைத்தும்", "II, III மற்றும் IV மட்டும்", "I, II மற்றும் IV மட்டும்"], "ans": 1, "exp": "NCERT பிரிவு 1.13 புள்ளிகள் (i), (iv) மற்றும் (vi): நான்கு கூற்றுகளுமே முற்றிலும் சரியானவை."}, {"id": 155, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு முடிவிலா நீளமுள்ள நேர் மின்னூட்டக் கம்பி, தன்னிடமிருந்து 2 cm தொலைவில் 9 × 10⁴ N C⁻¹ மின்புலத்தை உருவாக்குகிறது. அக்கம்பியின் நீள மின்னூட்ட அடர்த்தி (λ) எவ்வளவு? (NCERT பயிற்சி 1.22)", "opts": ["0.05 µC m⁻¹", "0.2 µC m⁻¹", "1.0 µC m⁻¹", "0.1 µC m⁻¹"], "ans": 3, "exp": "E = λ / (2πε₀ r) = 2kλ / r ⇒ λ = E r / (2k) = (9 × 10⁴ × 2 × 10⁻²) / (2 × 9 × 10⁹) = 10⁻⁷ C m⁻¹ = 0.1 µC m⁻¹."}, {"id": 156, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "2.4 m விட்டம் கொண்ட சீராக மின்னூட்டப்பட்ட கடத்தும் கோளத்தின் பரப்பு மின்னூட்ட அடர்த்தி 80.0 µC m⁻² ஆகும். கோளத்தின் மொத்த மின்னூட்டம் மற்றும் அதன் பரப்பிலிருந்து வெளியேறும் மொத்த மின்பாயம் ஆகியவை முறையே: (NCERT பயிற்சி 1.21)", "opts": ["5.80 × 10⁻³ C மற்றும் 6.55 × 10⁸ N m² C⁻¹", "2.90 × 10⁻³ C மற்றும் 3.26 × 10⁸ N m² C⁻¹", "1.45 × 10⁻³ C மற்றும் 1.63 × 10⁸ N m² C⁻¹", "1.45 × 10⁻⁴ C மற்றும் 1.63 × 10⁷ N m² C⁻¹"], "ans": 2, "exp": "R = 2.4 / 2 = 1.2 m. Q = σ · 4πR² = (80 × 10⁻⁶) × 4 × 3.1416 × (1.2)² = 1.447 × 10⁻³ C ≈ 1.45 × 10⁻³ C. φ = Q / ε₀ = (1.447 × 10⁻³) / (8.854 × 10⁻¹²) ≈ 1.63 × 10⁸ N m² C⁻¹."}, {"id": 157, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "10 cm ஆரம் கொண்ட ஒரு கடத்தும் கோளத்தின் மையத்திலிருந்து 20 cm தொலைவில் உள்ள மின்புலம் 1.5 × 10³ N C⁻¹ ஆகவும் ஆரவழியாக உள்நோக்கியும் உள்ளது. அக்கோளத்தின் மீதுள்ள நிகர மின்னூட்டம் எவ்வளவு? (NCERT பயிற்சி 1.20)", "opts": ["–6.67 µC", "–1.67 nC", "+6.67 nC", "–6.67 nC"], "ans": 3, "exp": "புலம் உள்நோக்கி இருப்பதால் மின்னூட்டம் எதிர் (–). E = k|q| / r² ⇒ |q| = (1.5 × 10³ × (0.2)²) / (9 × 10⁹) = 60 / (9 × 10⁹) = 6.67 × 10⁻⁹ C ⇒ q = –6.67 nC."}, {"id": 158, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "இரு பெரிய மெல்லிய உலோகத் தகடுகள் ஒன்றுக்கொன்று இணையாகவும் அருகருகேயும் வைக்கப்பட்டுள்ளன. அவற்றின் உட்புறப் பரப்புகளில் எதிரெதிர் குறியுடன் 17.0 × 10⁻²² C m⁻² எண்மதிப்பு கொண்ட பரப்பு மின்னூட்ட அடர்த்திகள் உள்ளன. முதல் தகட்டின் வெளிப்புறம், இரண்டாவது தகட்டின் வெளிப்புறம் மற்றும் இரு தகடுகளுக்கு இடையே உள்ள மின்புலங்கள் முறையே: (NCERT பயிற்சி 1.23)", "opts": ["1.92 × 10⁻¹⁰, 1.92 × 10⁻¹⁰ மற்றும் 0 N C⁻¹", "0, 0 மற்றும் 1.92 × 10⁻¹⁰ N C⁻¹", "0.96 × 10⁻¹⁰, 0.96 × 10⁻¹⁰ மற்றும் 1.92 × 10⁻¹⁰ N C⁻¹", "0, 0 மற்றும் 0.96 × 10⁻¹⁰ N C⁻¹"], "ans": 1, "exp": "வெளிப்புறப் பகுதிகளில் +σ/2ε₀ மற்றும் –σ/2ε₀ ஒன்றையொன்று சமன் செய்து E = 0 ஆகும். இரு தகடுகளுக்கு இடையே இரண்டும் ஒரே திசையில் கூடி E = σ/ε₀ = (17.0 × 10⁻²²) / (8.854 × 10⁻¹²) = 1.92 × 10⁻¹⁰ N C⁻¹."}, {"id": 159, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "சீரான நேர் நீள மின்னூட்ட அடர்த்தி +λ கொண்ட ஒரு முடிவிலா நீளமுள்ள நேரான கம்பியைச் சுற்றி, m நிறையும் –e மின்னூட்டமும் கொண்ட ஒரு எலக்ட்ரான் r ஆரமுள்ள வட்டப் பாதையில் சுற்றி வருகிறது. எலக்ட்ரானின் சுற்று வேகம் (v) மற்றும் அதன் இயக்க ஆற்றல் ஆகியவை ஆரம் r-ஐ எவ்வாறு சார்ந்துள்ளன?", "opts": ["v ∝ 1 / r; v = √(eλ / 4πε₀mr²)", "v ∝ √r; v = √(eλr / 2πε₀m)", "v ∝ r⁰ (ஆரத்தைச் சார்ந்ததல்ல); v = √(eλ / 2πε₀m)", "v ∝ 1 / √r; v = √(eλ / 2πε₀mr)"], "ans": 2, "exp": "மையநோக்கு விசை mv²/r = eE = e · λ/(2πε₀ r). இருபுறமும் r நீங்குவதால் mv² = eλ/(2πε₀) ⇒ v = √(eλ / 2πε₀m), இது r-ஐச் சார்ந்ததல்ல!"}, {"id": 160, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "அணுவின் தொடக்ககால மாதிரியில், +Ze மின்னூட்டம் கொண்ட புள்ளி அணுக்கருவைச் சுற்றி R ஆரம் வரை சீரான எதிர் மின்னூட்ட அடர்த்தி பரவியுள்ளதாகக் கருதப்படுகிறது (அணு மின்நடுநிலையானது). அணுக்கருவிலிருந்து r < R தொலைவில் மின்புலம் E(r) மற்றும் r > R தொலைவில் மின்புலம் ஆகியவை முறையே: (NCERT எடுத்துக்காட்டு 1.12)", "opts": ["(Ze / 4πε₀) [1/r² – r/R³] மற்றும் 0", "(Ze / 4πε₀) [1/r² – r²/R⁴] மற்றும் 0", "(Ze / 4πε₀) [r/R³] மற்றும் Ze / (4πε₀ r²)", "(Ze / 4πε₀) [1/r² + r/R³] மற்றும் 0"], "ans": 0, "exp": "NCERT எடுத்துக்காட்டு 1.12: எதிர் மின்னூட்ட அடர்த்தி ρ = –3Ze/(4πR³). r < R கோளத்தில் உள்ளடங்கிய மின்னூட்டம் q_in = Ze – Ze(r³/R³). எனவே E(r) = q_in / (4πε₀ r²) = (Ze / 4πε₀)(1/r² – r/R³). r ≥ R எனில் q_in = 0 ⇒ E = 0."}, {"id": 161, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "R₁ மற்றும் R₂ (R₁ < R₂) ஆரங்கள் கொண்ட இரு பொதுமைய மெல்லிய கோளகக் கூடுகளில் முறையே +Q மற்றும் –2Q மின்னூட்டங்கள் சீராகப் பரவியுள்ளன. r < R₁, R₁ < r < R₂ மற்றும் r > R₂ ஆகிய பகுதிகளில் மின்புல எண்மதிப்புகள் முறையே:", "opts": ["0, kQ/r², kQ/r² (உள்நோக்கி)", "0, 2kQ/r², kQ/r² (வெளிநோக்கி)", "kQ/r², 0, kQ/r² (உள்நோக்கி)", "0, kQ/r², 3kQ/r² (வெளிநோக்கி)"], "ans": 0, "exp": "r < R₁: q_in = 0 ⇒ E = 0. R₁ < r < R₂: q_in = +Q ⇒ E = kQ/r² (வெளிநோக்கி). r > R₂: q_in = +Q – 2Q = –Q ⇒ |E| = kQ/r² (உள்நோக்கி)."}, {"id": 162, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "இரு முடிவிலா சமதள மின்காப்புத் தகடுகள் ஒன்றுக்கொன்று இணையாக வைக்கப்பட்டுள்ளன. அவற்றின் பரப்பு மின்னூட்ட அடர்த்திகள் முறையே +3σ மற்றும் –σ ஆகும். தகடுகளுக்கு இடையில் உள்ள மின்புலத்திற்கும் (E_between), தகடுகளுக்கு வெளியில் உள்ள மின்புலத்திற்கும் (E_out) இடையிலான விகிதம் (E_between / E_out) என்ன?", "opts": ["1 : 2", "3 : 1", "4 : 1", "2 : 1"], "ans": 3, "exp": "இடையில்: +3σ தகட்டால் வலப்புறம் 3σ/2ε₀ மற்றும் –σ தகட்டால் வலப்புறம் σ/2ε₀ ⇒ E_between = 4σ/2ε₀ = 2σ/ε₀. வெளியில்: இரு புலங்களும் எதிரெதிர் ⇒ E_out = (3σ – σ)/2ε₀ = σ/ε₀. விகிதம் = 2 : 1."}, {"id": 163, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "சீரான பரும மின்னூட்ட அடர்த்தி ρ கொண்ட R ஆரமுள்ள திண்ம மின்காப்புக் கோளத்தின் உள்ளே, மையத்திலிருந்து a தொலைவில் (a < R) மையம் கொண்ட ஒரு சிறிய கோளக் குழி (spherical cavity) வெட்டி எடுக்கப்படுகிறது. அக்குழியின் உள்ளே எந்தவொரு புள்ளியிலும் மின்புல வெக்டர் E என்ன? (a என்பது கோள மையத்திலிருந்து குழி மையத்திற்கு உள்ள நிலை வெக்டர்)", "opts": ["ρ a / ε₀ (சீரானது)", "ρ a / (3ε₀) (சீரானது)", "ρ r / (3ε₀) (தொலைவைப் பொறுத்து மாறும்)", "பூச்சியம்"], "ans": 1, "exp": "மேற்பொருந்துதல் மூலம் முழுக் கோளம் (+ρ) + குழியில் (–ρ) எனக் கருதினால்: E = (ρ/3ε₀)r₁ + (–ρ/3ε₀)r₂ = (ρ/3ε₀)(r₁ – r₂) = ρ a / (3ε₀). இது குழியின் உள்ளே அனைத்துப் புள்ளிகளிலும் சீரானது!"}, {"id": 164, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு புள்ளி மின்னூட்டம் q ஆனது a பக்க அளவு கொண்ட கனசதுரத்தின் ஒரு விளிம்பின் (edge) மையத்தில் வைக்கப்பட்டுள்ளது. அக்கனசதுரத்தின் வழியே செல்லும் மொத்த மின்பாயம் எவ்வளவு?", "opts": ["q / (2ε₀)", "q / (8ε₀)", "q / (4ε₀)", "q / (6ε₀)"], "ans": 2, "exp": "கனசதுரத்தின் ஒரு விளிம்பைச் சுற்றி 4 கனசதுரங்கள் சமச்சீராகச் சேர்ந்து q-ஐ முழுமையாக மூடும். எனவே ஒரு கனசதுரத்தின் வழியே செல்லும் மின்பாயம் = q / (4ε₀)."}, {"id": 165, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "படம் சார்ந்த வினா", "q": "சீராக மின்னூட்டப்பட்ட (i) R ஆரமுள்ள மெல்லிய கோளகக் கூடு மற்றும் (ii) R ஆரமுள்ள திண்ம மின்காப்புக் கோளம் ஆகியவற்றின் மின்புல எண்மதிப்பு E vs மையத்திலிருந்து தொலைவு r வரைபடங்கள் குறித்து எது சரியானது?", "opts": ["இரண்டிற்கும் r > R-இல் E ∝ 1/r", "இரண்டிற்கும் r < R-இல் E = 0", "கூட்டிற்கு r < R-இல் E ∝ r; திண்மக் கோளத்திற்கு r < R-இல் E = 0", "கூட்டிற்கு r < R-இல் E = 0, r = R-இல் திடீர் உயர்வு, r > R-இல் E ∝ 1/r²; திண்மக் கோளத்திற்கு r < R-இல் E ∝ r (நேர்கோடு), r = R-இல் பெருமம், r > R-இல் E ∝ 1/r²"], "ans": 3, "exp": "மெல்லிய கோளகக் கூட்டிற்கு உள்ளே E = 0 (r < R), r = R-இல் தொடர்ச்சியற்ற உயர்வு kQ/R², வெளியில் 1/r². திண்ம மின்காப்புக் கோளத்திற்கு உள்ளே E = kQr/R³ ∝ r (நேர்கோடு), வெளியில் 1/r²."}, {"id": 166, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "2.0 µC புள்ளி மின்னூட்டம் 9.0 cm விளிம்பு கொண்ட கனசதுர காஸியன் பரப்பின் மையத்தில் உள்ளது. அப்பரப்பின் வழியே செல்லும் நிகர மின்பாயம் எவ்வளவு? (NCERT பயிற்சி 1.18)", "opts": ["2.26 × 10⁵ N m² C⁻¹", "1.13 × 10⁵ N m² C⁻¹", "3.76 × 10⁴ N m² C⁻¹", "2.26 × 10⁶ N m² C⁻¹"], "ans": 0, "exp": "φ = q / ε₀ = (2.0 × 10⁻⁶) / (8.854 × 10⁻¹²) = 2.26 × 10⁵ N m² C⁻¹ (கனசதுரத்தின் பக்க அளவு 9.0 cm-ஐச் சார்ந்ததல்ல)."}, {"id": 167, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "NCERT நுணுக்கம்", "q": "சீராக மின்னூட்டப்பட்ட மெல்லிய கோளகக் கூட்டின் உள்ளே அனைத்துப் புள்ளிகளிலும் மின்புலம் பூச்சியம் (E = 0, r < R) என்ற முடிவின் சோதனை நிரூபணம் இயற்பியலில் எதைத் துல்லியமாக உறுதிப்படுத்துகிறது?", "opts": ["மின் இருமுனையின் 1/r³ சார்பை", "மின்காந்த அலைகளின் வேகத்தை", "கூலும் விதியின் 1/r² (எதிர்-இருமடி) சார்பை", "மின்னூட்டத்தின் குவாண்டமாக்கலை"], "ans": 2, "exp": "NCERT பிரிவு 1.14.3: கோளகக் கூட்டின் உள்ளே E = 0 என்பது காஸ் விதியின் நேரடி விளைவு; இதனைச் சோதனை மூலம் சரிபார்ப்பது கூலும் விதியின் துல்லியமான 1/r² சார்பை உறுதிப்படுத்துகிறது."}, {"id": 168, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள சமச்சீர் மின்னூட்ட அமைப்புகளை பட்டியல் II-இல் உள்ள அவற்றின் மின்புல வாய்பாடுகள் மற்றும் தொலைவுச் சார்புடன் பொருத்துக:<br><table class='match-tbl'><tr><th>பட்டியல் I</th><th>பட்டியல் II</th></tr><tr><td>A. முடிவிலா நேர் கம்பி (λ)</td><td>1. E = σ / (2ε₀) (r-ஐச் சார்ந்ததல்ல)</td></tr><tr><td>B. முடிவிலா சமதளத் தகடு (σ)</td><td>2. E = λ / (2πε₀ r) (∝ 1/r)</td></tr><tr><td>C. மெல்லிய கோளகக் கூடு (r > R)</td><td>3. E = ρ r / (3ε₀) (∝ r)</td></tr><tr><td>D. சீரான திண்ம மின்காப்புக் கோளம் (r < R)</td><td>4. E = σ R² / (ε₀ r²) (∝ 1/r²)</td></tr></table>", "opts": ["A-1, B-2, C-4, D-3", "A-2, B-1, C-4, D-3", "A-4, B-1, C-2, D-3", "A-2, B-1, C-3, D-4"], "ans": 1, "exp": "முடிவிலா கம்பி → λ/(2πε₀r); முடிவிலா தகடு → σ/(2ε₀); கோளகக் கூடு (வெளியில்) → q/(4πε₀r²) = σR²/(ε₀r²); திண்ம மின்காப்புக் கோளம் (உள்ளே) → ρr/(3ε₀)."}, {"id": 169, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு மூடிய பரப்பிற்குள் n மின் இருமுனைகள் (ஒவ்வொன்றும் ±q மின்னூட்டங்கள் கொண்டவை) வைக்கப்பட்டுள்ளன. அம்மூடிய பரப்பின் வழியே செல்லும் நிகர மின்பாயம் எவ்வளவு?", "opts": ["பூச்சியம்", "n q / (2ε₀)", "2 n q / ε₀", "n q / ε₀"], "ans": 0, "exp": "ஒவ்வொரு மின் இருமுனையின் நிகர மின்னூட்டமும் (+q) + (–q) = 0. எனவே n இருமுனைகளின் மொத்த உள்ளடங்கிய மின்னூட்டம் q_in = 0 ⇒ φ = q_in / ε₀ = 0."}, {"id": 170, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு மூடிய பரப்பிலிருந்து φ₁ மின்பாயம் உள்ளே நுழைகிறது மற்றும் φ₂ மின்பாயம் வெளியேறுகிறது. அப்பரப்பிற்குள் உள்ள நிகர மின்னூட்டம் என்ன?", "opts": ["(φ₂ – φ₁) / ε₀", "(φ₁ + φ₂) ε₀", "(φ₂ – φ₁) ε₀", "(φ₁ – φ₂) ε₀"], "ans": 2, "exp": "உள்ளே நுழையும் பாயம் எதிர் (–φ₁), வெளியேறும் பாயம் நேர் (+φ₂). நிகர மின்பாயம் φ_net = φ₂ – φ₁. காஸ் விதிப்படி q_in = ε₀ φ_net = (φ₂ – φ₁) ε₀."}, {"id": 171, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு கோளப் பரப்பின் உள்ளே a நீளமுள்ள ஒரு கம்பி (நீள மின்னூட்ட அடர்த்தி λ) மற்றும் Q புள்ளி மின்னூட்டம் ஆகியவை உள்ளன. அக்கோளப் பரப்பின் வழியே செல்லும் மொத்த மின்பாயம் என்ன? (இங்கு a < 2R)", "opts": ["Q / ε₀", "(Q – λa) / ε₀", "(Q + 2λR) / ε₀", "(Q + λa) / ε₀"], "ans": 3, "exp": "கோளத்தின் உள்ளே உள்ள மொத்த மின்னூட்டம் q_in = Q + λa. எனவே φ = (Q + λa) / ε₀."}, {"id": 172, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கூற்று I & II", "q": "<b>கூற்று I:</b> முடிவிலா நீளமுள்ள நேரான கம்பிக்கு உருளை காஸியன் பரப்பைப் பயன்படுத்தும்போது, வளைபரப்பில் கணக்கிடப்படும் மின்புலம் E என்பது காஸியன் பரப்பிற்குள் உள்ள λl மின்னூட்டத்தால் மட்டுமே உருவாகிறது.<br><b>காரணம் / கூற்று II:</b> கம்பி முடிவிலா நீளமுள்ளதாகக் கருதுவது மிக அவசியம்; இல்லையெனில் வளைபரப்பின் அனைத்துப் புள்ளிகளிலும் மின்புலம் E பரப்புக்குச் செங்குத்தாக (ஆரவழியாக) இருக்காது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி, ஆனால் கூற்று II தவறு", "கூற்று I தவறு, ஆனால் கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "NCERT பிரிவு 1.14.1: கூற்று I தவறு — காஸியன் பரப்பு λl மின்னூட்டத்தை மட்டுமே உள்ளடக்கினாலும், மின்புலம் E என்பது முழு முடிவிலா கம்பியின் அனைத்து மின்னூட்டங்களாலும் உருவாகிறது! கூற்று II சரி."}, {"id": 173, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு உள்ளீடற்ற உருளையின் உள்ளே அதன் மையத்தில் q மின்னூட்டம் வைக்கப்பட்டுள்ளது. உருளையின் வளைபரப்பின் (curved surface) வழியே செல்லும் மின்பாயம் φ எனில், உருளையின் ஏதேனும் ஒரு தட்டையான வட்ட முகத்தின் (flat face) வழியே செல்லும் மின்பாயம் எவ்வளவு?", "opts": ["q/(2ε₀)", "(1/2) [q/ε₀ – φ]", "(1/2) [q/ε₀ + φ]", "q/ε₀ – φ"], "ans": 1, "exp": "மொத்த மின்பாயம் = φ_curved + 2 φ_flat = q / ε₀ ⇒ 2 φ_flat = q/ε₀ – φ ⇒ φ_flat = (1/2)(q/ε₀ – φ)."}, {"id": 174, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "x = 0 மற்றும் x = d ஆகிய தளங்களில் இரு பெரிய இணையான தகடுகள் உள்ளன. அவற்றின் பரப்பு மின்னூட்ட அடர்த்திகள் முறையே σ₁ = +6 µC m⁻² மற்றும் σ₂ = +2 µC m⁻² ஆகும். x < 0, 0 < x < d மற்றும் x > d ஆகிய பகுதிகளில் மின்புலங்களின் எண்மதிப்பு விகிதம் என்ன?", "opts": ["2 : 1 : 2", "1 : 2 : 1", "3 : 1 : 3", "4 : 2 : 4"], "ans": 0, "exp": "x < 0-இல் இரு புலங்களும் –x திசையில் கூடும்: E₁ = (6+2)/(2ε₀) = 4/ε₀. 0 < x < d-இல் எதிரெதிர்: E₂ = (6–2)/(2ε₀) = 2/ε₀. x > d-இல் +x திசையில் கூடும்: E₃ = (6+2)/(2ε₀) = 4/ε₀. விகிதம் = 4 : 2 : 4 = 2 : 1 : 2."}, {"id": 175, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட சீரான திண்ம மின்காப்புக் கோளத்தின் மையத்திலிருந்து எவ்வெத்தொலைவுகளில் (ஒன்று உள்ளே r₁, மற்றொன்று வெளியில் r₂) மின்புலத்தின் எண்மதிப்பு அதன் மேற்பரப்பில் உள்ள மின்புலத்தில் சரிபாதியாக (E_surface / 2) இருக்கும்?", "opts": ["r₁ = R / √2 மற்றும் r₂ = √2 R", "r₁ = R / 2 மற்றும் r₂ = √2 R", "r₁ = R / 4 மற்றும் r₂ = 2 R", "r₁ = R / 2 மற்றும் r₂ = 2 R"], "ans": 1, "exp": "மேற்பரப்பில் E_s = kQ/R². உள்ளே: E = kQr₁/R³ = E_s/2 ⇒ r₁ = R/2. வெளியில்: E = kQ/r₂² = E_s/2 = kQ/(2R²) ⇒ r₂ = √2 R."}, {"id": 176, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு சீரான மின்னூட்டப்பட்ட முடிவிலா சமதளத் தகட்டின் (பரப்பு மின்னூட்ட அடர்த்தி σ) அருகே, m நிறையும் +q மின்னூட்டமும் கொண்ட ஒரு சிறிய ஊசல் குண்டு நூலில் தொங்கவிடப்பட்டுள்ளது. சமநிலையில் நூல் செங்குத்துத் தகட்டுடன் உருவாக்கும் கோணம் θ எனில், σ எதற்குச் சமம்?", "opts": ["ε₀ m g tan θ / q", "2 ε₀ m g sin θ / q", "2 ε₀ m g tan θ / q", "ε₀ m g cot θ / (2q)"], "ans": 2, "exp": "தகட்டின் மின்புலம் E = σ / (2ε₀). சமநிலையில் tan θ = qE / mg = qσ / (2ε₀ mg) ⇒ σ = 2 ε₀ mg tan θ / q."}, {"id": 177, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "தவறான கூற்று", "q": "காஸ் விதியின் பயன்பாடுகள் குறித்துப் பின்வரும் கூற்றுகளில் தவறானது எது?", "opts": ["முடிவிலா சமதள மின்காப்புத் தகட்டின் மின்புலம் E = σ/(2ε₀) என்பது தகட்டிலிருந்து உள்ள செங்குத்துத் தொலைவு x-ஐச் சார்ந்ததல்ல.", "வரையறுக்கப்பட்ட பெரிய சமதளத் தகட்டின் விளிம்புகளிலிருந்து விலகி நடுப்பகுதியில் E ≈ σ/(2ε₀) என்பது தோராயமாகப் பொருந்தும்.", "மெல்லிய கோளகக் கூட்டிற்கு வெளியில் (r > R) உருவாகும் மின்புலம், அதன் முழு மின்னூட்டமும் மையத்தில் குவிந்திருப்பது போன்றே இருக்கும்.", "இரு இணையான சம மற்றும் எதிரெதிர் மின்னூட்டத் தகடுகளுக்கு (+σ, –σ) இடையே மின்புலம் σ/(2ε₀) ஆகும்."], "ans": 3, "exp": "+σ மற்றும் –σ கொண்ட இரு இணையான தகடுகளுக்கு இடையே இரு தகடுகளின் புலங்களும் ஒரே திசையில் கூடி E = σ/(2ε₀) + σ/(2ε₀) = σ/ε₀ ஆகும், σ/(2ε₀) அல்ல. எனவே நான்காவது கூற்று தவறு."}, {"id": 178, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "ஒரு திறந்த அரைக்கோளப் பரப்பின் (open hemisphere, ஆரம் R) அடிவட்ட மையத்தில் +q புள்ளி மின்னூட்டம் வைக்கப்பட்டுள்ளது. அரைக்கோளத்தின் வளைந்த பரப்பின் வழியே செல்லும் மின்பாயம் எவ்வளவு?", "opts": ["q / ε₀", "q / (4ε₀)", "பூச்சியம்", "q / (2ε₀)"], "ans": 3, "exp": "மற்றொரு ஒத்த அரைக்கோளத்தை இணைத்து முழுக் கோளமாக்கினால், q அதன் மையத்தில் உள்ளது. முழுக் கோளத்தின் மின்பாயம் q/ε₀; சமச்சீரால் அரைக்கோள வளைபரப்பின் வழியே φ = q / (2ε₀)."}, {"id": 179, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "R ஆரம் கொண்ட ஒரு நீளமான திண்ம மின்காப்பு உருளையில் சீரான பரும மின்னூட்ட அடர்த்தி ρ உள்ளது. உருளையின் அச்சிலிருந்து r < R தொலைவிலும், r > R தொலைவிலும் மின்புலங்களின் எண்மதிப்புகள் முறையே:", "opts": ["0 மற்றும் ρ R² / (2ε₀ r)", "ρ r / (2ε₀) மற்றும் ρ R² / (2ε₀ r)", "ρ r / (3ε₀) மற்றும் ρ R³ / (3ε₀ r²)", "ρ r / ε₀ மற்றும் ρ R² / (ε₀ r)"], "ans": 1, "exp": "r < R: E(2πrl) = ρ(πr²l)/ε₀ ⇒ E = ρr / (2ε₀). r > R: E(2πrl) = ρ(πR²l)/ε₀ ⇒ E = ρR² / (2ε₀ r)."}, {"id": 180, "sec": "1.13", "secName": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்", "fmt": "கணக்கீடு", "q": "மூன்று பொதுமைய மெல்லிய கோளகக் கூடுகள் A, B, C முறையே R, 2R, 3R ஆரங்களும் +Q, –2Q, +3Q மின்னூட்டங்களும் கொண்டுள்ளன. B மற்றும் C-க்கு இடைப்பட்ட பகுதியில் (r = 2.5 R) உள்ள மின்புலத்திற்கும், C-க்கு வெளியில் (r = 5 R) உள்ள மின்புலத்திற்கும் இடையிலான எண்மதிப்பு விகிதம் (E₁ / E₂) எவ்வளவு?", "opts": ["2 : 1", "1 : 2", "1 : 1", "4 : 1"], "ans": 0, "exp": "r₁ = 2.5R-இல் q_in1 = +Q – 2Q = –Q ⇒ |E₁| = kQ / (2.5R)². r₂ = 5R-இல் q_in2 = +Q – 2Q + 3Q = +2Q ⇒ |E₂| = k(2Q) / (5R)². எனவே E₁ / E₂ = [Q / (6.25 R²)] / [2Q / (25 R²)] = 25 / (2 × 6.25) = 25 / 12.5 = 2 : 1."}];
+const SECTIONS = [{"id": "1.1", "label": "1.1–1.4 மின்னூட்டம் & பண்புகள்"}, {"id": "1.5", "label": "1.5–1.6 கூலும் விதி & மேற்பொருந்துதல்"}, {"id": "1.7", "label": "1.7–1.8 மின்புலம் & விசைக்கோடுகள்"}, {"id": "1.9", "label": "1.9 மின்பாயம்"}, {"id": "1.10", "label": "1.10–1.11 மின் இருமுனை & திருப்புவிசை"}, {"id": "1.12", "label": "1.12 தொடர் மின்னூட்டப் பரவல்"}, {"id": "1.13", "label": "1.13–1.14 காஸ் விதி & பயன்பாடுகள்"}];
+const CHAPTER_TA = "மின்னூட்டங்களும் மின்புலங்களும்";
+const PART1_TITLE = "பகுதி 1 : வினா 1–90 (பிரிவு 1.1–1.8)";
+const PART2_TITLE = "பகுதி 2 : வினா 91–180 (பிரிவு 1.9–1.14)";
+
+const FORMATS = [...new Set(ALL_QUESTIONS.map(q => q.fmt))];
+
+let appMode = "exam";
+let selectedSecs = new Set();
+let selectedFmts = new Set();
+
+let activeTest = [];
+let userAnswers = [];
+let visited = [];
+let marked = [];
+let curIdx = 0;
+let timerInterval = null;
+let totalSeconds = 0;
+let remainingSeconds = 0;
+let testTitle = "";
+let testSubmitted = false;
+
+function initLobby() {
+  const secWrap = document.getElementById("secChips");
+  SECTIONS.forEach(s => {
+    const cnt = ALL_QUESTIONS.filter(q => q.sec === s.id).length;
+    const btn = document.createElement("button");
+    btn.className = "filter-chip";
+    btn.textContent = `${s.label} (${cnt})`;
+    btn.onclick = () => {
+      if (selectedSecs.has(s.id)) { selectedSecs.delete(s.id); btn.classList.remove("selected"); }
+      else { selectedSecs.add(s.id); btn.classList.add("selected"); }
+      updateCustomCount();
+    };
+    secWrap.appendChild(btn);
+  });
+
+  const fmtWrap = document.getElementById("fmtChips");
+  FORMATS.forEach(f => {
+    const cnt = ALL_QUESTIONS.filter(q => q.fmt === f).length;
+    const btn = document.createElement("button");
+    btn.className = "filter-chip";
+    btn.textContent = `${f} (${cnt})`;
+    btn.onclick = () => {
+      if (selectedFmts.has(f)) { selectedFmts.delete(f); btn.classList.remove("selected"); }
+      else { selectedFmts.add(f); btn.classList.add("selected"); }
+      updateCustomCount();
+    };
+    fmtWrap.appendChild(btn);
+  });
+  updateCustomCount();
+}
+
+function getCustomFilteredPool() {
+  return ALL_QUESTIONS.filter(q => {
+    const secOk = selectedSecs.size === 0 || selectedSecs.has(q.sec);
+    const fmtOk = selectedFmts.size === 0 || selectedFmts.has(q.fmt);
+    return secOk && fmtOk;
+  });
+}
+
+function updateCustomCount() {
+  const n = getCustomFilteredPool().length;
+  document.getElementById("customMatchCount").textContent = `பொருந்தும் வினாக்கள்: ${n}`;
+}
+
+function clearCustomFilters() {
+  selectedSecs.clear();
+  selectedFmts.clear();
+  document.querySelectorAll("#secChips .filter-chip, #fmtChips .filter-chip").forEach(b => b.classList.remove("selected"));
+  updateCustomCount();
+}
+
+function setMode(m) {
+  appMode = m;
+  document.getElementById("modeExamBtn").classList.toggle("active", m === "exam");
+  document.getElementById("modePracticeBtn").classList.toggle("active", m === "practice");
+}
+
+function shuffleArr(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function prepareQuestion(q, doShuffleOpts) {
+  const indexed = q.opts.map((text, idx) => ({ text, isCorrect: idx === q.ans }));
+  const finalOpts = doShuffleOpts ? shuffleArr(indexed) : indexed;
+  return {
+    ...q,
+    opts: finalOpts.map(o => o.text),
+    ans: finalOpts.findIndex(o => o.isCorrect)
+  };
+}
+
+function startPreset(type, count) {
+  let pool = [];
+  let title = "";
+  let forceShuffle = false;
+  if (type === "random") {
+    pool = shuffleArr(ALL_QUESTIONS).slice(0, count);
+    title = `சீரற்ற ${count} வினாக்கள் — ${CHAPTER_TA} NEET தேர்வு`;
+    forceShuffle = true;
+  } else if (type === "all") {
+    pool = ALL_QUESTIONS.slice();
+    title = `முழு அத்தியாயம் (அனைத்து ${ALL_QUESTIONS.length} வினாக்கள்) — ${CHAPTER_TA}`;
+  } else if (type === "part1") {
+    const mid = Math.ceil(ALL_QUESTIONS.length / 2);
+    pool = ALL_QUESTIONS.slice(0, mid);
+    title = PART1_TITLE;
+  } else if (type === "part2") {
+    const mid = Math.ceil(ALL_QUESTIONS.length / 2);
+    pool = ALL_QUESTIONS.slice(mid);
+    title = PART2_TITLE;
+  }
+  launchTest(pool, title, forceShuffle);
+}
+
+function startCustomTest() {
+  const pool = getCustomFilteredPool();
+  if (pool.length === 0) { alert("தேர்ந்தெடுத்த வடிகட்டிகளுக்குப் பொருந்தும் வினாக்கள் இல்லை."); return; }
+  launchTest(pool, `தனிப்பயன் ${CHAPTER_TA} தேர்வு (${pool.length} வினாக்கள்)`, false);
+}
+
+function launchTest(rawPool, title, forceShuffle) {
+  const doShuffleQs = forceShuffle || document.getElementById("shuffleQsChk").checked;
+  const doShuffleOpts = document.getElementById("shuffleOptsChk").checked;
+  const ordered = doShuffleQs ? shuffleArr(rawPool) : rawPool.slice();
+  activeTest = ordered.map(q => prepareQuestion(q, doShuffleOpts));
+  userAnswers = new Array(activeTest.length).fill(null);
+  visited = new Array(activeTest.length).fill(false);
+  marked = new Array(activeTest.length).fill(false);
+  curIdx = 0;
+  testTitle = title;
+  testSubmitted = false;
+
+  totalSeconds = activeTest.length * 60;
+  remainingSeconds = totalSeconds;
+
+  document.getElementById("lobbyScreen").classList.add("hidden");
+  document.getElementById("resultScreen").classList.add("hidden");
+  document.getElementById("examScreen").classList.remove("hidden");
+  document.getElementById("homeBtn").classList.remove("hidden");
+  document.getElementById("submitTopBtn").classList.remove("hidden");
+  document.getElementById("timerDisplay").classList.remove("hidden");
+  document.getElementById("progressStrip").classList.remove("hidden");
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.add("hidden");
+
+  startTimer();
+  renderQuestion();
+  renderPalette();
+}
+
+function startTimer() {
+  clearInterval(timerInterval);
+  updateTimerUI();
+  timerInterval = setInterval(() => {
+    remainingSeconds--;
+    updateTimerUI();
+    if (remainingSeconds <= 0) {
+      clearInterval(timerInterval);
+      if (appMode === "exam") submitTest(true);
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  const s = Math.max(0, remainingSeconds);
+  const mins = Math.floor(s / 60);
+  const secs = s % 60;
+  el.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+  el.classList.toggle("low", appMode === "exam" && s <= 120);
+}
+
+function renderQuestion() {
+  visited[curIdx] = true;
+  const q = activeTest[curIdx];
+  document.getElementById("qNumBadge").textContent = `வினா ${curIdx + 1} / ${activeTest.length}`;
+  document.getElementById("qSecBadge").textContent = q.secName;
+  document.getElementById("qFmtBadge").textContent = q.fmt;
+  document.getElementById("qText").innerHTML = q.q;
+  const pf = document.getElementById("progressFill");
+  if (pf) pf.style.width = `${Math.round(((curIdx + 1) / activeTest.length) * 100)}%`;
+  const mMark = document.getElementById("mMarkBtn");
+  if (mMark) mMark.textContent = marked[curIdx] ? "★ குறித்தது" : "☆ குறி";
+
+  const list = document.getElementById("optionsList");
+  list.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+  const picked = userAnswers[curIdx];
+
+  q.opts.forEach((optText, i) => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    if (appMode === "practice" && picked !== null) {
+      if (i === q.ans) btn.classList.add("correct");
+      else if (i === picked) btn.classList.add("wrong");
+    } else if (picked === i) {
+      btn.classList.add("selected");
+    }
+    btn.innerHTML = `<span class="opt-key">${letters[i]}</span><span>${optText}</span>`;
+    btn.onclick = () => selectOption(i);
+    list.appendChild(btn);
+  });
+
+  const expEl = document.getElementById("practiceExp");
+  if (appMode === "practice" && picked !== null) {
+    const isRight = picked === q.ans;
+    expEl.className = "exp-box" + (isRight ? "" : " wrong-exp");
+    expEl.innerHTML = `<b>${isRight ? "சரியான விடை! (+4)" : "தவறான விடை (-1) • சரியான விடை: (" + letters[q.ans] + ")"}</b><br>${q.exp}`;
+    expEl.classList.remove("hidden");
+  } else {
+    expEl.classList.add("hidden");
+  }
+  renderPalette();
+}
+
+function selectOption(i) {
+  if (appMode === "practice" && userAnswers[curIdx] !== null) return;
+  userAnswers[curIdx] = i;
+  renderQuestion();
+}
+
+function clearResponse() {
+  userAnswers[curIdx] = null;
+  renderQuestion();
+}
+
+function markAndNext() {
+  marked[curIdx] = !marked[curIdx];
+  if (curIdx < activeTest.length - 1) curIdx++;
+  renderQuestion();
+}
+
+function nextQuestion() {
+  if (curIdx < activeTest.length - 1) { curIdx++; renderQuestion(); }
+}
+
+function prevQuestion() {
+  if (curIdx > 0) { curIdx--; renderQuestion(); }
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let ansCount = 0;
+  activeTest.forEach((_, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    if (idx === curIdx) btn.classList.add("current");
+    const hasAns = userAnswers[idx] !== null;
+    if (hasAns) ansCount++;
+    if (hasAns && marked[idx]) btn.classList.add("ans-marked");
+    else if (marked[idx]) btn.classList.add("marked");
+    else if (hasAns) btn.classList.add("answered");
+    else if (visited[idx]) btn.classList.add("not-answered");
+    btn.textContent = idx + 1;
+    btn.onclick = () => { curIdx = idx; toggleOmrDrawer(false); renderQuestion(); window.scrollTo({top: 0, behavior: 'smooth'}); };
+    grid.appendChild(btn);
+  });
+  document.getElementById("omrSummary").textContent = `${ansCount} / ${activeTest.length} விடையளித்தது`;
+  const mOmr = document.getElementById("mOmrBtn");
+  if (mOmr) mOmr.textContent = `OMR (${ansCount}/${activeTest.length})`;
+}
+
+function toggleOmrDrawer(open) {
+  const card = document.getElementById("paletteCard");
+  const back = document.getElementById("omrBackdrop");
+  if (card) card.classList.toggle("open", open);
+  if (back) back.classList.toggle("open", open);
+}
+
+function submitTest(auto = false) {
+  if (!auto && !confirm("தேர்வைச் சமர்ப்பித்து மதிப்பெண் மற்றும் விளக்கங்களைப் பார்க்கவா?")) return;
+  clearInterval(timerInterval);
+  testSubmitted = true;
+
+  let correct = 0, wrong = 0, skip = 0;
+  const secStats = {};
+  const fmtStats = {};
+
+  activeTest.forEach((q, idx) => {
+    if (!secStats[q.secName]) secStats[q.secName] = { c: 0, t: 0 };
+    if (!fmtStats[q.fmt]) fmtStats[q.fmt] = { c: 0, t: 0 };
+    secStats[q.secName].t++;
+    fmtStats[q.fmt].t++;
+
+    const u = userAnswers[idx];
+    if (u === null) skip++;
+    else if (u === q.ans) { correct++; secStats[q.secName].c++; fmtStats[q.fmt].c++; }
+    else wrong++;
+  });
+
+  const score = correct * 4 - wrong;
+  const maxScore = activeTest.length * 4;
+  const attempted = correct + wrong;
+  const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
+  const spent = Math.max(0, totalSeconds - remainingSeconds);
+  const spentStr = `${Math.floor(spent / 60)} நி ${spent % 60} வி`;
+
+  document.getElementById("examScreen").classList.add("hidden");
+  document.getElementById("submitTopBtn").classList.add("hidden");
+  document.getElementById("timerDisplay").classList.add("hidden");
+  document.getElementById("progressStrip").classList.add("hidden");
+  toggleOmrDrawer(false);
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.remove("hidden");
+  document.getElementById("resultScreen").classList.remove("hidden");
+
+  document.getElementById("resultTitle").textContent = testTitle;
+  document.getElementById("resultSubtitle").textContent = `NEET-UG மதிப்பெண் முறை (+4 / -1 / 0) • பயன்முறை: ${appMode === "exam" ? "தேர்வு" : "உடனடிப் பயிற்சி"}`;
+  document.getElementById("resScore").textContent = `${score} / ${maxScore}`;
+  document.getElementById("resMax").textContent = `NEET மதிப்பெண் (${Math.round((Math.max(0,score)/maxScore)*100)}%)`;
+  document.getElementById("resAccuracy").textContent = `${accuracy}%`;
+  document.getElementById("resCorrect").textContent = correct;
+  document.getElementById("resWrong").textContent = wrong;
+  document.getElementById("resSkip").textContent = skip;
+  document.getElementById("resTime").textContent = spentStr;
+  document.getElementById("retryWrongBtn").classList.toggle("hidden", wrong === 0);
+
+  renderBars("secAnalytics", secStats);
+  renderBars("fmtAnalytics", fmtStats);
+  renderReviewList("all");
+}
+
+function renderBars(containerId, statsObj) {
+  const el = document.getElementById(containerId);
+  el.innerHTML = "";
+  Object.keys(statsObj).sort().forEach(k => {
+    const { c, t } = statsObj[k];
+    const pct = Math.round((c / t) * 100);
+    el.innerHTML += `
+      <div class="bar-row">
+        <div class="bar-top"><span>${k}</span><span>${c}/${t} (${pct}%)</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div>
+      </div>`;
+  });
+}
+
+function filterReview(mode, btn) {
+  document.querySelectorAll("#resultScreen .filter-chip").forEach(b => b.classList.remove("selected"));
+  if (btn) btn.classList.add("selected");
+  renderReviewList(mode);
+}
+
+function renderReviewList(filter) {
+  const letters = ["A", "B", "C", "D"];
+  const wrap = document.getElementById("reviewList");
+  wrap.innerHTML = "";
+  let shown = 0;
+  activeTest.forEach((q, idx) => {
+    const u = userAnswers[idx];
+    const status = u === null ? "skip" : (u === q.ans ? "correct" : "wrong");
+    if (filter === "wrong" && status !== "wrong") return;
+    if (filter === "skip" && status !== "skip") return;
+    if (filter === "correct" && status !== "correct") return;
+    if (filter === "marked" && !marked[idx]) return;
+    shown++;
+
+    const statusBadge = status === "correct"
+      ? `<span class="badge" style="background:var(--primary-soft);color:var(--primary);">சரி (+4)</span>`
+      : status === "wrong"
+      ? `<span class="badge" style="background:var(--danger-soft);color:var(--danger);">தவறு (-1)</span>`
+      : `<span class="badge marks">தவிர்த்தது (0)</span>`;
+
+    const optsHtml = q.opts.map((o, i) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:13.5px;border:1px solid var(--border);";
+      if (i === q.ans) style += "background:var(--primary-soft);border-color:var(--primary);font-weight:700;";
+      else if (i === u) style += "background:var(--danger-soft);border-color:var(--danger);";
+      return `<div style="${style}"><b>(${letters[i]})</b> ${o}${i === q.ans ? " ✓" : (i === u ? " ✗ (உங்கள் விடை)" : "")}</div>`;
+    }).join("");
+
+    wrap.innerHTML += `
+      <div class="review-item rev-${status}">
+        <div class="q-badges" style="margin-bottom:8px;">
+          <span class="badge qnum">வினா ${idx + 1}</span>
+          <span class="badge sec">${q.secName}</span>
+          <span class="badge fmt">${q.fmt}</span>
+          ${statusBadge}
+        </div>
+        <div class="q-text" style="font-size:14px; margin-bottom:8px;">${q.q}</div>
+        ${optsHtml}
+        <div class="exp-box" style="margin-top:8px; margin-bottom:0;"><b>NCERT விளக்கம்:</b> ${q.exp}</div>
+      </div>`;
+  });
+  if (shown === 0) {
+    wrap.innerHTML = `<div style="color:var(--muted); padding:14px; text-align:center;">இந்தப் பிரிவில் வினாக்கள் இல்லை.</div>`;
+  }
+}
+
+function retryWrongOnly() {
+  const wrongIds = new Set();
+  activeTest.forEach((q, idx) => {
+    if (userAnswers[idx] !== null && userAnswers[idx] !== q.ans) wrongIds.add(q.id);
+  });
+  const pool = ALL_QUESTIONS.filter(q => wrongIds.has(q.id));
+  if (pool.length > 0) launchTest(pool, `தவறான வினாக்கள் மறுபயிற்சி (${pool.length} வினாக்கள்)`, true);
+}
+
+function confirmGoHome() {
+  if (!testSubmitted && !confirm("தற்போதைய தேர்விலிருந்து வெளியேறி முகப்புக்குச் செல்லவா?")) return;
+  goHome();
+}
+
+function goHome() {
+  clearInterval(timerInterval);
+  document.getElementById("examScreen").classList.add("hidden");
+  document.getElementById("resultScreen").classList.add("hidden");
+  document.getElementById("homeBtn").classList.add("hidden");
+  document.getElementById("submitTopBtn").classList.add("hidden");
+  document.getElementById("timerDisplay").classList.add("hidden");
+  document.getElementById("progressStrip").classList.add("hidden");
+  toggleOmrDrawer(false);
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.remove("hidden");
+  document.getElementById("lobbyScreen").classList.remove("hidden");
+}
+
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+  document.getElementById("themeBtn").textContent = document.body.classList.contains("dark") ? "ஒளிப் பயன்முறை" : "இருண்ட பயன்முறை";
+}
+
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("examScreen").classList.contains("hidden")) return;
+  const k = e.key.toLowerCase();
+  if (k === "arrowright") nextQuestion();
+  else if (k === "arrowleft") prevQuestion();
+  else if (k === "m") markAndNext();
+  else if (["1","a"].includes(k)) selectOption(0);
+  else if (["2","b"].includes(k)) selectOption(1);
+  else if (["3","c"].includes(k)) selectOption(2);
+  else if (["4","d"].includes(k)) selectOption(3);
+});
+
+initLobby();
+</script>
+</body>
+</html>

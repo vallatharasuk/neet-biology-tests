@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET-UG வேதிப் பிணைப்பு மற்றும் மூலக்கூறு அமைப்பு (அத்தியாயம் 4) — முழுமையான NCERT வரி-வரி தேர்வு (180 வினாக்கள்)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface2: #f8fafc;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --primary: #15803d;
+    --primary-dark: #14532d;
+    --primary-soft: #dcfce7;
+    --accent: #d97706;
+    --accent-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --purple: #7c3aed;
+    --purple-soft: #ede9fe;
+    --blue: #2563eb;
+    --blue-soft: #dbeafe;
+    --shadow: 0 4px 16px rgba(15, 23, 42, 0.07);
+    --radius: 12px;
+    --font-display: 'Baloo Thambi 2', 'Noto Sans Tamil', 'Nirmala UI', sans-serif;
+    --font-body: 'Noto Sans Tamil', 'Nirmala UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  body.dark {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+    --primary: #22c55e;
+    --primary-dark: #16a34a;
+    --primary-soft: rgba(34, 197, 94, 0.16);
+    --accent: #f59e0b;
+    --accent-soft: rgba(245, 158, 11, 0.16);
+    --danger: #f87171;
+    --danger-soft: rgba(248, 113, 113, 0.16);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.16);
+    --blue: #60a5fa;
+    --blue-soft: rgba(96, 165, 250, 0.16);
+    --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+  h1, h2, h3, .section-title, .brand-badge, .score-val {
+    font-family: var(--font-display);
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, #14532d 0%, #166534 100%);
+    color: #fff;
+    padding: 12px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-badge {
+    background: #f59e0b; color: #111827; font-weight: 800; font-size: 12.5px;
+    padding: 3px 10px; border-radius: 6px; letter-spacing: 0.4px;
+  }
+  .brand h1 { margin: 0; font-size: 18px; font-weight: 700; }
+  .top-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pill-btn {
+    font-family: var(--font-body);
+    background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.28);
+    padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 12.5px; font-weight: 600;
+    transition: background 0.15s;
+  }
+  .pill-btn:hover { background: rgba(255,255,255,0.25); }
+  .pill-btn.danger { background: #dc2626; border-color: #ef4444; }
+  .pill-btn.danger:hover { background: #b91c1c; }
+  .timer-pill {
+    background: #0f172a; color: #fbbf24; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 15px; font-weight: 700; padding: 5px 12px; border-radius: 8px;
+    border: 1px solid rgba(251,191,36,0.45);
+  }
+  .timer-pill.low { background: #7f1d1d; color: #fecaca; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.65; } }
+
+  .container { max-width: 1220px; margin: 0 auto; padding: 20px 16px 40px; }
+  .hidden { display: none !important; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow);
+    margin-bottom: 18px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #14532d 0%, #15803d 65%, #0f766e 100%);
+    color: #fff; border: none; padding: 24px 28px;
+  }
+  .hero h2 { margin: 0 0 6px; font-size: 25px; font-weight: 800; }
+  .hero p { margin: 0; color: #dcfce7; font-size: 14px; }
+  .stat-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .stat-chip {
+    background: rgba(255,255,255,0.16); padding: 5px 12px; border-radius: 999px;
+    font-size: 12.5px; font-weight: 600;
+  }
+
+  .section-title {
+    font-size: 17px; font-weight: 700; margin: 0 0 12px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .preset-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 12px;
+  }
+  .preset-card {
+    font-family: var(--font-body);
+    background: var(--surface2); border: 1.5px solid var(--border);
+    border-radius: 10px; padding: 15px; cursor: pointer; text-align: left;
+    transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
+    color: var(--text);
+  }
+  .preset-card:hover {
+    transform: translateY(-2px); border-color: var(--primary);
+    box-shadow: 0 6px 16px rgba(21,128,61,0.14);
+  }
+  .preset-tag {
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px;
+    border-radius: 999px; background: var(--primary-soft); color: var(--primary);
+    margin-bottom: 6px;
+  }
+  .preset-tag.amber { background: var(--accent-soft); color: var(--accent); }
+  .preset-tag.purple { background: var(--purple-soft); color: var(--purple); }
+  .preset-card h3 { margin: 2px 0 4px; font-size: 16.5px; }
+  .preset-card .meta { font-size: 12px; color: var(--muted); }
+
+  .controls-row {
+    display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px;
+  }
+  .toggle-group {
+    display: inline-flex; background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 8px; overflow: hidden;
+  }
+  .toggle-btn {
+    font-family: var(--font-body);
+    border: none; background: transparent; color: var(--muted); padding: 8px 14px;
+    font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }
+  .toggle-btn.active { background: var(--primary); color: #fff; }
+  .check-label {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 13px;
+    font-weight: 600; cursor: pointer; color: var(--text);
+  }
+  .chip-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .filter-chip {
+    font-family: var(--font-body);
+    background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+    padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    cursor: pointer; transition: all 0.12s;
+  }
+  .filter-chip.selected { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .btn {
+    font-family: var(--font-body);
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+    padding: 9px 16px; border-radius: 8px; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: all 0.14s;
+  }
+  .btn:hover { border-color: var(--primary); }
+  .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .btn.primary:hover { background: var(--primary-dark); }
+  .btn.purple { background: var(--purple); border-color: var(--purple); color: #fff; }
+  .btn.amber { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+  .exam-layout { display: grid; grid-template-columns: 1fr 295px; gap: 18px; align-items: start; }
+  @media (max-width: 900px) { .exam-layout { grid-template-columns: 1fr; } }
+  .q-header {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px; padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 14px;
+  }
+  .q-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .badge { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
+  .badge.qnum { background: var(--primary); color: #fff; font-size: 12.5px; }
+  .badge.sec { background: var(--blue-soft); color: var(--blue); }
+  .badge.fmt { background: var(--accent-soft); color: var(--accent); }
+  .badge.marks { background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
+
+  .q-text { font-size: 15px; line-height: 1.8; margin-bottom: 16px; white-space: pre-line; }
+  .match-tbl { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 13.5px; }
+  .match-tbl th, .match-tbl td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+  .match-tbl th { background: var(--surface2); font-weight: 700; }
+
+  .options-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .opt-btn {
+    font-family: var(--font-body);
+    display: flex; align-items: flex-start; gap: 12px; width: 100%;
+    text-align: left; background: var(--surface2); border: 1.5px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; cursor: pointer; color: var(--text);
+    font-size: 14px; line-height: 1.6; transition: all 0.12s;
+  }
+  .opt-btn:hover { border-color: var(--primary); }
+  .opt-key {
+    flex: 0 0 26px; height: 26px; border-radius: 50%;
+    background: var(--surface); border: 1.5px solid var(--border);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 12.5px; color: var(--muted);
+  }
+  .opt-btn.selected { border-color: var(--blue); background: var(--blue-soft); }
+  .opt-btn.selected .opt-key { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .opt-btn.correct { border-color: var(--primary); background: var(--primary-soft); }
+  .opt-btn.correct .opt-key { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .opt-btn.wrong { border-color: var(--danger); background: var(--danger-soft); }
+  .opt-btn.wrong .opt-key { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+  .exp-box {
+    background: var(--primary-soft); border-left: 4px solid var(--primary);
+    border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; font-size: 13.5px; line-height: 1.7;
+  }
+  .exp-box.wrong-exp { background: var(--accent-soft); border-left-color: var(--accent); }
+  .q-footer {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    padding-top: 12px; border-top: 1px solid var(--border);
+  }
+
+  .palette-card { position: sticky; top: 72px; }
+  .palette-legend {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+    font-size: 11px; color: var(--muted); margin-bottom: 12px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .dot.ans { background: #16a34a; }
+  .dot.notans { background: #dc2626; }
+  .dot.mark { background: #7c3aed; }
+  .dot.unvis { background: #cbd5e1; }
+  .palette-grid {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+    max-height: 360px; overflow-y: auto; padding-right: 2px;
+  }
+  .pal-btn {
+    border: 1.5px solid var(--border); background: var(--surface2); color: var(--text);
+    border-radius: 7px; padding: 7px 0; font-size: 12.5px; font-weight: 700;
+    cursor: pointer; position: relative;
+  }
+  .pal-btn.current { outline: 2px solid var(--blue); outline-offset: 1px; }
+  .pal-btn.answered { background: #16a34a; border-color: #15803d; color: #fff; }
+  .pal-btn.not-answered { background: #dc2626; border-color: #b91c1c; color: #fff; }
+  .pal-btn.marked { background: #7c3aed; border-color: #6d28d9; color: #fff; }
+  .pal-btn.ans-marked { background: #4f46e5; border-color: #4338ca; color: #fff; }
+  .pal-btn.ans-marked::after {
+    content: ""; position: absolute; right: 3px; bottom: 3px;
+    width: 6px; height: 6px; border-radius: 50%; background: #4ade80;
+  }
+
+  .score-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
+    margin-bottom: 18px;
+  }
+  .score-box {
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px; text-align: center;
+  }
+  .score-val { font-size: 25px; font-weight: 800; line-height: 1.2; }
+  .score-lbl { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 3px; }
+  .analytics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 820px) { .analytics-grid { grid-template-columns: 1fr; } }
+  .bar-row { margin-bottom: 9px; }
+  .bar-top { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 600; margin-bottom: 3px; }
+  .bar-track { height: 8px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--primary); border-radius: 999px; }
+
+  .review-item {
+    border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+    margin-bottom: 12px; background: var(--surface2);
+  }
+  .review-item.rev-correct { border-left: 4px solid var(--primary); }
+  .review-item.rev-wrong { border-left: 4px solid var(--danger); }
+  .review-item.rev-skip { border-left: 4px solid var(--muted); }
+
+  @media print {
+    .topbar, .palette-card, .q-footer, .no-print, .mobile-bottom-bar, .omr-backdrop, .progress-strip { display: none !important; }
+    body { background: #fff; color: #000; }
+    .card, .review-item { box-shadow: none; break-inside: avoid; }
+  }
+
+  /* Thin live progress bar */
+  .progress-strip {
+    height: 4px; width: 100%; background: rgba(21,128,61,0.16);
+    position: sticky; top: 52px; z-index: 45;
+  }
+  .progress-strip-fill {
+    height: 100%; width: 0%; background: linear-gradient(90deg, #16a34a, #f59e0b);
+    transition: width 0.2s ease;
+  }
+
+  /* Mobile Bottom Action Bar & OMR Drawer (hidden on desktop) */
+  .mobile-bottom-bar { display: none; }
+  .omr-backdrop { display: none; }
+  .omr-close-btn { display: none; }
+
+  html, body { overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
+
+  @media (max-width: 900px) {
+    .exam-layout { grid-template-columns: 1fr; gap: 12px; }
+    .palette-card {
+      display: none;
+      position: fixed; left: 0; right: 0; bottom: 0; top: auto;
+      z-index: 120; margin: 0;
+      border-radius: 18px 18px 0 0;
+      max-height: 78vh;
+      overflow-y: auto;
+      box-shadow: 0 -10px 32px rgba(0,0,0,0.35);
+      animation: slideUp 0.2s ease-out;
+    }
+    .palette-card.open { display: block; }
+    .omr-backdrop.open {
+      display: block; position: fixed; inset: 0;
+      background: rgba(15, 23, 42, 0.55); z-index: 110;
+    }
+    .omr-close-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+      border-radius: 8px; padding: 4px 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+
+    .mobile-bottom-bar {
+      display: grid; grid-template-columns: 1fr 1fr 1fr 1.25fr; gap: 6px;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
+      background: var(--surface); border-top: 1.5px solid var(--border);
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      box-shadow: 0 -4px 16px rgba(15,23,42,0.12);
+    }
+    .mobile-bottom-bar .m-btn {
+      font-family: var(--font-body);
+      border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+      border-radius: 9px; padding: 10px 4px; font-size: 12px; font-weight: 700;
+      cursor: pointer; text-align: center; white-space: nowrap;
+    }
+    .mobile-bottom-bar .m-btn.m-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .mobile-bottom-bar .m-btn.m-purple { background: var(--purple-soft); border-color: var(--purple); color: var(--purple); }
+    .mobile-bottom-bar .m-btn.m-omr { background: var(--blue-soft); border-color: var(--blue); color: var(--blue); }
+
+    #examScreen { padding-bottom: 84px; }
+    .q-footer { display: none; }
+  }
+
+  @media (max-width: 640px) {
+    .topbar { padding: 9px 12px; gap: 8px; flex-wrap: nowrap; }
+    .brand { min-width: 0; flex: 1; gap: 7px; }
+    .brand-badge { font-size: 10.5px; padding: 2px 7px; flex-shrink: 0; }
+    .brand h1 {
+      font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .top-actions { gap: 6px; flex-shrink: 0; flex-wrap: nowrap; }
+    .pill-btn { padding: 5px 8px; font-size: 11.5px; }
+    #themeBtn { display: none; }
+    .timer-pill { font-size: 13px; padding: 4px 8px; }
+    .progress-strip { top: 44px; }
+
+    .container { padding: 12px 10px 36px; }
+    .card { padding: 14px 13px; border-radius: 12px; margin-bottom: 12px; }
+    .hero { padding: 16px 14px; }
+    .hero h2 { font-size: 18.5px; line-height: 1.3; }
+    .hero p { font-size: 12.8px; line-height: 1.55; }
+    .stat-strip { gap: 6px; margin-top: 10px; }
+    .stat-chip { font-size: 11px; padding: 4px 9px; }
+
+    .section-title { font-size: 15.5px; }
+    .controls-row { flex-direction: column; align-items: stretch; gap: 10px; }
+    .toggle-group { flex-direction: column; width: 100%; }
+    .toggle-btn { width: 100%; padding: 10px 12px; font-size: 12.5px; text-align: center; }
+
+    .preset-grid { grid-template-columns: 1fr; gap: 10px; }
+    .preset-card { padding: 13px 14px; }
+    .preset-card h3 { font-size: 15.5px; }
+    .filter-chip { padding: 7px 11px; font-size: 12px; }
+
+    .q-header { padding-bottom: 9px; margin-bottom: 10px; }
+    .badge { font-size: 11px; padding: 3px 7px; }
+    .q-text { font-size: 14.5px; line-height: 1.75; margin-bottom: 13px; }
+    .match-tbl { display: block; overflow-x: auto; font-size: 12.5px; }
+    .match-tbl th, .match-tbl td { padding: 6px 8px; }
+
+    .options-list { gap: 9px; }
+    .opt-btn { padding: 12px 12px; font-size: 14px; min-height: 52px; border-radius: 11px; }
+    .opt-key { flex: 0 0 25px; height: 25px; font-size: 12px; }
+
+    .score-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .score-box { padding: 11px 8px; }
+    .score-val { font-size: 20px; }
+    .score-lbl { font-size: 11px; }
+    .review-item { padding: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="brand-badge">NEET-UG தமிழ்</span>
+    <h1>அத்தியாயம் 4 : வேதிப் பிணைப்பு மற்றும் மூலக்கூறு அமைப்பு — முழுமையான NCERT வரி-வரி தேர்வு (180 வினாக்கள்)</h1>
+  </div>
+  <div class="top-actions">
+    <span id="timerDisplay" class="timer-pill hidden">00:00</span>
+    <button id="homeBtn" class="pill-btn hidden" onclick="confirmGoHome()">முகப்பு</button>
+    <button id="submitTopBtn" class="pill-btn danger hidden" onclick="submitTest()">சமர்ப்பி</button>
+    <a href="index.html" id="hubLinkBtn" class="pill-btn" style="text-decoration:none;">← Hub</a>
+    <button class="pill-btn" onclick="toggleTheme()" id="themeBtn">இருண்ட பயன்முறை</button>
+  </div>
+</div>
+<div id="progressStrip" class="progress-strip hidden"><div id="progressFill" class="progress-strip-fill"></div></div>
+
+<!-- ==================== முகப்புத் திரை ==================== -->
+<div id="lobbyScreen" class="container">
+  <div class="card hero">
+    <h2>NCERT வகுப்பு 11 வேதியியல் — அத்தியாயம் 4 : வேதிப் பிணைப்பு மற்றும் மூலக்கூறு அமைப்பு (Chemical Bonding and Molecular Structure)</h2>
+    <p>தமிழ்நாடு பாடநூல் (TNSCERT) கலைச்சொற்களுடன் வேதியியல் அத்தியாயம் 4-இன் அனைத்துப் பிரிவுகள் (4.1–4.9), VSEPR வடிவங்கள், இனக்கலப்பு, MOT பிணைப்புத் தரம், இருமுனைத் திருப்புத்திறன் மற்றும் H-பிணைப்பு உள்ளடக்கிய 180 மிகக் கடினமான NEET-UG வினாக்கள்.</p>
+    <div class="stat-strip">
+      <span class="stat-chip">180 முழுமையான NCERT வரி-வரி வினாக்கள்</span>
+      <span class="stat-chip">100% பாடப் பகுதி + அனைத்துப் படங்கள் + பயிற்சிகள்</span>
+      <span class="stat-chip">NEET மதிப்பெண்: +4 / -1 / 0</span>
+      <span class="stat-chip">முழுப் பாடம் (4.1 – 4.9)</span>
+      <span class="stat-chip">இணையமில்லாமல் இயங்கும் HTML</span>
+    </div>
+  </div>
+
+  <!-- தேர்வு முறை -->
+  <div class="card">
+    <div class="section-title">1. தேர்வு முறை மற்றும் விருப்பங்களைத் தேர்ந்தெடுக்கவும்</div>
+    <div class="controls-row">
+      <div class="toggle-group">
+        <button id="modeExamBtn" class="toggle-btn active" onclick="setMode('exam')">NEET தேர்வு முறை (+4 / -1, நேரம், OMR)</button>
+        <button id="modePracticeBtn" class="toggle-btn" onclick="setMode('practice')">உடனடிப் பயிற்சி முறை (நேரடி விடை &amp; விளக்கம்)</button>
+      </div>
+      <label class="check-label"><input type="checkbox" id="shuffleOptsChk" checked> A/B/C/D விருப்பங்களைக் கலக்குக</label>
+      <label class="check-label"><input type="checkbox" id="shuffleQsChk" checked> வினா வரிசையைக் கலக்குக</label>
+    </div>
+  </div>
+
+  <!-- விரைவுத் தேர்வுகள் -->
+  <div class="card">
+    <div class="section-title">2. விரைவுத் தொடக்கம் — சீரற்ற (Random) &amp; பகுதி வாரியான தேர்வுகள்</div>
+    <div class="preset-grid">
+      <button class="preset-card" onclick="startPreset('random', 25)">
+        <span class="preset-tag">சீரற்ற தேர்வு</span>
+        <h3>சீரற்ற 25 வினாக்கள் (Random 25)</h3>
+        <div class="meta">100 மதிப்பெண் • 25 நிமிடம் • 4.1 – 4.9 அனைத்துப் பிரிவுகளும்</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('random', 50)">
+        <span class="preset-tag">சீரற்ற தேர்வு</span>
+        <h3>சீரற்ற 50 வினாக்கள் (Random 50)</h3>
+        <div class="meta">200 மதிப்பெண் • 50 நிமிடம் • NEET உயிரியல் பிரிவு அளவு</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('random', 100)">
+        <span class="preset-tag amber">மெகா தேர்வு</span>
+        <h3>சீரற்ற 100 வினாக்கள் (Random 100)</h3>
+        <div class="meta">400 மதிப்பெண் • 100 நிமிடம் • முழுமையான ஆழ்பயிற்சி</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('all', ALL_QUESTIONS.length)">
+        <span class="preset-tag purple">முழு அத்தியாயம் (100%)</span>
+        <h3>முழுப் பாடம் (அனைத்து 180 வினாக்கள்)</h3>
+        <div class="meta">720 மதிப்பெண் • 180 நிமிடம் • ஒரு வரியும் விடுபடாமல்</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('part1', 0)">
+        <span class="preset-tag amber">பகுதி 1</span>
+        <h3>பகுதி 1 : வினா 1–90 (பிரிவு 4.1–4.4)</h3>
+        <div class="meta">கோசல்–லூயிஸ், எண்ம விதி, அயனிப் பிணைப்பு, பிணைப்பு அளவுருக்கள், VSEPR</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('part2', 0)">
+        <span class="preset-tag amber">பகுதி 2</span>
+        <h3>பகுதி 2 : வினா 91–180 (பிரிவு 4.5–4.9)</h3>
+        <div class="meta">VBT, இனக்கலப்பு (sp–sp³d²), MOT பிணைப்புத் தரம் & H-பிணைப்பு</div>
+      </button>
+    </div>
+  </div>
+
+  <!-- தனிப்பயன் தேர்வு -->
+  <div class="card">
+    <div class="section-title">3. தலைப்பு மற்றும் வினா வடிவம் சார்ந்த தனிப்பயன் தேர்வு</div>
+    <div style="font-size:13px; color:var(--muted); margin-bottom:8px; font-weight:600;">NCERT பிரிவைத் தேர்ந்தெடுக்கவும் (எதுவும் தேர்வு செய்யாவிட்டால் முழுப் பாடம்):</div>
+    <div id="secChips" class="chip-wrap"></div>
+
+    <div style="font-size:13px; color:var(--muted); margin-bottom:8px; font-weight:600;">NEET வினா வடிவத்தைத் தேர்ந்தெடுக்கவும் (எதுவும் தேர்வு செய்யாவிட்டால் அனைத்து வடிவங்களும்):</div>
+    <div id="fmtChips" class="chip-wrap"></div>
+
+    <div class="controls-row" style="margin-top:12px; margin-bottom:0;">
+      <span id="customMatchCount" style="font-size:13.5px; font-weight:700; color:var(--primary);">பொருந்தும் வினாக்கள்: 180</span>
+      <button class="btn primary" onclick="startCustomTest()">தேர்ந்தெடுத்த வினாக்களில் தேர்வைத் தொடங்கு</button>
+      <button class="btn" onclick="clearCustomFilters()">வடிகட்டிகளை நீக்கு</button>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== தேர்வுத் திரை ==================== -->
+<div id="examScreen" class="container hidden">
+  <div class="exam-layout">
+    <div class="card">
+      <div class="q-header">
+        <div class="q-badges">
+          <span id="qNumBadge" class="badge qnum">வினா 1 / 25</span>
+          <span id="qSecBadge" class="badge sec"></span>
+          <span id="qFmtBadge" class="badge fmt"></span>
+        </div>
+        <span class="badge marks">+4 / -1</span>
+      </div>
+
+      <div id="qText" class="q-text"></div>
+      <div id="optionsList" class="options-list"></div>
+      <div id="practiceExp" class="exp-box hidden"></div>
+
+      <div class="q-footer">
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn" onclick="prevQuestion()">← முந்தையது</button>
+          <button class="btn" onclick="clearResponse()">அழி</button>
+          <button class="btn purple" onclick="markAndNext()">மறுபரிசீலனைக் குறியிட்டு அடுத்து</button>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn primary" onclick="nextQuestion()">சேமித்து அடுத்து →</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="omrBackdrop" class="omr-backdrop" onclick="toggleOmrDrawer(false)"></div>
+    <div id="paletteCard" class="card palette-card">
+      <div class="section-title" style="justify-content:space-between;">
+        <span>OMR வினாப் பலகை</span>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="omrSummary" style="font-size:12px; color:var(--muted);">0 / 25</span>
+          <button class="omr-close-btn" onclick="toggleOmrDrawer(false)">✕ மூடு</button>
+        </div>
+      </div>
+      <div class="palette-legend">
+        <div class="leg-item"><span class="dot ans"></span> விடையளித்தது</div>
+        <div class="leg-item"><span class="dot notans"></span> விடையளிக்காதது</div>
+        <div class="leg-item"><span class="dot mark"></span> மறுபரிசீலனை</div>
+        <div class="leg-item"><span class="dot unvis"></span> பார்க்காதது</div>
+      </div>
+      <div id="paletteGrid" class="palette-grid"></div>
+      <button class="btn danger" style="width:100%; margin-top:14px;" onclick="submitTest()">தேர்வை முடித்துச் சமர்ப்பி</button>
+      <div style="font-size:11px; color:var(--muted); margin-top:8px; text-align:center;">
+        குறுக்குவழி: A–D / 1–4 தேர்வு • ← / → நகர்வு • M குறியீடு
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Mobile Bottom Action Bar -->
+  <div class="mobile-bottom-bar">
+    <button class="m-btn" onclick="prevQuestion()">← முன்பு</button>
+    <button class="m-btn m-purple" id="mMarkBtn" onclick="markAndNext()">★ குறி</button>
+    <button class="m-btn m-omr" id="mOmrBtn" onclick="toggleOmrDrawer(true)">OMR</button>
+    <button class="m-btn m-primary" onclick="nextQuestion()">அடுத்து →</button>
+  </div>
+</div>
+
+<!-- ==================== மதிப்பெண் & பகுப்பாய்வுத் திரை ==================== -->
+<div id="resultScreen" class="container hidden">
+  <div class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+      <div>
+        <h2 style="margin:0;" id="resultTitle">NEET-UG மதிப்பெண் அட்டை</h2>
+        <div style="font-size:13px; color:var(--muted);" id="resultSubtitle"></div>
+      </div>
+      <div class="no-print" style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn amber" id="retryWrongBtn" onclick="retryWrongOnly()">தவறான வினாக்களை மட்டும் மீண்டும் எழுது</button>
+        <button class="btn" onclick="window.print()">அச்சிடு (Print)</button>
+        <button class="btn primary" onclick="goHome()">புதிய தேர்வு</button>
+      </div>
+    </div>
+
+    <div class="score-grid">
+      <div class="score-box"><div class="score-val" id="resScore" style="color:var(--primary);">0</div><div class="score-lbl" id="resMax">NEET மதிப்பெண்</div></div>
+      <div class="score-box"><div class="score-val" id="resAccuracy" style="color:var(--blue);">0%</div><div class="score-lbl">துல்லியம் (Accuracy)</div></div>
+      <div class="score-box"><div class="score-val" id="resCorrect" style="color:#16a34a;">0</div><div class="score-lbl">சரி (+4)</div></div>
+      <div class="score-box"><div class="score-val" id="resWrong" style="color:#dc2626;">0</div><div class="score-lbl">தவறு (-1)</div></div>
+      <div class="score-box"><div class="score-val" id="resSkip" style="color:var(--muted);">0</div><div class="score-lbl">தவிர்த்தவை (0)</div></div>
+      <div class="score-box"><div class="score-val" id="resTime" style="color:var(--accent);">0:00</div><div class="score-lbl">எடுத்துக்கொண்ட நேரம்</div></div>
+    </div>
+
+    <div class="analytics-grid">
+      <div>
+        <div class="section-title">பிரிவு வாரியான துல்லியம் (4.1 – 4.9)</div>
+        <div id="secAnalytics"></div>
+      </div>
+      <div>
+        <div class="section-title">வினா வடிவம் வாரியான துல்லியம்</div>
+        <div id="fmtAnalytics"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+      <div class="section-title" style="margin:0;">விரிவான NCERT விடை &amp; விளக்கப் பார்வை</div>
+      <div class="chip-wrap no-print" style="margin:0;">
+        <button class="filter-chip selected" onclick="filterReview('all', this)">அனைத்தும்</button>
+        <button class="filter-chip" onclick="filterReview('wrong', this)">தவறானவை மட்டும்</button>
+        <button class="filter-chip" onclick="filterReview('skip', this)">தவிர்த்தவை</button>
+        <button class="filter-chip" onclick="filterReview('correct', this)">சரியானவை</button>
+        <button class="filter-chip" onclick="filterReview('marked', this)">மறுபரிசீலனை</button>
+      </div>
+    </div>
+    <div id="reviewList"></div>
+  </div>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"id": 1, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கூற்று I & II", "q": "கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: லூயிஸ் அணு மாதிரியின்படி, நேர்மின்சுமை கொண்ட 'கெர்னல்' (Kernel) என்பது அணுக்கரு மற்றும் அதன் அனைத்து எலக்ட்ரான்களையும் உள்ளடக்கியது.\nகூற்று II: லூயிஸ் கருத்தின்படி, வெளிக்கூட்டில் உள்ள எட்டு எலக்ட்ரான்கள் கெர்னலைச் சூழ்ந்துள்ள ஒரு கனசதுரத்தின் எட்டு மூலைகளிலும் அமைந்துள்ளன.\nமேற்கண்ட கூற்றுகளின் அடிப்படையில் சரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 3, "exp": "NCERT 4.1: நேர்மின்சுமை கொண்ட 'கெர்னல்' என்பது அணுக்கரு மற்றும் உள்கூட்டு எலக்ட்ரான்களை (inner electrons) மட்டுமே உள்ளடக்கியது; வெளிக்கூட்டு எலக்ட்ரான்கள் இதில் அடங்காது. எனவே கூற்று I தவறானது, கூற்று II சரியானது."}, {"id": 2, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "NCERT நுணுக்கம்", "q": "1919-இல் லாங்முயிர் (Langmuir) லூயிஸ் கோட்பாட்டை எவ்வாறு மேம்படுத்தினார்?", "opts": ["முறைசார் மின்சுமைக்கான சமன்பாட்டை உருவாக்கி ஓசோன் மூலக்கூறிற்குப் பயன்படுத்தினார்", "நிலையான கனசதுர எண்ம அமைப்பு என்ற கருத்தைக் கைவிட்டு, 'சகப்பிணைப்பு' (covalent bond) என்ற சொல்லை அறிமுகப்படுத்தினார்", "அயனிப் பிணைப்பிற்கு 'நிலைமின் இணைதிறன்' (electrovalence) என்ற சொல்லை அறிமுகப்படுத்தினார்", "மந்த வாயுக்களின் எலக்ட்ரான் இரட்டை (duplet) மற்றும் எண்ம அமைப்பை முதன்முதலில் விளக்கினார்"], "ans": 1, "exp": "NCERT 4.1.2: 1919-இல் லாங்முயிர் நிலையான கனசதுர எண்ம அமைப்பு (stationary cubical arrangement) என்ற கருத்தைக் கைவிட்டு, 'சகப்பிணைப்பு' என்ற சொல்லை அறிமுகப்படுத்தினார்."}, {"id": 3, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "பல கூற்றுகள்", "q": "கோசல் (Kössel) முன்வைத்த வேதிப் பிணைப்பு தொடர்பான கூற்றுகளில் எத்தனை சரியானவை?\n(A) தனிம வரிசை அட்டவணையில், அதிக எலக்ட்ரான் கவர்திறன் கொண்ட ஹாலஜன்களும், அதிக நேர்மின் தன்மை கொண்ட கார உலோகங்களும் மந்த வாயுக்களால் பிரிக்கப்பட்டுள்ளன.\n(B) ஹீலியம் தவிர்த்த அனைத்து மந்த வாயுக்களும் ns²np⁶ என்ற எண்ம வெளிக்கூட்டு அமைப்பைப் பெற்றுள்ளன.\n(C) அயனியின் மீதான அலகு மின்சுமையின் எண்ணிக்கையே அதன் 'நிலைமின் இணைதிறன்' (electrovalence) எனப்படும்.\n(D) கால்சியம் +2 என்ற நேர் நிலைமின் இணைதிறனையும், குளோரின் -1 என்ற எதிர் நிலைமின் இணைதிறனையும் பெற்றுள்ளன.", "opts": ["மூன்று மட்டுமே", "ஒன்று மட்டுமே", "நான்கும் சரியானவை", "இரண்டு மட்டுமே"], "ans": 2, "exp": "NCERT 4.1: மேற்கண்ட நான்கு கூற்றுகளும் கோசலின் வேதிப் பிணைப்புக் கருத்துகளின் நேரடி NCERT வரிகளாகும்."}, {"id": 4, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "தவறான கூற்று", "q": "லூயிஸ் புள்ளி குறியீடுகள் (Lewis symbols) மற்றும் அவற்றின் முக்கியத்துவம் குறித்த கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["மூலக்கூறு உருவாகும்போது உள்கூட்டு எலக்ட்ரான்களும் வெளிக்கூட்டு எலக்ட்ரான்களும் சமமாக வேதி இணைப்பில் பங்கேற்கின்றன", "தனிமத்தின் குறியீட்டைச் சுற்றியுள்ள புள்ளிகளின் எண்ணிக்கை இணைதிறன் எலக்ட்ரான்களின் எண்ணிக்கையைக் குறிக்கும்", "தனிமத்தின் தொகுதி இணைதிறன் (group valence) பொதுவாகப் புள்ளிகளின் எண்ணிக்கைக்குச் சமமாகவோ அல்லது (8 − புள்ளிகளின் எண்ணிக்கை) ஆகவோ இருக்கும்", "இரண்டாம் வரிசைத் தனிமங்களான Li முதல் Ne வரையிலான தனிமங்களுக்கு 1 முதல் 8 புள்ளிகள் வரை குறிக்கப்படுகின்றன"], "ans": 0, "exp": "NCERT 4.1: மூலக்கூறு உருவாகும்போது வெளிக்கூட்டு (இணைதிறன்) எலக்ட்ரான்கள் மட்டுமே பங்கேற்கின்றன; உள்கூட்டு எலக்ட்ரான்கள் நன்கு பாதுகாக்கப்பட்டவை மற்றும் பொதுவாக இணைப்பில் ஈடுபடுவதில்லை."}, {"id": 5, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கணக்கீடு", "q": "CO, NO₂⁻, CO₃²⁻ மற்றும் NH₄⁺ ஆகிய இனங்களில் லூயிஸ் புள்ளி அமைப்பை வரையத் தேவையான மொத்த இணைதிறன் எலக்ட்ரான்களின் எண்ணிக்கை முறையே:", "opts": ["10, 18, 22, 8", "14, 18, 24, 10", "10, 17, 22, 9", "10, 18, 24, 8"], "ans": 3, "exp": "NCERT 4.1.3 & Problems 4.1–4.2: CO = 4+6 = 10; NO₂⁻ = 5+12+1 = 18; CO₃²⁻ = 4+18+2 = 24; NH₄⁺ = 5+4−1 = 8."}, {"id": 6, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கணக்கீடு", "q": "ஓசோன் (O₃) மூலக்கூறின் லூயிஸ் அமைப்பில், மைய ஆக்சிஜன் அணு (1), இரட்டைப் பிணைப்பால் இணைக்கப்பட்ட முனை ஆக்சிஜன் அணு (2) மற்றும் ஒற்றைப் பிணைப்பால் இணைக்கப்பட்ட முனை ஆக்சிஜன் அணு (3) ஆகியவற்றின் முறைசார் மின்சுமைகள் (Formal charges) முறையே:", "opts": ["+1, −1, 0", "+1, 0, −1", "−1, 0, +1", "0, +1, −1"], "ans": 1, "exp": "NCERT 4.1.4: FC = V − L − ½S. மைய O(1): 6 − 2 − ½(6) = +1; இரட்டைப் பிணைப்பு O(2): 6 − 4 − ½(4) = 0; ஒற்றைப் பிணைப்பு O(3): 6 − 6 − ½(2) = −1."}, {"id": 7, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஒரு மூலக்கூறு அல்லது அயனிக்குப் பல லூயிஸ் அமைப்புகள் சாத்தியமாகும்போது, அணுக்களின் மீது மிகக்குறைந்த முறைசார் மின்சுமைகளைக் கொண்ட அமைப்பே பொதுவாகக் குறைந்த ஆற்றல் (அதிக நிலைப்புத்தன்மை) கொண்டதாகும்.\nகாரணம் (R): முறைசார் மின்சுமை என்பது மூலக்கூறினுள் உள்ள உண்மையான மின்சுமைப் பிரிவைக் (real charge separation) குறிக்கிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 2, "exp": "NCERT 4.1.4: முறைசார் மின்சுமைகள் மூலக்கூறினுள் உள்ள உண்மையான மின்சுமைப் பிரிவைக் குறிக்காது; அவை இணைதிறன் எலக்ட்ரான்களைக் கண்காணிக்கவும் குறைந்த ஆற்றல் அமைப்பைத் தேர்ந்தெடுக்கவும் மட்டுமே உதவுகின்றன."}, {"id": 8, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "NCERT நுணுக்கம்", "q": "முறைசார் மின்சுமை (Formal Charge) கணக்கீடு எந்தப் பிணைப்புக் கண்ணோட்டத்தை அடிப்படையாகக் கொண்டது?", "opts": ["தூய சகப்பிணைப்புக் கண்ணோட்டம் (எலக்ட்ரான் இரட்டைகள் அண்டை அணுக்களால் சமமாகப் பகிர்ந்து கொள்ளப்படுதல்)", "முழுமையான அயனிப் பிணைப்புக் கண்ணோட்டம் (100% எலக்ட்ரான் பரிமாற்றம்)", "எலக்ட்ரான் கவர்திறன் வேறுபாட்டின் அடிப்படையிலான முனைவுற்ற சகப்பிணைப்புக் கண்ணோட்டம்", "அணு ஆர்பிட்டால்களின் நேரியல் இணைவு (LCAO) கண்ணோட்டம்"], "ans": 0, "exp": "NCERT 4.1.4: முறைசார் மின்சுமை என்பது எலக்ட்ரான் இரட்டைகள் அண்டை அணுக்களால் சமமாகப் பகிர்ந்து கொள்ளப்படும் தூய சகப்பிணைப்புக் கண்ணோட்டத்தை (pure covalent view) அடிப்படையாகக் கொண்டது."}, {"id": 9, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கணக்கீடு", "q": "கார்பன் மோனாக்சைடு (:C≡O:) மூலக்கூறின் லூயிஸ் அமைப்பில், கார்பன் மற்றும் ஆக்சிஜன் அணுக்களின் முறைசார் மின்சுமைகள் முறையே யாவை?", "opts": ["0 மற்றும் 0", "+1 மற்றும் −1", "−1 மற்றும் +1", "−2 மற்றும் +2"], "ans": 2, "exp": "CO (:C≡O:) அமைப்பில்: C-ன் FC = 4 − 2 − ½(6) = −1; O-ன் FC = 6 − 2 − ½(6) = +1. மொத்த மின்சுமை = −1 + 1 = 0."}, {"id": 10, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள எண்ம விதியின் வரம்புகளைப் பட்டியல் II-இல் உள்ள சரியான எடுத்துக்காட்டுகளுடன் பொருத்துக:\nபட்டியல் I (வரம்பு) | பட்டியல் II (எடுத்துக்காட்டு)\n(A) முழுமையடையாத எண்மம் | (i) NO, NO₂\n(B) ஒற்றைப்படை எலக்ட்ரான் மூலக்கூறுகள் | (ii) PF₅, SF₆, H₂SO₄\n(C) விரிவடைந்த எண்மம் | (iii) LiCl, BeH₂, BCl₃\n(D) மந்த வாயுச் சேர்மங்கள் | (iv) XeF₂, KrF₂, XeOF₂", "opts": ["(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)", "(A)-(i), (B)-(iii), (C)-(ii), (D)-(iv)", "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)", "(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)"], "ans": 3, "exp": "NCERT 4.1.5: முழுமையடையாத எண்மம்: LiCl, BeH₂, BCl₃, AlCl₃, BF₃; ஒற்றைப்படை எலக்ட்ரான்: NO, NO₂; விரிவடைந்த எண்மம்: PF₅, SF₆, H₂SO₄; மந்த வாயுச் சேர்மங்கள்: XeF₂, KrF₂, XeOF₂."}, {"id": 11, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட சேர்மங்களில் எத்தனை சேர்மங்களின் மைய அணுவைச் சுற்றி 8-க்கும் குறைவான எலக்ட்ரான்கள் (முழுமையடையாத எண்மம்) உள்ளன?\nLiCl, BeH₂, BCl₃, AlCl₃, BF₃, SCl₂, PF₅, NO₂", "opts": ["5", "3", "4", "6"], "ans": 0, "exp": "NCERT 4.1.5: LiCl (2), BeH₂ (4), BCl₃ (6), AlCl₃ (6), BF₃ (6) ஆகிய 5 சேர்மங்கள் முழுமையடையாத எண்மம் கொண்டவை. SCl₂ எண்ம விதியைப் பின்பற்றுகிறது (8 e⁻); PF₅ விரிவடைந்த எண்மம் (10 e⁻); NO₂ ஒற்றைப்படை எலக்ட்ரான் மூலக்கூறு (7 e⁻ on N, ஆனால் NCERT தனி வகையாகப் பிரிக்கிறது)."}, {"id": 12, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட சல்பர் சேர்மங்களில், மைய சல்பர் அணு எண்ம விதியை (சரியாக 8 எலக்ட்ரான்கள்) முழுமையாகப் பின்பற்றும் சேர்மம் எது?", "opts": ["H₂SO₄", "SCl₂", "SF₆", "SF₄"], "ans": 1, "exp": "NCERT 4.1.5 (பக். 106): சல்பர் டைகுளோரைடில் (SCl₂) மைய S அணு 2 பிணைப்பு இரட்டைகள் மற்றும் 2 தனித்த இரட்டைகளுடன் சரியாக 8 எலக்ட்ரான்களைப் பெற்று எண்ம விதியைப் பின்பற்றுகிறது."}, {"id": 13, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கணக்கீடு", "q": "PF₅, SF₆ மற்றும் H₂SO₄ ஆகிய விரிவடைந்த எண்மச் சேர்மங்களில் மைய அணுவைச் சுற்றியுள்ள இணைதிறன் எலக்ட்ரான்களின் எண்ணிக்கை முறையே:", "opts": ["10, 12, 10", "10, 10, 12", "12, 12, 10", "10, 12, 12"], "ans": 3, "exp": "NCERT 4.1.5: PF₅-இல் P-ஐச் சுற்றி 5 பிணைப்புகள் = 10 e⁻; SF₆-இல் S-ஐச் சுற்றி 6 பிணைப்புகள் = 12 e⁻; H₂SO₄-இல் (HO)₂S(=O)₂ அமைப்பில் S-ஐச் சுற்றி 6 பிணைப்புகள் = 12 e⁻."}, {"id": 14, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): எண்ம விதி முதன்மையாகத் தனிம வரிசை அட்டவணையின் இரண்டாம் வரிசைத் தனிமங்களுக்கும் பெரும்பாலான கரிமச் சேர்மங்களுக்கும் மட்டுமே நன்கு பொருந்துகிறது.\nகாரணம் (R): மூன்றாம் வரிசை மற்றும் அதற்குப் பிந்தைய வரிசைத் தனிமங்களில் 3s மற்றும் 3p ஆர்பிட்டால்களுடன் சேர்ந்து 3d ஆர்பிட்டால்களும் பிணைப்பு உருவாக்கத்திற்குக் கிடைப்பதால் விரிவடைந்த எண்மம் உருவாகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.1.5: இரண்டாம் வரிசைத் தனிமங்களில் d-ஆர்பிட்டால்கள் இல்லாததால் அதிகபட்சம் 8 e⁻ மட்டுமே கொள்ள முடியும். மூன்றாம் வரிசை முதல் d-ஆர்பிட்டால்கள் உள்ளதால் விரிவடைந்த எண்மம் சாத்தியமாகிறது."}, {"id": 15, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "தவறான கூற்று", "q": "எண்மக் கோட்பாட்டின் (Octet theory) பிற குறைபாடுகள் தொடர்பான கூற்றுகளில் தவறானது எது?", "opts": ["இக்கோட்பாடு மூலக்கூறுகளின் வடிவத்தை (shape) விளக்குவதில்லை", "இக்கோட்பாடு மூலக்கூறுகளின் ஆற்றலைப் பற்றி முழுமையாக மௌனமாக உள்ளதால், அவற்றின் ஒப்பீட்டு நிலைப்புத்தன்மையை விளக்கவில்லை", "இக்கோட்பாடு கார்பன் டைஆக்சைடு மற்றும் எத்தீன் ஆகியவற்றில் உள்ள இரட்டைப் பிணைப்புகளைக் காட்ட இயலாது", "மந்த வாயுக்களின் வேதி மந்தத்தன்மையை அடிப்படையாகக் கொண்ட இவ்விதி, XeF₂, KrF₂, XeOF₂ போன்ற சேர்மங்களின் உருவாக்கத்தை விளக்கத் தவறுகிறது"], "ans": 2, "exp": "NCERT 4.1.2 & 4.1.5: CO₂ மற்றும் C₂H₄ ஆகியவற்றில் உள்ள இரட்டைப் பிணைப்புகளை லூயிஸ் அமைப்பு விளக்குகிறது; ஆனால் வடிவம், ஆற்றல்/நிலைப்புத்தன்மை மற்றும் மந்த வாயுச் சேர்மங்களை விளக்கவில்லை."}, {"id": 16, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கணக்கீடு", "q": "CO₃²⁻ அயனியின் ஒரு லூயிஸ் அமைப்பில் (ஒரு C=O இரட்டைப் பிணைப்பு மற்றும் இரண்டு C−O ஒற்றைப் பிணைப்புகள்), மைய கார்பன், இரட்டைப் பிணைப்பு ஆக்சிஜன் மற்றும் ஒவ்வொரு ஒற்றைப் பிணைப்பு ஆக்சிஜனின் முறைசார் மின்சுமைகள் முறையே:", "opts": ["+1, 0, −1", "0, 0, −1", "0, −1, −1", "0, +1, −1"], "ans": 1, "exp": "CO₃²⁻-இல்: C-ன் FC = 4 − 0 − ½(8) = 0; இரட்டைப் பிணைப்பு O-ன் FC = 6 − 4 − ½(4) = 0; ஒற்றைப் பிணைப்பு O-ன் FC = 6 − 6 − ½(2) = −1. மொத்த மின்சுமை = 0 + 0 + 2(−1) = −2."}, {"id": 17, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கூற்று I & II", "q": "கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: லூயிஸ் அமைப்பை வரையும்போது பொதுவாக மிகக்குறைந்த எலக்ட்ரான் கவர்திறன் கொண்ட அணு மைய இடத்திலும், அதிக எலக்ட்ரான் கவர்திறன் கொண்ட அணுக்கள் முனை (terminal) இடங்களிலும் அமையும்.\nகூற்று II: NF₃ மற்றும் CO₃²⁻ ஆகியவற்றில் நைட்ரஜன் மற்றும் கார்பன் மைய அணுக்களாகவும், ஃபுளூரின் மற்றும் ஆக்சிஜன் முனை அணுக்களாகவும் செயல்படுகின்றன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "NCERT 4.1.3: இரண்டு கூற்றுகளும் லூயிஸ் புள்ளி அமைப்பு வரைவதற்கான NCERT விதிகளின் நேரடி வரிகளாகும்."}, {"id": 18, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கணக்கீடு", "q": "NO₂⁻ (நைட்ரைட் அயனி) மூலக்கூறின் லூயிஸ் அமைப்பில் உள்ள பிணைப்பு இரட்டை (bond pairs) மற்றும் தனித்த இரட்டை (lone pairs) எலக்ட்ரான்களின் மொத்த எண்ணிக்கை முறையே:", "opts": ["3 மற்றும் 5", "3 மற்றும் 6", "4 மற்றும் 5", "2 மற்றும் 7"], "ans": 1, "exp": "NCERT Problem 4.2: NO₂⁻-இல் மொத்தம் 18 எலக்ட்ரான்கள் (9 இரட்டைகள்). [O=N−O]⁻ அமைப்பில் 1 இரட்டைப் பிணைப்பு + 1 ஒற்றைப் பிணைப்பு = 3 பிணைப்பு இரட்டைகள்; தனித்த இரட்டைகள்: இரட்டைப் பிணைப்பு O (2) + N (1) + ஒற்றைப் பிணைப்பு O (3) = 6 தனித்த இரட்டைகள்."}, {"id": 19, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட இனங்களில் எத்தனை இனங்கள் ஒற்றைப்படை எலக்ட்ரான் (odd-electron) கொண்டவையாக இருந்து எண்ம விதியை மீறுகின்றன?\nNO, NO₂, ClO₂, O₂⁻, CO, N₂O", "opts": ["2", "5", "4", "3"], "ans": 2, "exp": "மொத்த இணைதிறன் எலக்ட்ரான்கள்: NO (11), NO₂ (17), ClO₂ (19), O₂⁻ (13) ஆகிய 4-ம் ஒற்றைப்படை எலக்ட்ரான் இனங்கள். CO (10) மற்றும் N₂O (16) இரட்டைப்படை எலக்ட்ரான் கொண்டவை."}, {"id": 20, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட அயனிகளில் மைய அணுவின் முறைசார் மின்சுமை +1 ஆக உள்ள இனங்களின் தொகுப்பு எது?\n(i) NH₄⁺   (ii) O₃ (மைய O)   (iii) NO₃⁻   (iv) BF₄⁻", "opts": ["(ii), (iii) மற்றும் (iv) மட்டுமே", "(i), (ii), (iii) மற்றும் (iv) அனைத்தும்", "(i) மற்றும் (ii) மட்டுமே", "(i), (ii) மற்றும் (iii) மட்டுமே"], "ans": 3, "exp": "FC கணக்கீடு: NH₄⁺-இல் N = 5 − 0 − ½(8) = +1; O₃-இல் மைய O = 6 − 2 − ½(6) = +1; NO₃⁻-இல் N = 5 − 0 − ½(8) = +1; BF₄⁻-இல் B = 3 − 0 − ½(8) = −1."}, {"id": 21, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "NCERT நுணுக்கம்", "q": "அட்டவணை 4.1 (NCERT) படி, எண்ம விதியை நிறைவு செய்யாமல் ஹீலியம் போன்ற எலக்ட்ரான் இரட்டை (duplet) அமைப்பைப் பெறும் அணு மற்றும் அது காணப்படும் எளிய மூலக்கூறு எது?", "opts": ["H அணு; H₂, H₂O மற்றும் CH₄", "Be அணு; BeH₂", "Li அணு; LiCl", "B அணு; BF₃"], "ans": 0, "exp": "NCERT அட்டவணை 4.1 அடிக்குறிப்பு (*): ஒவ்வொரு ஹைட்ரஜன் அணுவும் ஹீலியத்தின் எலக்ட்ரான் அமைப்பான இரட்டை (duplet) எலக்ட்ரான்களைப் பெறுகிறது."}, {"id": 22, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள அணுக்கள்/அயனிகளைப் பட்டியல் II-இல் உள்ள அவற்றின் லூயிஸ் புள்ளிகளின் எண்ணிக்கையுடன் பொருத்துக (NCERT பயிற்சி 4.3):\nபட்டியல் I | பட்டியல் II (புள்ளிகளின் எண்ணிக்கை)\n(A) S²⁻ | (i) 0\n(B) Al³⁺ | (ii) 2\n(C) H⁻ | (iii) 8\n(D) B | (iv) 3", "opts": ["(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)", "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)", "(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)", "(A)-(iii), (B)-(iv), (C)-(ii), (D)-(i)"], "ans": 2, "exp": "NCERT பயிற்சி 4.2 & 4.3: S (6 e⁻) → S²⁻ (8 புள்ளிகள்); Al (3 e⁻) → Al³⁺ (0 புள்ளிகள்); H (1 e⁻) → H⁻ (2 புள்ளிகள்); B (3 புள்ளிகள்)."}, {"id": 23, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கணக்கீடு", "q": "நைட்ரஸ் ஆக்சைடு (N₂O) மூலக்கூறின் இரண்டு லூயிஸ் அமைப்புகள் கீழே கொடுக்கப்பட்டுள்ளன:\nஅமைப்பு I: :N≡N⁺−Ö:⁻   மற்றும்   அமைப்பு II: :N̈⁻=N⁺=Ö:\nஇவ்விரண்டு அமைப்புகளிலும் மைய N, முனை N மற்றும் O அணுக்களின் முறைசார் மின்சுமைகள் (முறையே) மற்றும் அதிக நிலைப்புத்தன்மை கொண்ட அமைப்பு எது?", "opts": ["அமைப்பு I: (0, −1, +1); அமைப்பு II: (+1, −1, 0); அமைப்பு I அதிக நிலைப்புத்தன்மை கொண்டது", "அமைப்பு I: (+1, 0, −1); அமைப்பு II: (+1, −1, 0); அமைப்பு I அதிக நிலைப்புத்தன்மை கொண்டது", "அமைப்பு I: (+1, 0, −1); அமைப்பு II: (+1, −1, 0); அமைப்பு II அதிக நிலைப்புத்தன்மை கொண்டது", "அமைப்பு I: (0, +1, −1); அமைப்பு II: (−1, +1, 0); அமைப்பு II அதிக நிலைப்புத்தன்மை கொண்டது"], "ans": 1, "exp": "அமைப்பு I (:N≡N−O:): மைய N = 5−0−4 = +1, முனை N = 5−2−3 = 0, O = 6−6−1 = −1. அமைப்பு II (:N=N=O:): மைய N = +1, முனை N = 5−4−2 = −1, O = 6−4−2 = 0. அதிக எலக்ட்ரான் கவர்திறன் கொண்ட O மீது எதிர் மின்சுமை (−1) உள்ள அமைப்பு I அதிக நிலைப்புத்தன்மை கொண்டது."}, {"id": 24, "sec": "4.1", "secName": "4.1 கோசல்–லூயிஸ் & எண்ம விதி", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): அசிட்டிக் அமிலத்தின் (CH₃COOH) சரியான லூயிஸ் அமைப்பில் அனைத்து கார்பன் மற்றும் ஆக்சிஜன் அணுக்களும் எண்ம விதியைப் பின்பற்றுகின்றன.\nகாரணம் (R): CH₃COOH-இல் மொத்தம் 24 இணைதிறன் எலக்ட்ரான்கள் உள்ளன, அவற்றில் 4 தனித்த இரட்டை எலக்ட்ரான்கள் இரண்டு ஆக்சிஜன் அணுக்களின் மீது சமமாகப் பகிர்ந்து அமைந்துள்ளன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT பயிற்சி 4.20: CH₃COOH = 2(4) + 4(1) + 2(6) = 24 இணைதிறன் எலக்ட்ரான்கள். இதில் 8 பிணைப்பு இரட்டைகள் (7 ஒற்றை + 1 இரட்டை C=O = 8) மற்றும் 4 தனித்த இரட்டைகள் (ஒவ்வொரு O மீதும் 2 தனித்த இரட்டைகள்) உள்ளன."}, {"id": 25, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "கூற்று I & II", "q": "அயனிப் பிணைப்பு உருவாக்கம் தொடர்பான கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: ஒரு நடுநிலை வாயு அணுவிலிருந்து எலக்ட்ரானை நீக்கும் அயனியாக்கும் செயல்முறை எப்போதும் வெப்பக்கொள் (endothermic) வினையாகும்.\nகூற்று II: ஒரு நடுநிலை வாயு அணுவில் எலக்ட்ரானைச் சேர்க்கும் எலக்ட்ரான் நாட்ட செயல்முறை எப்போதும் வெப்பஉமிழ் (exothermic) வினையாகும்.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 2, "exp": "NCERT 4.2 (பக். 106): அயனியாக்கம் எப்போதும் வெப்பக்கொள் வினையாகும்; ஆனால் எலக்ட்ரான் ஏற்பு செயல்முறை வெப்பஉமிழ் (exothermic) அல்லது வெப்பக்கொள் (endothermic) வினையாக இருக்கலாம். எனவே கூற்று II தவறானது."}, {"id": 26, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "கணக்கீடு", "q": "Na(g) → Na⁺(g) + e⁻ வினையின் அயனியாக்கும் என்தால்பி 495.8 kJ mol⁻¹ மற்றும் Cl(g) + e⁻ → Cl⁻(g) வினையின் எலக்ட்ரான் நாட்ட என்தால்பி −348.7 kJ mol⁻¹ ஆகும். NaCl(s) படிகக்கூடு உருவாதல் என்தால்பி −788 kJ mol⁻¹ எனில், Na(g) + Cl(g) → NaCl(s) செயல்முறையின் நிகர ஆற்றல் மாற்றம் யாது?", "opts": ["+640.9 kJ mol⁻¹", "+147.1 kJ mol⁻¹", "−935.1 kJ mol⁻¹", "−640.9 kJ mol⁻¹"], "ans": 3, "exp": "NCERT 4.2 (பக். 106): ΔH_net = IE + ΔegH + ΔlatticeH_form = (+495.8) + (−348.7) + (−788) = +147.1 − 788 = −640.9 kJ mol⁻¹."}, {"id": 27, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): அயனித் திண்மங்களில், அயனியாக்கும் என்தால்பி மற்றும் எலக்ட்ரான் நாட்ட என்தால்பியின் கூடுதல் நேர்மறையாக இருந்தாலும் படிக அமைப்பு நிலைப்புத்தன்மை பெறுகிறது.\nகாரணம் (R): ஒரு அயனிச் சேர்மத்தின் நிலைப்புத்தன்மைக்கான பண்புசார் அளவுகோல், வாயு நிலையில் அயனிகள் எண்ம அமைப்பைப் பெறுவதால் அன்றி அதன் படிகக்கூடு உருவாதல் என்தால்பியால் வழங்கப்படுகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.2 (பக். 106–107): IE + ΔegH (+147.1 kJ mol⁻¹) நேர்மறையாக இருந்தாலும், படிகக்கூடு உருவாகும்போது வெளிப்படும் அதிக ஆற்றல் (−788 kJ mol⁻¹) அதை ஈடுசெய்து படிகத்தை நிலைப்படுத்துகிறது."}, {"id": 28, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "NCERT நுணுக்கம்", "q": "பெரும்பாலான அயனிச் சேர்மங்களில் நேர் அயனிகள் உலோகத் தனிமங்களிலிருந்தும், எதிர் அயனிகள் அலோகத் தனிமங்களிலிருந்தும் பெறப்படுகின்றன. இதற்கு விதிவிலக்காக, இரு அலோகத் தனிமங்களால் ஆன நேர் அயனியைக் கொண்ட NCERT எடுத்துக்காட்டு எது?", "opts": ["PH₄⁺", "NH₄⁺", "H₃O⁺", "NO₂⁺"], "ans": 1, "exp": "NCERT 4.2 (பக். 106): இரு அலோகத் தனிமங்களால் (N மற்றும் H) ஆன அம்மோனியம் அயனி (NH₄⁺) இதற்கு விதிவிலக்காகப் பல அயனிச் சேர்மங்களின் நேர் அயனியாகச் செயல்படுகிறது."}, {"id": 29, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "NCERT நுணுக்கம்", "q": "படிகக்கூடு என்தால்பி (Lattice Enthalpy) என்பதன் சரியான NCERT வரையறை எது?", "opts": ["ஒரு மோல் திண்ம அயனிச் சேர்மத்தை நீரில் கரைத்து நீரேற்றப்பட்ட அயனிகளாக மாற்ற வெளிப்படும் ஆற்றல்", "ஒரு மோல் வாயு அயனிச் சேர்மத்தைத் திண்மப் படிகமாக மாற்றத் தேவைப்படும் ஆற்றல்", "ஒரு மோல் உலோகத்தையும் அலோகத்தையும் இணைத்து அயனிப் படிகத்தை உருவாக்க வெளிப்படும் ஆற்றல்", "ஒரு மோல் திண்ம அயனிச் சேர்மத்தை அதன் வாயு நிலைக் கூறு அயனிகளாக முடிவிலாத் தொலைவிற்கு முழுமையாகப் பிரிக்கத் தேவைப்படும் ஆற்றல்"], "ans": 3, "exp": "NCERT 4.2.1: ஒரு மோல் திண்ம அயனிச் சேர்மத்தை அதன் வாயு நிலைக் கூறு அயனிகளாக முடிவிலாத் தொலைவிற்கு முழுமையாகப் பிரிக்கத் தேவைப்படும் ஆற்றலே படிகக்கூடு என்தால்பி ஆகும் (எ.கா: NaCl = 788 kJ mol⁻¹)."}, {"id": 30, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "பல கூற்றுகள்", "q": "அயனிப் பிணைப்பு எளிதில் உருவாவதற்கு சாதகமான நிபந்தனைகள் குறித்த கீழ்க்கண்ட கூற்றுகளில் எத்தனை சரியானவை?\n(A) நேர் அயனி உருவாக்கும் தனிமம் ஒப்பீட்டளவில் குறைந்த அயனியாக்கும் என்தால்பி பெற்றிருக்க வேண்டும்.\n(B) எதிர் அயனி உருவாக்கும் தனிமம் ஒப்பீட்டளவில் அதிக எதிர்மறை எலக்ட்ரான் நாட்ட என்தால்பி பெற்றிருக்க வேண்டும்.\n(C) உருவாகும் படிகத்தின் படிகக்கூடு என்தால்பி அதிகமாக இருக்க வேண்டும்.\n(D) முப்பரிமாணப் படிகக்கூட்டின் படிகக்கூடு என்தால்பியை ஈர்ப்பு மற்றும் விலக்கு விசைகளிலிருந்து மட்டுமே நேரடியாகக் கணக்கிட முடியும்; படிக வடிவியல் காரணிகள் தேவையில்லை.", "opts": ["ஒன்று மட்டுமே", "இரண்டு மட்டுமே", "மூன்று மட்டுமே", "நான்கும் சரியானவை"], "ans": 2, "exp": "NCERT 4.2 & 4.2.1: (A), (B), (C) சரியானவை. (D) தவறானது — திண்மப் படிகம் முப்பரிமாணமாக இருப்பதால் படிக வடிவியல் காரணிகளையும் (crystal geometry factors) சேர்க்காமல் படிகக்கூடு என்தால்பியை நேரடியாகக் கணக்கிட முடியாது."}, {"id": 31, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "கணக்கீடு", "q": "படிகக்கூடு என்தால்பியின் இறங்கு வரிசையில் (அதிகத்திலிருந்து குறைவானது) கீழ்க்கண்ட அயனிச் சேர்மங்களைச் சரியாக வரிசைப்படுத்துக:\nNaCl, MgO, NaF, MgCl₂", "opts": ["NaF > NaCl > MgO > MgCl₂", "MgCl₂ > MgO > NaF > NaCl", "MgO > NaF > MgCl₂ > NaCl", "MgO > MgCl₂ > NaF > NaCl"], "ans": 3, "exp": "படிகக்கூடு என்தால்பி ∝ (|q₊ × q₋|) / (r₊ + r₋). MgO (2×2=4, சிறிய அயனிகள்) > MgCl₂ (2×1=2) > NaF (1×1=1, சிறிய F⁻) > NaCl (1×1=1, பெரிய Cl⁻)."}, {"id": 32, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட கார உலோக ஹாலைடுகளில் அதிகபட்ச படிகக்கூடு என்தால்பி மற்றும் குறைந்தபட்ச படிகக்கூடு என்தால்பி கொண்ட சேர்மங்களின் இணை முறையே எது?\nLiF, NaF, KF, RbF, CsI", "opts": ["CsI மற்றும் LiF", "LiF மற்றும் CsI", "NaF மற்றும் RbF", "LiF மற்றும் RbF"], "ans": 1, "exp": "ஒரே மின்சுமை (+1, −1) கொண்ட ஹாலைடுகளில், அயனி ஆரங்களின் கூடுதல் (r₊ + r₋) மிகக் குறைவாக உள்ள LiF அதிகபட்ச படிகக்கூடு என்தால்பியையும், மிக அதிகமாக உள்ள CsI குறைந்தபட்ச படிகக்கூடு என்தால்பியையும் பெறும்."}, {"id": 33, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "படம் சார்ந்த வினா", "q": "NCERT அத்தியாயம் 4-இல் காட்டப்பட்டுள்ள NaCl (பாறை உப்பு — Rock salt) படிக அமைப்பு குறித்த சரியான கூற்று எது?", "opts": ["இதில் தனித்தனி NaCl மூலக்கூறுகள் வாண்டர்வால்ஸ் விசைகளால் பிணைக்கப்பட்டுள்ளன", "இது நேர் மற்றும் எதிர் அயனிகளின் ஒழுங்கற்ற இருபரிமாண அமைப்பாகும்", "இதில் ஒரு Na⁺ அயனி 4 Cl⁻ அயனிகளால் மட்டுமே சூழப்பட்டுள்ளது", "இது கூலூம் இடைவினை ஆற்றல்களால் பிணைக்கப்பட்ட Na⁺ மற்றும் Cl⁻ அயனிகளின் ஒழுங்கான முப்பரிமாணப் படிகக்கூடு அமைப்பாகும்"], "ans": 3, "exp": "NCERT 4.2 (பக். 106): அயனிப் படிகங்கள் கூலூம் இடைவினை ஆற்றல்களால் பிணைக்கப்பட்ட நேர் மற்றும் எதிர் அயனிகளின் ஒழுங்கான முப்பரிமாண அமைப்பாகும் (NaCl-இல் அணைவு எண் 6:6)."}, {"id": 34, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "தவறான கூற்று", "q": "எலக்ட்ரான் நாட்ட என்தால்பி (ΔegH) மற்றும் எலக்ட்ரான் நாட்டம் (Electron affinity) தொடர்பான கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["அடிநிலையில் உள்ள வாயு அணு ஒரு எலக்ட்ரானை ஏற்கும்போது ஏற்படும் என்தால்பி மாற்றம் ΔegH எனப்படும்", "O(g) + e⁻ → O⁻(g) மற்றும் O⁻(g) + e⁻ → O²⁻(g) ஆகிய இரண்டு படிகளும் வெப்பஉமிழ் வினைகளாகும்", "எலக்ட்ரான் நாட்டம் என்பது எலக்ட்ரான் ஏற்பின்போது நிகழும் ஆற்றல் மாற்றத்தின் எதிர்மறை மதிப்பாகும்", "Cl(g) + e⁻ → Cl⁻(g) வினையின் ΔegH மதிப்பு −348.7 kJ mol⁻¹ ஆகும்"], "ans": 1, "exp": "O(g) → O⁻(g) வெப்பஉமிழ் வினையாகும்; ஆனால் O⁻(g) → O²⁻(g) வினையில் எதிர் மின்சுமை கொண்ட அயனியில் இரண்டாவது எலக்ட்ரானைச் சேர்க்க விலக்கு விசையை மீற வேண்டியுள்ளதால் அது வெப்பக்கொள் (endothermic) வினையாகும்."}, {"id": 35, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஒரு அயனிப் படிகத்தின் படிகக்கூடு என்தால்பி மதிப்பு, எதிரெதிர் மின்சுமை அயனிகளுக்கிடையேயான ஈர்ப்பு விசை மற்றும் ஒத்த மின்சுமை அயனிகளுக்கிடையேயான விலக்கு விசை ஆகிய இரண்டையும் உள்ளடக்கியது.\nகாரணம் (R): NaCl-இன் படிகக்கூடு என்தால்பி 788 kJ mol⁻¹ என்பது ஒரு மோல் திண்ம NaCl-ஐ 1 மோல் Na⁺(g) மற்றும் 1 மோல் Cl⁻(g) ஆகப் பிரிக்கத் தேவைப்படும் ஆற்றலாகும்.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 1, "exp": "NCERT 4.2.1: இரண்டு கூற்றுகளும் நேரடி NCERT உண்மைகள்; ஆனால் (R) என்பது NaCl-க்கான எடுத்துக்காட்டு மட்டுமே, (A)-இல் உள்ள ஈர்ப்பு/விலக்கு விசைகளுக்கான விளக்கமல்ல."}, {"id": 36, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "பொருத்துக", "q": "கீழ்க்கண்ட தனிம இணைகளுக்கிடையே எலக்ட்ரான் பரிமாற்றத்தால் உருவாகும் அயனிச் சேர்மங்களின் வாய்ப்பாடுகளைப் பொருத்துக (NCERT பயிற்சி 4.14):\nபட்டியல் I (தனிம இணை) | பட்டியல் II (உருவாகும் அயனிகள் & சேர்மம்)\n(A) K மற்றும் S | (i) Ca²⁺, O²⁻ → CaO\n(B) Ca மற்றும் O | (ii) Al³⁺, N³⁻ → AlN\n(C) Al மற்றும் N | (iii) 2K⁺, S²⁻ → K₂S\n(D) Ca மற்றும் F | (iv) Ca²⁺, 2F⁻ → CaF₂", "opts": ["(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)", "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)", "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)", "(A)-(i), (B)-(iii), (C)-(ii), (D)-(iv)"], "ans": 0, "exp": "NCERT 4.1 & பயிற்சி 4.14: K+S → K₂S; Ca+O → CaO; Al+N → AlN; Ca+F → CaF₂."}, {"id": 37, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "கணக்கீடு", "q": "CaO மற்றும் NaCl ஆகிய இரண்டும் ஒரே பாறை உப்பு (NaCl) படிக அமைப்பையும் ஏறத்தாழ ஒத்த அயனியிடைத் தொலைவையும் கொண்டுள்ளன. NaCl-இன் படிகக்கூடு என்தால்பி U எனில், CaO-இன் படிகக்கூடு என்தால்பி தோராயமாக எவ்வளவு இருக்கும்?", "opts": ["U/2", "2U", "4U", "U"], "ans": 2, "exp": "படிகக்கூடு என்தால்பி U ∝ (|q₊ q₋|)/r. NaCl-இல் |q₊ q₋| = 1×1 = 1; CaO-இல் |q₊ q₋| = 2×2 = 4. ஒரே படிக அமைப்பும் ஒத்த தொலைவும் இருப்பதால் U(CaO) ≈ 4U."}, {"id": 38, "sec": "4.2", "secName": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட மூலக்கூறுகளில் உள்ள பிணைப்புகளை அயனித் தன்மையின் ஏறுவரிசையில் அமைக்கவும் (NCERT பயிற்சி 4.19):\nLiF, K₂O, N₂, SO₂, ClF₃", "opts": ["N₂ < SO₂ < ClF₃ < K₂O < LiF", "N₂ < SO₂ < K₂O < ClF₃ < LiF", "SO₂ < N₂ < ClF₃ < LiF < K₂O", "N₂ < ClF₃ < SO₂ < K₂O < LiF"], "ans": 0, "exp": "NCERT பயிற்சி 4.19: எலக்ட்ரான் கவர்திறன் வேறுபாடு (ΔEN) அதிகரிக்கும்போது அயனித் தன்மை அதிகரிக்கும்: N₂ (ΔEN=0) < SO₂ (0.9) < ClF₃ (1.0) < K₂O (2.6) < LiF (3.0)."}, {"id": 39, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 4.2-இல் காட்டப்பட்டுள்ள குளோரின் (Cl₂) மூலக்கூறில், சகப்பிணைப்பு ஆரம் (r_c), பிணைப்பு நீளம், வாண்டர்வால்ஸ் ஆரம் (r_vdw) மற்றும் திண்ம நிலையில் உள்ள அடுத்தடுத்த இரு Cl₂ மூலக்கூறுகளின் இரு Cl அணுக்களுக்கிடையேயான தொலைவு ஆகியவை முறையே:", "opts": ["180 pm, 360 pm, 99 pm, 198 pm", "99 pm, 180 pm, 198 pm, 360 pm", "74 pm, 148 pm, 180 pm, 360 pm", "99 pm, 198 pm, 180 pm, 360 pm"], "ans": 3, "exp": "NCERT 4.3.1 (படம் 4.2): குளோரினில் r_c = 99 pm (பிணைப்பு நீளம் = 198 pm) மற்றும் r_vdw = 180 pm (அருகிலுள்ள இரு மூலக்கூறுகளின் Cl அணுக்களுக்கு இடைப்பட்ட தொலைவு = 360 pm)."}, {"id": 40, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கூற்று I & II", "q": "கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: வாண்டர்வால்ஸ் ஆரம் என்பது பிணைக்கப்படாத நிலையில் ஒரு அணுவின் இணைதிறன் கூட்டையும் உள்ளடக்கிய ஒட்டுமொத்த அளவைக் குறிக்கிறது.\nகூற்று II: ஒரு தனிமத்தின் சகப்பிணைப்பு ஆரம் எப்போதும் அதன் வாண்டர்வால்ஸ் ஆரத்தை விட அதிகமாக இருக்கும்.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 2, "exp": "NCERT 4.3.1: சகப்பிணைப்பில் அணு ஆர்பிட்டால்கள் மேற்பொருந்துவதால் சகப்பிணைப்பு ஆரம் (r_c) எப்போதும் வாண்டர்வால்ஸ் ஆரத்தை (r_vdw) விடக் குறைவாக இருக்கும் (எ.கா. Cl: 99 pm < 180 pm)."}, {"id": 41, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள சகப்பிணைப்புகளைப் பட்டியல் II-இல் உள்ள அவற்றின் சராசரி பிணைப்பு நீளங்களுடன் (NCERT அட்டவணை 4.2) பொருத்துக:\nபட்டியல் I (பிணைப்பு) | பட்டியல் II (பிணைப்பு நீளம், pm)\n(A) C−C | (i) 120 pm\n(B) C=C | (ii) 133 pm\n(C) C≡C | (iii) 154 pm\n(D) C≡N | (iv) 116 pm", "opts": ["(A)-(ii), (B)-(iii), (C)-(i), (D)-(iv)", "(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)", "(A)-(iii), (B)-(ii), (C)-(iv), (D)-(i)", "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)"], "ans": 3, "exp": "NCERT அட்டவணை 4.2: C−C = 154 pm, C=C = 133 pm, C≡C = 120 pm, C≡N = 116 pm."}, {"id": 42, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "H₂O(g) மூலக்கூறில் முதல் O−H பிணைப்பை உடைக்கத் தேவைப்படும் என்தால்பி Δ_aH₁° = 502 kJ mol⁻¹ மற்றும் இரண்டாவது O−H பிணைப்பை (OH(g) → H(g) + O(g)) உடைக்கத் தேவைப்படும் என்தால்பி Δ_aH₂° = 427 kJ mol⁻¹ ஆகும். நீரில் உள்ள O−H பிணைப்பின் சராசரி பிணைப்பு என்தால்பி மற்றும் Δ_aH₁° ≠ Δ_aH₂° ஆவதற்கான காரணம் யாது?", "opts": ["464.5 kJ mol⁻¹; முதல் H அணு நீக்கப்பட்ட பின் வேதிச் சூழல் (chemical environment) மாறுவதால்", "464.5 kJ mol⁻¹; நீரில் உள்ள இரண்டு O−H பிணைப்புகளும் வெவ்வேறு பிணைப்பு நீளம் கொண்டிருப்பதால்", "75.0 kJ mol⁻¹; ஹைட்ரஜன் பிணைப்பு வாயு நிலையிலும் செயல்படுவதால்", "929.0 kJ mol⁻¹; இரண்டு O−H பிணைப்புகளும் வெவ்வேறு இனக்கலப்பு கொண்டிருப்பதால்"], "ans": 0, "exp": "NCERT 4.3.3 (பக். 109): சராசரி பிணைப்பு என்தால்பி = (502 + 427)/2 = 464.5 kJ mol⁻¹. முதல் O−H பிணைப்பு உடைந்தபின் வேதிச் சூழல் மாறுவதால் இரண்டாவது பிணைப்பின் பிணைப்பு என்தால்பி மாறுபடுகிறது."}, {"id": 43, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள ஈரணு மூலக்கூறுகளைப் பட்டியல் II-இல் உள்ள அவற்றின் பிணைப்பு பிளப்பு என்தால்பி (Δ_aH°) மதிப்புகளுடன் (NCERT 4.3.3) பொருத்துக:\nபட்டியல் I | பட்டியல் II (kJ mol⁻¹)\n(A) H₂ | (i) 946.0\n(B) O₂ | (ii) 435.8\n(C) N₂ | (iii) 498.0\n(D) HCl | (iv) 431.0", "opts": ["(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)", "(A)-(ii), (B)-(iii), (C)-(i), (D)-(iv)", "(A)-(iv), (B)-(iii), (C)-(i), (D)-(ii)", "(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)"], "ans": 1, "exp": "NCERT 4.3.3 (பக். 108): H₂ = 435.8 kJ mol⁻¹, O₂ = 498 kJ mol⁻¹, N₂ = 946.0 kJ mol⁻¹, HCl = 431.0 kJ mol⁻¹."}, {"id": 44, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "பல கூற்றுகள்", "q": "பிணைப்புத் தரம் (Bond Order) மற்றும் ஒத்த எலக்ட்ரான் அமைப்பு கொண்ட இனங்கள் (Isoelectronic species) தொடர்பான கூற்றுகளில் எத்தனை சரியானவை?\n(A) ஒத்த எலக்ட்ரான் அமைப்பு கொண்ட மூலக்கூறுகள் மற்றும் அயனிகள் ஒரே பிணைப்புத் தரத்தைப் பெற்றிருக்கும்.\n(B) F₂ மற்றும் O₂²⁻ ஆகிய இரண்டும் 18 எலக்ட்ரான்களைக் கொண்டுள்ளன; இவற்றின் பிணைப்புத் தரம் 1 ஆகும்.\n(C) N₂, CO மற்றும் NO⁺ ஆகிய மூன்றும் 14 எலக்ட்ரான்களைக் கொண்டுள்ளன; இவற்றின் பிணைப்புத் தரம் 3 ஆகும்.\n(D) பிணைப்புத் தரம் அதிகரிக்கும்போது, பிணைப்பு என்தால்பி குறைகிறது மற்றும் பிணைப்பு நீளம் அதிகரிக்கிறது.", "opts": ["நான்கும் சரியானவை", "இரண்டு மட்டுமே", "மூன்று மட்டுமே", "ஒன்று மட்டுமே"], "ans": 2, "exp": "NCERT 4.3.4: (A), (B), (C) சரியானவை. (D) தவறானது — பிணைப்புத் தரம் அதிகரிக்கும்போது, பிணைப்பு என்தால்பி அதிகரிக்கிறது மற்றும் பிணைப்பு நீளம் குறைகிறது."}, {"id": 45, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட ஒத்த எலக்ட்ரான் தொகுப்புகளில் (isoelectronic sets), அனைத்து இனங்களும் பிணைப்புத் தரம் 3 பெற்றிருக்கும் தொகுப்பு எது?", "opts": ["O₂²⁻, F₂, Ne₂, Cl₂", "CN⁻, NO⁻, O₂, CO", "NO⁺, O₂⁺, CO, N₂", "CN⁻, NO⁺, CO, N₂"], "ans": 3, "exp": "CN⁻ (6+7+1=14 e⁻), NO⁺ (7+8−1=14 e⁻), CO (6+8=14 e⁻), N₂ (7+7=14 e⁻) ஆகிய அனைத்தும் 14 எலக்ட்ரான்களைக் கொண்ட ஒத்த எலக்ட்ரான் இனங்கள்; அனைத்தின் பிணைப்புத் தரமும் 3 ஆகும்."}, {"id": 46, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "NCERT நுணுக்கம்", "q": "ஓசோன் (O₃) மூலக்கூறில் சாதாரண O−O ஒற்றைப் பிணைப்பு நீளம், சாதாரண O=O இரட்டைப் பிணைப்பு நீளம் மற்றும் சோதனை மூலம் கண்டறியப்பட்ட சமமான O−O பிணைப்பு நீளம் ஆகியவை முறையே:", "opts": ["154 pm, 133 pm மற்றும் 140 pm", "121 pm, 110 pm மற்றும் 115 pm", "148 pm, 121 pm மற்றும் 128 pm", "148 pm, 110 pm மற்றும் 121 pm"], "ans": 2, "exp": "NCERT 4.3.5 (பக். 109): O₃-இல் சாதாரண O−O = 148 pm, O=O = 121 pm; ஆனால் உடனிசைவு காரணமாக சோதனை மூலம் கண்டறியப்பட்ட இரண்டு O−O பிணைப்புகளும் சமமாக 128 pm நீளம் கொண்டுள்ளன."}, {"id": 47, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "NCERT நுணுக்கம்", "q": "கார்பன் டைஆக்சைடு (CO₂) மூலக்கூறில் சோதனை மூலம் கண்டறியப்பட்ட C−O பிணைப்பு நீளம் 115 pm ஆகும். சாதாரண C=O மற்றும் C≡O பிணைப்பு நீளங்கள் முறையே 121 pm மற்றும் 110 pm ஆகும். இத்தரவு எதை நிரூபிக்கிறது? (NCERT Problem 4.4)", "opts": ["CO₂ மூலக்கூறு O=C=O என்ற ஒற்றை லூயிஸ் அமைப்பால் மட்டுமே முழுமையாக விளக்கப்படுகிறது", "CO₂ மூலக்கூறு ⁻O−C≡O⁺, O=C=O மற்றும் ⁺O≡C−O⁻ ஆகிய மூன்று உடனிசைவு அமைப்புகளின் (canonical forms) இனக்கலப்பாக உள்ளது", "CO₂ மூலக்கூறில் ஒரு C=O பிணைப்பும் ஒரு C≡O பிணைப்பும் சமநிலையில் உள்ளன", "CO₂ மூலக்கூறு வளைந்த வடிவத்தைக் கொண்டுள்ளது"], "ans": 1, "exp": "NCERT Problem 4.4 (பக். 110): CO₂-இன் C−O பிணைப்பு நீளம் (115 pm) C=O (121 pm) மற்றும் C≡O (110 pm) ஆகியவற்றிற்கு இடைப்பட்டதாக இருப்பதால், அது மூன்று உடனிசைவு அமைப்புகளின் (I, II, III) உடனிசைவு இனக்கலப்பாக உள்ளது."}, {"id": 48, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "தவறான கூற்று", "q": "உடனிசைவு (Resonance) பற்றிய தவறான கருத்துகளைக் களையும் NCERT வரிகளின்படி, கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["இயங்கு சமபகுதியத்தில் (tautomerism) கீட்டோ–ஈனால் அமைப்புகளுக்கிடையே உள்ளதைப் போல, உடனிசைவு அமைப்புகளுக்கிடையே வேகமான இயங்கு சமநிலை உள்ளது", "மூலக்கூறு ஒரு குறிப்பிட்ட காலத்திற்கு ஒரு உடனிசைவு அமைப்பிலும், மற்றொரு காலத்திற்கு இன்னொரு அமைப்பிலும் இருப்பதில்லை", "உடனிசைவு அமைப்புகளுக்கு (canonical forms) உண்மையான இருப்பு (real existence) கிடையாது", "உடனிசைவு இனக்கலப்பின் ஆற்றல் எந்தவொரு தனி உடனிசைவு அமைப்பின் ஆற்றலை விடவும் குறைவாக இருப்பதால் மூலக்கூறு நிலைப்புத்தன்மை பெறுகிறது"], "ans": 0, "exp": "NCERT 4.3.5 (பக். 110): இயங்கு சமபகுதியத்தில் (keto-enol) உள்ளதைப் போல உடனிசைவு அமைப்புகளுக்கிடையே எந்தச் சமநிலையும் (no equilibrium) கிடையாது; மூலக்கூறு ஒரே உடனிசைவு இனக்கலப்பு அமைப்பாக மட்டுமே உள்ளது."}, {"id": 49, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "CO₃²⁻, NO₃⁻, O₃ மற்றும் SO₄²⁻ ஆகிய அயனிகள்/மூலக்கூறுகளின் சராசரி பிணைப்புத் தரம் (average bond order) முறையே:", "opts": ["1.33, 1.50, 1.50, 1.50", "1.33, 1.33, 1.50, 1.50", "1.50, 1.33, 1.33, 1.25", "1.25, 1.33, 1.50, 1.75"], "ans": 1, "exp": "சராசரி பிணைப்புத் தரம் = மொத்தப் பிணைப்புகள் / உடனிசைவுப் பிணைப்பு இடங்கள்: CO₃²⁻ = 4/3 = 1.33; NO₃⁻ = 4/3 = 1.33; O₃ = 3/2 = 1.50; SO₄²⁻ = 6/4 = 1.50."}, {"id": 50, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "NCERT நுணுக்கம்", "q": "NCERT பயிற்சி 4.12-இல் கொடுக்கப்பட்டுள்ள H₃PO₃-இன் இரு அமைப்புகள் [H−P(=O)(OH)₂ மற்றும் P(OH)₃] உடனிசைவு அமைப்புகளாகக் (canonical forms) கருத முடியுமா?", "opts": ["இல்லை, ஏனெனில் அவற்றில் அணுக்களின் (H அணுவின்) இட அமைவு மாறுபடுகிறது; உடனிசைவில் அணுக்கருக்களின் இடங்கள் மாறாமல் எலக்ட்ரான்களின் அமைப்பு மட்டுமே மாற வேண்டும்", "ஆம், ஏனெனில் இரண்டிலும் பாஸ்பரஸின் ஆக்சிஜனேற்ற எண் +3 ஆகும்", "இல்லை, ஏனெனில் அவற்றில் இணைதிறன் எலக்ட்ரான்களின் மொத்த எண்ணிக்கை மாறுபடுகிறது", "ஆம், ஏனெனில் அவற்றின் மூலக்கூறு வாய்ப்பாடு ஒன்றாக உள்ளது"], "ans": 0, "exp": "NCERT 4.3.5 & பயிற்சி 4.12: உடனிசைவு அமைப்புகளில் அணுக்கருக்களின் இடங்கள் (positions of nuclei) ஒரே மாதிரியாக இருக்க வேண்டும். H₃PO₃-இன் இரு அமைப்புகளில் H அணுவின் இடம் மாறுவதால் அவை உடனிசைவு அமைப்புகள் அல்ல (அவை இயங்கு சமபகுதியங்கள்)."}, {"id": 51, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கூற்று I & II", "q": "இருமுனைத் திருப்புத்திறன் (Dipole moment, μ) தொடர்பான கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: 1 டிபை (1 D) = 3.33564 × 10⁻³⁰ C m ஆகும்.\nகூற்று II: வேதியியலில் இருமுனைத் திருப்புத்திறனைக் குறிக்கப் பயன்படுத்தப்படும் குறுக்குக் கோட்டு அம்புக்குறியின் (↦) திசை, இயற்பியலின் வழக்கமான இருமுனைத் திருப்புத்திறன் வெக்டரின் திசைக்கு எதிரானது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "NCERT 4.3.6 (பக். 111): 1 D = 3.33564 × 10⁻³⁰ C m. வேதியியலில் குறுக்கு அம்பு (+) இலிருந்து (−) நோக்கி (எலக்ட்ரான் அடர்த்தி நகரும் திசை) வரையப்படுகிறது; இது வழக்கமான வெக்டர் திசைக்கு (− இலிருந்து +) எதிரானது."}, {"id": 52, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "நீர் (H₂O) மூலக்கூறின் நிகர இருமுனைத் திருப்புத்திறன் 1.85 D எனில், SI அலகில் (C m) அதன் மதிப்பு யாது?", "opts": ["0.80 × 10⁻³⁰ C m", "3.34 × 10⁻³⁰ C m", "6.17 × 10⁻³⁰ C m", "4.90 × 10⁻³⁰ C m"], "ans": 2, "exp": "NCERT 4.3.6 (பக். 111): μ = 1.85 × 3.33564 × 10⁻³⁰ C m = 6.17 × 10⁻³⁰ C m."}, {"id": 53, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஃபுளூரின் நைட்ரஜனை விட அதிக எலக்ட்ரான் கவர்திறன் கொண்டிருந்தாலும், NH₃-இன் நிகர இருமுனைத் திருப்புத்திறன் (4.90 × 10⁻³⁰ C m) NF₃-இன் நிகர இருமுனைத் திருப்புத்திறனை (0.80 × 10⁻³⁰ C m) விட மிக அதிகமாகும்.\nகாரணம் (R): NH₃-இல் தனித்த இரட்டை எலக்ட்ரானால் ஏற்படும் ஆர்பிட்டால் இருமுனை, மூன்று N−H பிணைப்பு இருமுனைகளின் தொகுபயன் திசையிலேயே செயல்படுகிறது; ஆனால் NF₃-இல் அது மூன்று N−F பிணைப்பு இருமுனைகளின் தொகுபயன் திசைக்கு எதிர்த் திசையில் செயல்படுகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.3.6 (பக். 111–112): NH₃ (1.47 D = 4.90×10⁻³⁰ C m)-இல் ஆர்பிட்டால் இருமுனையும் N−H தொகுபயன் இருமுனையும் ஒரே திசையில் கூடுகின்றன; NF₃ (0.23 D = 0.80×10⁻³⁰ C m)-இல் எதிர்த் திசையில் செயல்பட்டுக் குறைக்கின்றன."}, {"id": 54, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள மூலக்கூறுகளைப் பட்டியல் II-இல் உள்ள அவற்றின் இருமுனைத் திருப்புத்திறன் (D) மதிப்புகளுடன் (NCERT அட்டவணை 4.5) பொருத்துக:\nபட்டியல் I | பட்டியல் II (μ, Debye)\n(A) HF | (i) 1.47\n(B) H₂O | (ii) 1.78\n(C) NH₃ | (iii) 1.85\n(D) CHCl₃ | (iv) 1.04", "opts": ["(A)-(i), (B)-(iii), (C)-(ii), (D)-(iv)", "(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)", "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)", "(A)-(ii), (B)-(iii), (C)-(i), (D)-(iv)"], "ans": 3, "exp": "NCERT அட்டவணை 4.5: HF = 1.78 D, H₂O = 1.85 D, NH₃ = 1.47 D, CHCl₃ = 1.04 D."}, {"id": 55, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட மூலக்கூறுகளில் எத்தனை மூலக்கூறுகள் முனைவுற்ற பிணைப்புகளைக் கொண்டிருந்தாலும் நிகர இருமுனைத் திருப்புத்திறன் பூஜ்ஜியம் (μ = 0) பெற்றுள்ளன?\nBeF₂, BF₃, CO₂, CCl₄, CH₄, CHCl₃, H₂S, NF₃, SF₆", "opts": ["7", "4", "5", "6"], "ans": 3, "exp": "BeF₂ (நேர்க்கோட்டு), BF₃ (முக்கோணத் தளம்), CO₂ (நேர்க்கோட்டு), CCl₄ (நான்முகி), CH₄ (நான்முகி), SF₆ (எண்முகி) ஆகிய 6 சமச்சீர் மூலக்கூறுகளும் μ = 0 பெற்றுள்ளன. CHCl₃ (1.04 D), H₂S (0.95 D), NF₃ (0.23 D) ஆகியவை μ ≠ 0."}, {"id": 56, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "NCERT அட்டவணை 4.5-இன் படி, ஹைட்ரஜன் ஹாலைடுகளின் இருமுனைத் திருப்புத்திறனின் சரியான இறங்கு வரிசை மற்றும் மதிப்புகள் எவை?", "opts": ["HI (1.78 D) > HBr (1.07 D) > HCl (0.79 D) > HF (0.38 D)", "HF (1.85 D) > HCl (1.47 D) > HBr (0.95 D) > HI (0.23 D)", "HF (1.78 D) > HCl (1.07 D) > HBr (0.79 D) > HI (0.38 D)", "HCl (1.78 D) > HF (1.07 D) > HBr (0.79 D) > HI (0.38 D)"], "ans": 2, "exp": "NCERT அட்டவணை 4.5: HF = 1.78 D, HCl = 1.07 D, HBr = 0.79 D, HI = 0.38 D."}, {"id": 57, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): BF₃ மூலக்கூறில் மூன்று B−F பிணைப்புகளும் முனைவுற்றவையாக இருந்தாலும் அதன் நிகர இருமுனைத் திருப்புத்திறன் பூஜ்ஜியமாகும்.\nகாரணம் (R): BF₃-இல் மூன்று B−F பிணைப்புகளும் 120° கோணத்தில் ஒரே தளத்தில் அமைந்துள்ளதால், ஏதேனும் இரு பிணைப்பு இருமுனைகளின் தொகுபயன் மூன்றாவது பிணைப்பு இருமுனைக்குச் சமமாகவும் எதிர்த் திசையிலும் அமைந்து ஒன்றையொன்று ரத்து செய்கிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.3.6 (பக். 111): BF₃-இல் 120° கோணத்தில் அமைந்துள்ள மூன்று B−F பிணைப்புகளில், இரு பிணைப்பு இருமுனைகளின் தொகுபயன் மூன்றாவதற்குச் சமமாகவும் எதிராகவும் அமைந்து μ_net = 0 ஆக்குகிறது."}, {"id": 58, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "NCERT நுணுக்கம்", "q": "பிணைப்புகளின் முனைவுத்தன்மை குறித்து NCERT 4.3.6 கூறும் நுட்பமான உண்மை எது?", "opts": ["முனைவுற்ற சகப்பிணைப்புகள் எப்போதும் பூஜ்ஜியமற்ற நிகர இருமுனைத் திருப்புத்திறன் கொண்ட மூலக்கூறுகளையே உருவாக்கும்", "நடைமுறையில் எந்தவொரு பிணைப்பும் 100% அயனிப் பிணைப்போ அல்லது 100% சகப்பிணைப்போ அல்ல; இரு ஹைட்ரஜன் அணுக்களுக்கிடையேயான பிணைப்பிலும் சிறிதளவு அயனித் தன்மை உள்ளது", "NaCl போன்ற அயனிச் சேர்மங்கள் 100% அயனித் தன்மை கொண்டவை", "H₂ மூலக்கூறில் உள்ள H−H பிணைப்பு 100% தூய சகப்பிணைப்பு ஆகும்; அதில் அயனித் தன்மை சிறிதும் இல்லை"], "ans": 1, "exp": "NCERT 4.3.6 (பக். 110): 100% அயனி அல்லது சகப்பிணைப்பு என்பது ஒரு கருத்தியல் நிலை மட்டுமே. இரு H அணுக்களுக்கிடையேயான சகப்பிணைப்பிலும் கூட சிறிதளவு அயனித் தன்மை உள்ளது."}, {"id": 59, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "பல கூற்றுகள்", "q": "அயனிப் பிணைப்பின் பகுதி சகப்பிணைப்புத் தன்மையை விளக்கும் ஃபஜான்ஸ் விதிகள் (Fajans' rules) குறித்த கீழ்க்கண்ட கூற்றுகளில் எத்தனை சரியானவை?\n(A) நேர் அயனியின் உருவளவு சிறியதாகவும், எதிர் அயனியின் உருவளவு பெரியதாகவும் இருந்தால் சகப்பிணைப்புத் தன்மை அதிகமாகும்.\n(B) நேர் அயனியின் மீதான மின்சுமை அதிகரிக்கும்போது அயனிப் பிணைப்பின் சகப்பிணைப்புத் தன்மை அதிகரிக்கும்.\n(C) ஒரே உருவளவு மற்றும் மின்சுமை கொண்ட இரு நேர் அயனிகளில், ns²np⁶ மந்த வாயு அமைப்பு கொண்ட நேர் அயனி, (n−1)dⁿns⁰ இடைநிலை உலோக அமைப்பு கொண்ட நேர் அயனியை விட அதிக முனைவுறுத்தும் திறன் கொண்டது.\n(D) நேர் அயனி எதிர் அயனியின் எலக்ட்ரான் மேகத்தைத் தன்னை நோக்கி இழுத்து உருக்குலைப்பதே (polarisation) இரு அணுக்கருக்களுக்கிடையே எலக்ட்ரான் அடர்த்தியை அதிகரிக்கிறது.", "opts": ["நான்கும் சரியானவை", "இரண்டு மட்டுமே", "ஒன்று மட்டுமே", "மூன்று மட்டுமே"], "ans": 3, "exp": "NCERT 4.3.6 (பக். 112): (A), (B), (D) சரியானவை. (C) தவறானது — (n−1)dⁿns⁰ அமைப்பு (போலி மந்த வாயு அமைப்பு, எ.கா. Cu⁺, Ag⁺) கொண்ட நேர் அயனியே ns²np⁶ அமைப்பு (எ.கா. Na⁺, K⁺) கொண்டதை விட அதிக முனைவுறுத்தும் திறன் கொண்டது."}, {"id": 60, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "ஃபஜான்ஸ் விதிகளின்படி, கீழ்க்கண்ட சேர்மங்களின் சகப்பிணைப்புத் தன்மையின் சரியான ஏறுவரிசை எது?\n(i) NaCl, MgCl₂, AlCl₃\n(ii) LiF, LiCl, LiBr, LiI", "opts": ["(i) MgCl₂ < NaCl < AlCl₃; (ii) LiF < LiBr < LiCl < LiI", "(i) NaCl < MgCl₂ < AlCl₃; (ii) LiF < LiCl < LiBr < LiI", "(i) NaCl < MgCl₂ < AlCl₃; (ii) LiI < LiBr < LiCl < LiF", "(i) AlCl₃ < MgCl₂ < NaCl; (ii) LiF < LiCl < LiBr < LiI"], "ans": 1, "exp": "(i) நேர் அயனி மின்சுமை அதிகரித்து உருவளவு குறைவதால் (Na⁺ < Mg²⁺ < Al³⁺) முனைவுறுத்தும் திறன் அதிகரிக்கும்: NaCl < MgCl₂ < AlCl₃. (ii) எதிர் அயனி உருவளவு அதிகரிப்பதால் (F⁻ < Cl⁻ < Br⁻ < I⁻) முனைவுறும் தன்மை அதிகரிக்கும்: LiF < LiCl < LiBr < LiI."}, {"id": 61, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): CuCl சேர்மம் NaCl சேர்மத்தை விட அதிக சகப்பிணைப்புத் தன்மை கொண்டது மற்றும் குறைந்த உருகுநிலை உடையது.\nகாரணம் (R): Cu⁺ மற்றும் Na⁺ ஏறத்தாழ ஒத்த உருவளவும் ஒரே +1 மின்சுமையும் கொண்டிருந்தாலும், Cu⁺-இன் (n−1)d¹⁰ எலக்ட்ரான் அமைப்பு Na⁺-இன் ns²np⁶ அமைப்பை விட எதிர் அயனியை அதிகமாக முனைவுறுத்துகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.3.6 (ஃபஜான்ஸ் மூன்றாவது விதி): d-எலக்ட்ரான்களின் திரைமறைப்பு விளைவு குறைவாக இருப்பதால், (n−1)d¹⁰ அமைப்பு கொண்ட Cu⁺ அதிக முனைவுறுத்தும் திறன் பெற்று CuCl-க்கு அதிக சகப்பிணைப்புத் தன்மையை அளிக்கிறது."}, {"id": 62, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "AB என்ற ஈரணு மூலக்கூறின் பிணைப்பு நீளம் 1.0 Å (10⁻¹⁰ m) மற்றும் சோதனை இருமுனைத் திருப்புத்திறன் 1.2 D ஆகும். 100% அயனிப் பிணைப்பிற்கு q = 1.6 × 10⁻¹⁹ C எனக் கொண்டால், AB பிணைப்பின் சதவீத அயனித் தன்மை தோராயமாக எவ்வளவு?", "opts": ["50%", "15%", "25%", "75%"], "ans": 2, "exp": "μ_ionic = q × r = (1.6×10⁻¹⁹ C)(10⁻¹⁰ m) = 1.6×10⁻²⁹ C m = (1.6×10⁻²⁹)/(3.33564×10⁻³⁰) D ≈ 4.8 D. சதவீத அயனித் தன்மை = (μ_obs / μ_ionic) × 100 = (1.2 / 4.8) × 100 = 25%."}, {"id": 63, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "C−O பிணைப்பு நீளத்தின் சரியான ஏறுவரிசை எது?\nCO, CO₂, CO₃²⁻", "opts": ["CO₃²⁻ < CO₂ < CO", "CO < CO₂ < CO₃²⁻", "CO < CO₃²⁻ < CO₂", "CO₂ < CO < CO₃²⁻"], "ans": 1, "exp": "பிணைப்புத் தரம்: CO (3.0) > CO₂ (2.0; உடனிசைவால் 115 pm) > CO₃²⁻ (1.33). பிணைப்புத் தரம் குறையக் குறைய பிணைப்பு நீளம் அதிகரிக்கும்: CO < CO₂ < CO₃²⁻."}, {"id": 64, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட மூலக்கூறுகளை அவற்றின் இருமுனைத் திருப்புத்திறனின் சரியான இறங்கு வரிசையில் அமைக்கவும் (NCERT அட்டவணை 4.5):\nH₂O, NH₃, H₂S, NF₃, CO₂", "opts": ["H₂O > NH₃ > NF₃ > H₂S > CO₂", "NH₃ > H₂O > NF₃ > H₂S > CO₂", "H₂O > NH₃ > H₂S > NF₃ > CO₂", "H₂O > H₂S > NH₃ > NF₃ > CO₂"], "ans": 2, "exp": "NCERT அட்டவணை 4.5: H₂O (1.85 D) > NH₃ (1.47 D) > H₂S (0.95 D) > NF₃ (0.23 D) > CO₂ (0 D)."}, {"id": 65, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "NCERT நுணுக்கம்", "q": "CO₂ மற்றும் H₂O ஆகிய இரண்டும் மூவணு (triatomic) மூலக்கூறுகளாக இருந்தாலும், இருமுனைத் திருப்புத்திறன் எவ்வாறு அவற்றின் வடிவங்களை வேறுபடுத்த உதவுகிறது? (NCERT பயிற்சி 4.15)", "opts": ["CO₂-இல் C=O பிணைப்புகள் முனைவற்றவை என்பதால் μ = 0; H₂O-இல் O−H பிணைப்புகள் முனைவுற்றவை என்பதால் μ = 1.85 D", "CO₂ மற்றும் H₂O ஆகிய இரண்டும் வளைந்த வடிவம் கொண்டவை, ஆனால் CO₂-இல் தனித்த இரட்டைகள் இல்லை", "H₂O-இன் μ = 0 அல்லாததற்கு காரணம் அதில் உள்ள ஹைட்ரஜன் பிணைப்பு மட்டுமே", "CO₂-இன் μ = 0 என்பது இரு C=O பிணைப்பு இருமுனைகளும் 180° கோணத்தில் எதிரெதிராக அமைந்து ரத்து செய்யும் நேர்க்கோட்டு வடிவத்தைக் காட்டுகிறது; H₂O-இன் μ = 1.85 D என்பது இரு O−H பிணைப்புகளும் 104.5° கோணத்தில் அமைந்த வளைந்த வடிவத்தைக் காட்டுகிறது"], "ans": 3, "exp": "NCERT 4.3.6 & பயிற்சி 4.15: CO₂-இல் C=O பிணைப்புகள் முனைவுற்றவை; ஆனால் நேர்க்கோட்டு (180°) அமைப்பால் வெக்டர் கூடுதல் பூஜ்ஜியமாகிறது. H₂O வளைந்த (104.5°) அமைப்பு கொண்டதால் μ = 1.85 D ≠ 0."}, {"id": 66, "sec": "4.3", "secName": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனைத் திருப்புத்திறன்", "fmt": "NCERT நுணுக்கம்", "q": "பிணைப்பு நீளங்களை அளவிடப் பயன்படும் சோதனை முறைகளாக NCERT 4.3.1 குறிப்பிடும் மூன்று நுட்பங்கள் யாவை?", "opts": ["நிறமாலையியல், மின்னாற்பகுப்பு மற்றும் அழுத்த அளவீடு", "கலோரிமெட்ரி, எடை பகுப்பாய்வு மற்றும் நிறப்பிரிகை", "நிறமாலையியல் (Spectroscopic), X-கதிர் விளிம்பு விளைவு (X-ray diffraction) மற்றும் எலக்ட்ரான் விளிம்பு விளைவு (Electron-diffraction)", "X-கதிர் விளிம்பு விளைவு, காந்தப் பிரிப்பு மற்றும் வண்ணப்பிரிகை"], "ans": 2, "exp": "NCERT 4.3.1 (பக். 107): பிணைப்பு நீளங்கள் நிறமாலையியல், X-கதிர் விளிம்பு விளைவு மற்றும் எலக்ட்ரான் விளிம்பு விளைவு நுட்பங்களால் அளவிடப்படுகின்றன."}, {"id": 67, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "VSEPR கோட்பாட்டை 1940-இல் முதன்முதலில் முன்மொழிந்தவர்கள் மற்றும் 1957-இல் தனித்த இரட்டை (lp) – பிணைப்பு இரட்டை (bp) வேறுபாட்டை விளக்கி அதை மேம்படுத்தியவர்கள் முறையே:", "opts": ["ஹுண்ட் & முல்லிக்கன் (1932); கோசல் & லூயிஸ் (1916)", "நைஹோம் & கில்லெஸ்பி (1940); சிட்ஜ்விக் & பவல் (1957)", "ஹெய்ட்லர் & லண்டன் (1927); பாலிங் & ஸ்லேட்டர் (1931)", "சிட்ஜ்விக் & பவல் (1940); நைஹோம் & கில்லெஸ்பி (1957)"], "ans": 3, "exp": "NCERT 4.4 (பக். 112–113): சிட்ஜ்விக் மற்றும் பவல் (1940) VSEPR கோட்பாட்டை முன்மொழிந்தனர்; நைஹோம் மற்றும் கில்லெஸ்பி (1957) இதை மேலும் விரிவுபடுத்தி வரையறுத்தனர்."}, {"id": 68, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): VSEPR கோட்பாட்டின்படி, எலக்ட்ரான் இரட்டைகளின் விலக்கு விசை வரிசை: lp–lp > lp–bp > bp–bp ஆகும்.\nகாரணம் (R): தனித்த இரட்டை எலக்ட்ரான்கள் (lp) மைய அணுவில் மட்டுமே உள்ளடங்கி (localised) இருப்பதால், இரு அணுக்களுக்கிடையே பகிரப்பட்ட பிணைப்பு இரட்டைகளை (bp) விட அதிக இடத்தை ஆக்கிரமிக்கின்றன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.4 (பக். 113): நைஹோம் மற்றும் கில்லெஸ்பி விளக்கப்படி, தனித்த இரட்டைகள் மைய அணுவில் மட்டுமே உள்ளடங்கி அதிக இடத்தை ஆக்கிரமிப்பதால் lp–lp > lp–bp > bp–bp விலக்கு வரிசை ஏற்படுகிறது."}, {"id": 69, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "பல கூற்றுகள்", "q": "VSEPR கோட்பாட்டின் முக்கியக் கொள்கைகள் குறித்த கீழ்க்கண்ட கூற்றுகளில் எத்தனை சரியானவை?\n(A) ஒரு மூலக்கூறின் வடிவம் மைய அணுவைச் சுற்றியுள்ள இணைதிறன் கூட்டு எலக்ட்ரான் இரட்டைகளின் (பிணைப்பு மற்றும் தனித்த இரட்டைகள்) எண்ணிக்கையைப் பொறுத்தது.\n(B) பல பிணைப்பு (இரட்டை அல்லது முப்பிணைப்பு) ஒரு ஒற்றை எலக்ட்ரான் இரட்டையாகவும், அதன் 2 அல்லது 3 எலக்ட்ரான் இரட்டைகள் ஒரு 'ஒற்றை சூப்பர் இரட்டை' (single super pair) ஆகவும் கருதப்படுகின்றன.\n(C) ஒரு மூலக்கூறை இரண்டு அல்லது அதற்கு மேற்பட்ட உடனிசைவு அமைப்புகளால் குறிப்பிட முடிந்தால், VSEPR மாதிரி அவற்றில் ஏதேனும் ஒரு அமைப்பிற்கும் பொருந்தும்.\n(D) VSEPR கோட்பாட்டின் தத்துவார்த்த அடிப்படை (theoretical basis) முற்றிலும் தெளிவானது மற்றும் எவ்வித சந்தேகத்திற்கும் இடமில்லாதது.", "opts": ["ஒன்று மட்டுமே", "மூன்று மட்டுமே", "இரண்டு மட்டுமே", "நான்கும் சரியானவை"], "ans": 1, "exp": "NCERT 4.4 (பக். 113): (A), (B), (C) சரியானவை. (D) தவறானது — VSEPR கோட்பாட்டின் தத்துவார்த்த அடிப்படை தெளிவாக இல்லை மற்றும் தொடர்ந்து சந்தேகத்திற்கும் விவாதத்திற்கும் உரியதாகவே உள்ளது என NCERT கூறுகிறது."}, {"id": 70, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "பொருத்துக", "q": "மைய அணுவில் தனித்த இரட்டை இல்லாத மூலக்கூறு வகைகளை (NCERT அட்டவணை 4.6) அவற்றின் வடிவியல் மற்றும் எடுத்துக்காட்டுகளுடன் பொருத்துக:\nபட்டியல் I (வகை) | பட்டியல் II (வடிவம் & எடுத்துக்காட்டு)\n(A) AB₂ | (i) முக்கோண இரட்டைப் பிரமிடு; PCl₅\n(B) AB₃ | (ii) எண்முகி; SF₆\n(C) AB₅ | (iii) நேர்க்கோட்டு (180°); BeCl₂, HgCl₂\n(D) AB₆ | (iv) முக்கோணத் தளம் (120°); BF₃", "opts": ["(A)-(iii), (B)-(iv), (C)-(ii), (D)-(i)", "(A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)", "(A)-(iii), (B)-(iv), (C)-(i), (D)-(ii)", "(A)-(iv), (B)-(iii), (C)-(i), (D)-(ii)"], "ans": 2, "exp": "NCERT அட்டவணை 4.6: AB₂ = நேர்க்கோட்டு (BeCl₂, HgCl₂); AB₃ = முக்கோணத் தளம் (BF₃); AB₄ = நான்முகி (CH₄, NH₄⁺); AB₅ = முக்கோண இரட்டைப் பிரமிடு (PCl₅); AB₆ = எண்முகி (SF₆)."}, {"id": 71, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "பொருத்துக", "q": "மைய அணுவில் தனித்த இரட்டை கொண்ட மூலக்கூறுகளை (NCERT அட்டவணை 4.7) அவற்றின் உண்மையான வடிவங்களுடன் பொருத்துக:\nபட்டியல் I (மூலக்கூறு & வகை) | பட்டியல் II (வடிவம்)\n(A) SF₄ (AB₄E) | (i) T-வடிவம் (T-shape)\n(B) ClF₃ (AB₃E₂) | (ii) சதுரப் பிரமிடு (Square pyramidal)\n(C) BrF₅ (AB₅E) | (iii) சீ-சா / ஊஞ்சல் வடிவம் (See-saw)\n(D) XeF₄ (AB₄E₂) | (iv) சதுரத் தளம் (Square planar)", "opts": ["(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)", "(A)-(iii), (B)-(i), (C)-(ii), (D)-(iv)", "(A)-(i), (B)-(iii), (C)-(ii), (D)-(iv)", "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)"], "ans": 1, "exp": "NCERT அட்டவணை 4.7: SF₄ (AB₄E) = சீ-சா; ClF₃ (AB₃E₂) = T-வடிவம்; BrF₅ (AB₅E) = சதுரப் பிரமிடு; XeF₄ (AB₄E₂) = சதுரத் தளம்."}, {"id": 72, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): SF₄ (AB₄E) மூலக்கூறில், தனித்த இரட்டை எலக்ட்ரான் அச்சு இடத்தை (axial position) விட நடுவரை இடத்தில் (equatorial position) அமைந்து 'சீ-சா' (see-saw) வடிவத்தைத் தருகிறது.\nகாரணம் (R): தனித்த இரட்டை அச்சு இடத்தில் இருந்தால் 90° கோணத்தில் 3 lp–bp விலக்குகள் ஏற்படும்; ஆனால் நடுவரை இடத்தில் இருந்தால் 90° கோணத்தில் 2 lp–bp விலக்குகள் மட்டுமே ஏற்படுவதால் நடுவரை அமைப்பு அதிக நிலைப்புத்தன்மை கொண்டது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT அட்டவணை 4.8 (பக். 116): SF₄-இல் அச்சு இடத்தில் 3 lp–bp (90°) விலக்குகள்; நடுவரை இடத்தில் 2 lp–bp (90°) விலக்குகள் மட்டுமே. எனவே நடுவரை அமைப்பு (சீ-சா / உருக்குலைந்த நான்முகி / மடிந்த சதுரம்) அதிக நிலைப்புத்தன்மை கொண்டது."}, {"id": 73, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "படம் சார்ந்த வினா", "q": "ClF₃ (AB₃E₂) மூலக்கூறின் முக்கோண இரட்டைப் பிரமிடு எலக்ட்ரான் அமைப்பில், இரண்டு தனித்த இரட்டைகளும் எந்த இடங்களில் அமைவதால் மிகக்குறைந்த விலக்கு விசை ஏற்பட்டு T-வடிவம் உருவாகிறது? (NCERT அட்டவணை 4.8)", "opts": ["ஒன்று அச்சு இடத்திலும், மற்றொன்று நடுவரை (equatorial) இடத்திலும்", "இரண்டும் அச்சு (axial) இடங்களில்", "நடுவரை மற்றும் அச்சு இடங்களில் சமமான நிலைப்புத்தன்மை இருப்பதால் எங்கும் அமையலாம்", "இரண்டும் நடுவரை (equatorial) இடங்களில்"], "ans": 3, "exp": "NCERT அட்டவணை 4.8 (பக். 117): ClF₃-இல் இரண்டு தனித்த இரட்டைகளும் நடுவரை (equatorial) இடங்களில் அமையும்போது, lp–lp (120°) மற்றும் 4 lp–bp (90°) விலக்குகள் மட்டுமே ஏற்பட்டு மிகக் குறைந்த விலக்குடன் T-வடிவம் உருவாகிறது."}, {"id": 74, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கணக்கீடு", "q": "SO₂ (AB₂E), NH₃ (AB₃E) மற்றும் H₂O (AB₂E₂) ஆகிய மூலக்கூறுகளின் பிணைப்புக் கோணங்கள் (NCERT அட்டவணை 4.8) முறையே:", "opts": ["109.5°, 107°, 104.5°", "120°, 109.5°, 107°", "119.5°, 107°, 104.5°", "117.5°, 104.5°, 107°"], "ans": 2, "exp": "NCERT அட்டவணை 4.8 (பக். 116): SO₂ (120° → 119.5°), NH₃ (109.5° → 107°), H₂O (109.5° → 104.5°)."}, {"id": 75, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): NH₃ மற்றும் H₂O ஆகிய இரண்டும் உருக்குலைந்த நான்முகி எலக்ட்ரான் இரட்டை அமைப்பைக் கொண்டிருந்தாலும், H₂O-இன் பிணைப்புக் கோணம் (104.5°) NH₃-இன் பிணைப்புக் கோணத்தை (107°) விடக் குறைவாக உள்ளது. (NCERT பயிற்சி 4.8)\nகாரணம் (R): NH₃-இல் ஒரு தனித்த இரட்டை மட்டுமே உள்ளது (lp–bp விலக்கு); ஆனால் H₂O-இல் இரண்டு தனித்த இரட்டைகள் உள்ளதால் வலுவான lp–lp விலக்கு பிணைப்பு இரட்டைகளை மேலும் நெருக்குகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT அட்டவணை 4.8 & பயிற்சி 4.8: H₂O-இல் உள்ள இரண்டு தனித்த இரட்டைகளுக்கு இடையேயான lp–lp விலக்கு, NH₃-இல் உள்ள lp–bp விலக்கை விட அதிகம் என்பதால் H−O−H கோணம் 104.5° ஆகக் குறைகிறது."}, {"id": 76, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட இனங்களில், மைய அணுவில் உள்ள தனித்த இரட்டைகளின் எண்ணிக்கை 2 ஆக உள்ள இனங்களின் தொகுப்பு எது?", "opts": ["H₂O, ClF₃, XeF₄, BrF₅", "NH₃, SF₄, BrF₅, XeF₂", "H₂O, ClF₃, XeF₄, ICl₂⁻", "H₂O, ClF₃, XeF₄, SF₂"], "ans": 3, "exp": "தனித்த இரட்டைகள்: H₂O (2), ClF₃ (2), XeF₄ (2), SF₂ (2). ICl₂⁻ மற்றும் XeF₂ ஆகியவற்றில் 3 lp; BrF₅, NH₃, SF₄ ஆகியவற்றில் 1 lp."}, {"id": 77, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கூற்று I & II", "q": "கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: H₂O-இன் பிணைப்புக் கோணம் (104.5°) H₂S-இன் பிணைப்புக் கோணத்தை (≈ 92°) விட அதிகமாகும்.\nகாரணம் / கூற்று II: ஆக்சிஜனின் எலக்ட்ரான் கவர்திறன் சல்பரை விட அதிகமாக இருப்பதால், H₂O-இல் பிணைப்பு எலக்ட்ரான் இரட்டைகள் மைய O அணுவிற்கு மிக அருகில் ஈர்க்கப்பட்டு வலுவான bp–bp விலக்கை ஏற்படுத்துகின்றன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "மைய அணுவின் எலக்ட்ரான் கவர்திறன் குறையக் குறைய (O > S) பிணைப்பு இரட்டைகள் மைய அணுவை விட்டு விலகிச் செல்வதால் bp–bp விலக்கு குறைந்து பிணைப்புக் கோணம் குறைகிறது (H₂O: 104.5° > H₂S: 92°)."}, {"id": 78, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட மூலக்கூறு/அயனி இணைகளில் எத்தனை இணைகள் ஒரே மூலக்கூறு வடிவத்தைக் (isostructural / same shape) கொண்டுள்ளன?\n(A) XeF₂ மற்றும் I₃⁻\n(B) BF₃ மற்றும் CO₃²⁻\n(C) NH₃ மற்றும் H₃O⁺\n(D) SF₄ மற்றும் CH₄\n(E) XeF₄ மற்றும் [Ni(CN)₄]²⁻", "opts": ["மூன்று மட்டுமே", "நான்கு மட்டுமே", "இரண்டு மட்டுமே", "ஐந்தும்"], "ans": 1, "exp": "(A) XeF₂, I₃⁻ = நேர்க்கோட்டு; (B) BF₃, CO₃²⁻ = முக்கோணத் தளம்; (C) NH₃, H₃O⁺ = முக்கோணப் பிரமிடு; (E) XeF₄, [Ni(CN)₄]²⁻ = சதுரத் தளம். (D) தவறு: SF₄ சீ-சா, CH₄ நான்முகி. மொத்தம் 4 இணைகள்."}, {"id": 79, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட மூலக்கூறுகளை அவற்றின் பிணைப்புக் கோணத்தின் இறங்கு வரிசையில் அமைக்கவும்:\nBeCl₂, BF₃, CH₄, NH₃, H₂O", "opts": ["BF₃ (120°) > BeCl₂ (180°) > CH₄ (109.5°) > NH₃ (107°) > H₂O (104.5°)", "BeCl₂ (180°) > BF₃ (120°) > CH₄ (109.5°) > NH₃ (107°) > H₂O (104.5°)", "BeCl₂ (180°) > CH₄ (109.5°) > BF₃ (120°) > NH₃ (107°) > H₂O (104.5°)", "BeCl₂ (180°) > BF₃ (120°) > NH₃ (109.5°) > CH₄ (107°) > H₂O (104.5°)"], "ans": 1, "exp": "NCERT அட்டவணைகள் 4.6 & 4.8: BeCl₂ (180°) > BF₃ (120°) > CH₄ (109.5°) > NH₃ (107°) > H₂O (104.5°)."}, {"id": 80, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "SF₄ மூலக்கூறின் வடிவத்தை NCERT அட்டவணை 4.8 குறிப்பிடும் மூன்று மாற்றுப் பெயர்கள் யாவை?", "opts": ["உருக்குலைந்த எண்முகி, மடிந்த சதுரம் அல்லது T-வடிவம்", "நான்முகி, சதுரத் தளம் அல்லது வளைந்த வடிவம்", "உருக்குலைந்த நான்முகி (distorted tetrahedron), மடிந்த சதுரம் (folded square) அல்லது சீ-சா (see-saw)", "சதுரப் பிரமிடு, முக்கோணப் பிரமிடு அல்லது சீ-சா"], "ans": 2, "exp": "NCERT அட்டவணை 4.8 (பக். 116): SF₄ (AB₄E) வடிவம் 'distorted tetrahedron, a folded square or a see-saw' என்று குறிப்பிடப்பட்டுள்ளது."}, {"id": 81, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கணக்கீடு", "q": "BrF₅ (AB₅E) மூலக்கூறில் உள்ள F−Br−F பிணைப்புக் கோணங்கள் 90° ஐ விடச் சற்றுக் குறைவாக (≈ 84.8°) இருப்பதற்குக் காரணம் யாது?", "opts": ["இரண்டு தனித்த இரட்டைகளுக்கு இடையேயான lp–lp விலக்கால்", "Br அணுவில் d-ஆர்பிட்டால்கள் இல்லாததால்", "BrF₅ மூலக்கூறு முக்கோண இரட்டைப் பிரமிடு அமைப்பைப் பெற்றிருப்பதால்", "எண்முகி அமைப்பில் உள்ள ஒரு தனித்த இரட்டையின் lp–bp விலக்கு, தளத்தில் உள்ள நான்கு Br−F பிணைப்பு இரட்டைகளை அச்சு Br−F பிணைப்பை நோக்கித் தள்ளுவதால்"], "ans": 3, "exp": "BrF₅-இல் 5 bp + 1 lp = 6 (எண்முகி எலக்ட்ரான் அமைப்பு, சதுரப் பிரமிடு வடிவம்). 1 தனித்த இரட்டையின் lp–bp விலக்கு 4 தள F அணுக்களைச் சற்று மேல்நோக்கித் தள்ளுவதால் பிணைப்புக் கோணம் < 90° ஆகிறது."}, {"id": 82, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கூற்று I & II", "q": "XeF₄ (AB₄E₂) மூலக்கூறு தொடர்பான கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: XeF₄-இல் மைய Xe அணுவைச் சுற்றி 4 பிணைப்பு இரட்டைகளும் 2 தனித்த இரட்டைகளும் உள்ளதால் எலக்ட்ரான் இரட்டை அமைப்பு எண்முகி ஆகும்.\nகூற்று II: lp–lp விலக்கைக் குறைப்பதற்காக இரு தனித்த இரட்டைகளும் 90° கோணத்தில் அருகருகே அமைவதால் XeF₄ சதுரத் தள வடிவம் பெறுகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 2, "exp": "NCERT அட்டவணை 4.7: XeF₄-இல் lp–lp விலக்கைக் குறைப்பதற்காக இரு தனித்த இரட்டைகளும் 180° கோணத்தில் எதிரெதிரே (trans / axial positions) அமைவதால் 4 F அணுக்கள் ஒரே தளத்தில் அமைந்து சதுரத் தள வடிவம் உருவாகிறது. எனவே கூற்று II தவறானது."}, {"id": 83, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "தவறான கூற்று", "q": "VSEPR கோட்பாட்டின்படி மூலக்கூறுகளின் வடிவங்கள் குறித்த கீழ்க்கண்ட இணைகளில் தவறாகப் பொருந்தியுள்ளது எது?", "opts": ["SiCl₄ — நான்முகி", "PH₃ — முக்கோணத் தளம்", "H₂S — வளைந்த (V-வடிவம்)", "AsF₅ — முக்கோண இரட்டைப் பிரமிடு"], "ans": 1, "exp": "NCERT பயிற்சி 4.7: PH₃-இல் 3 bp + 1 lp (AB₃E) உள்ளதால் அதன் வடிவம் முக்கோணப் பிரமிடு (trigonal pyramidal), முக்கோணத் தளம் அல்ல."}, {"id": 84, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கணக்கீடு", "q": "NO₂⁺, NO₂ மற்றும் NO₂⁻ ஆகிய இனங்களின் O−N−O பிணைப்புக் கோணங்களின் சரியான இறங்கு வரிசை எது?", "opts": ["NO₂ > NO₂⁺ > NO₂⁻", "NO₂⁻ > NO₂ > NO₂⁺", "NO₂⁺ > NO₂⁻ > NO₂", "NO₂⁺ (180°) > NO₂ (134°) > NO₂⁻ (115°)"], "ans": 3, "exp": "NO₂⁺ (0 தனித்த e⁻, sp, நேர்க்கோட்டு = 180°) > NO₂ (1 தனித்த ஒற்றை e⁻, sp², 134°) > NO₂⁻ (1 முழு தனித்த இரட்டை, sp², 115°). தனித்த எலக்ட்ரான் அடர்த்தி அதிகரிக்கும்போது விலக்கு அதிகரித்து பிணைப்புக் கோணம் குறையும்."}, {"id": 85, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கணக்கீடு", "q": "CH₄ மூலக்கூறு சதுரத் தள (square planar) வடிவத்திற்குப் பதிலாக நான்முகி (tetrahedral) வடிவத்தை ஏன் ஏற்றுக்கொள்கிறது? (NCERT பயிற்சி 4.21)", "opts": ["சதுரத் தள வடிவத்தில் கார்பனுக்கு இரண்டு தனித்த இரட்டைகள் தேவை", "சதுரத் தள வடிவத்தில் H−C−H பிணைப்புக் கோணம் 90° ஆக இருப்பதால் அதிக bp–bp விலக்கு ஏற்படும்; நான்முகி வடிவத்தில் 109.5° ஆக இருப்பதால் விலக்கு குறைந்து அதிக நிலைப்புத்தன்மை கிடைக்கும்", "கார்பன் அணு s மற்றும் d ஆர்பிட்டால்களைப் பயன்படுத்தி நான்முகி வடிவத்தை உருவாக்குகிறது", "நான்முகி வடிவத்தில் C−H பிணைப்புகள் சதுரத் தளத்தை விட நீளமாக இருக்கும்"], "ans": 1, "exp": "NCERT பயிற்சி 4.21: நான்முகி வடிவத்தில் (109.5°) பிணைப்பு இரட்டைகள் சதுரத் தளத்தை (90°) விட அதிகத் தொலைவில் அமைந்து மிகக் குறைந்த விலக்கும் அதிக நிலைப்புத்தன்மையும் பெறுகின்றன (மேலும் sp³ இனக்கலப்பு நான்முகி வடிவத்தைத் தருகிறது)."}, {"id": 86, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட மூலக்கூறுகளில் எத்தனை மூலக்கூறுகள் 'வளைந்த' (Bent / V-shaped / Angular) வடிவத்தைக் கொண்டுள்ளன?\nSO₂, O₃, H₂O, H₂S, SnCl₂, BeCl₂, CO₂, XeF₂", "opts": ["6", "4", "3", "5"], "ans": 3, "exp": "SO₂ (AB₂E), O₃ (AB₂E), H₂O (AB₂E₂), H₂S (AB₂E₂), SnCl₂ (AB₂E) ஆகிய 5 மூலக்கூறுகளும் வளைந்த வடிவம் கொண்டவை. BeCl₂, CO₂, XeF₂ ஆகியவை நேர்க்கோட்டு (linear) வடிவம் கொண்டவை."}, {"id": 87, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள மூலக்கூறுகளின் எலக்ட்ரான் இரட்டை அமைப்பைப் (Electron pair geometry) பட்டியல் II-இல் உள்ள அவற்றின் உண்மையான மூலக்கூறு வடிவத்துடன் (Molecular shape) பொருத்துக:\nபட்டியல் I (மூலக்கூறு: எலக்ட்ரான் அமைப்பு) | பட்டியல் II (மூலக்கூறு வடிவம்)\n(A) SO₂: முக்கோணத் தளம் | (i) T-வடிவம்\n(B) NH₃: நான்முகி | (ii) வளைந்த வடிவம்\n(C) ClF₃: முக்கோண இரட்டைப் பிரமிடு | (iii) முக்கோணப் பிரமிடு\n(D) XeF₄: எண்முகி | (iv) சதுரத் தளம்", "opts": ["(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)", "(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)", "(A)-(ii), (B)-(iii), (C)-(i), (D)-(iv)", "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)"], "ans": 2, "exp": "NCERT அட்டவணை 4.7: SO₂ (முக்கோணத் தளம் → வளைந்த), NH₃ (நான்முகி → முக்கோணப் பிரமிடு), ClF₃ (முக்கோண இரட்டைப் பிரமிடு → T-வடிவம்), XeF₄ (எண்முகி → சதுரத் தளம்)."}, {"id": 88, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கணக்கீடு", "q": "XeF₂, XeF₄ மற்றும் XeF₆ ஆகிய சேர்மங்களில் மைய Xe அணுவின் மீது உள்ள தனித்த இரட்டைகளின் எண்ணிக்கை மற்றும் அவற்றின் வடிவங்கள் முறையே:", "opts": ["3 (நேர்க்கோட்டு), 2 (சதுரத் தளம்), 1 (உருக்குலைந்த எண்முகி)", "1 (வளைந்த), 2 (நான்முகி), 1 (ஐங்கோண இரட்டைப் பிரமிடு)", "2 (வளைந்த), 2 (சதுரத் தளம்), 0 (எண்முகி)", "3 (நேர்க்கோட்டு), 1 (சதுரப் பிரமிடு), 1 (உருக்குலைந்த எண்முகி)"], "ans": 0, "exp": "Xe-இல் 8 இணைதிறன் e⁻: XeF₂ = 2 bp + 3 lp (நேர்க்கோட்டு); XeF₄ = 4 bp + 2 lp (சதுரத் தளம்); XeF₆ = 6 bp + 1 lp (உருக்குலைந்த எண்முகி)."}, {"id": 89, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): NH₃-இன் பிணைப்புக் கோணம் (107°) NF₃-இன் பிணைப்புக் கோணத்தை (102.5°) விட அதிகமாக உள்ளது.\nகாரணம் (R): ஃபுளூரின் ஹைட்ரஜனை விட அதிக எலக்ட்ரான் கவர்திறன் கொண்டிருப்பதால், NF₃-இல் N−F பிணைப்பு எலக்ட்ரான் இரட்டைகள் F அணுக்களை நோக்கி இழுக்கப்பட்டு bp–bp விலக்கு குறைகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "சுற்றியுள்ள அணுவின் எலக்ட்ரான் கவர்திறன் அதிகமாக இருக்கும்போது (F > H) பிணைப்பு இரட்டைகள் மைய N அணுவை விட்டு விலகி F-ஐ நோக்கி நகர்வதால் bp–bp விலக்கு குறைந்து பிணைப்புக் கோணம் குறைகிறது (107° > 102.5°)."}, {"id": 90, "sec": "4.4", "secName": "4.4 VSEPR கோட்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "VSEPR கோட்பாட்டின் பயன்பாட்டு வரம்பு குறித்து NCERT 4.4 (பக். 113) குறிப்பிடும் முக்கியப் பண்பு எது?", "opts": ["இது மூலக்கூறுகளின் காந்தப் பண்பையும் பிணைப்பு என்தால்பியையும் துல்லியமாகக் கணக்கிடுகிறது", "இது d-தொகுதி அணைவுச் சேர்மங்களுக்கு மட்டுமே பொருந்தும்", "இது ஈரணு மூலக்கூறுகளுக்கு மட்டுமே பயன்படுகிறது", "இது குறிப்பாக p-தொகுதித் தனிமங்களின் சேர்மங்களின் வடிவியலைத் துல்லியமாகக் கணிக்க வல்லது; சாத்தியமான அமைப்புகளுக்கிடையே ஆற்றல் வேறுபாடு மிகக் குறைவாக இருந்தாலும் கூடத் துல்லியமாக வடிவத்தைக் கணிக்கிறது"], "ans": 3, "exp": "NCERT 4.4 (பக். 113): VSEPR கோட்பாடு குறிப்பாக p-தொகுதித் தனிமங்களின் சேர்மங்களின் வடிவியலைத் துல்லியமாகக் கணிக்கிறது; சாத்தியமான அமைப்புகளுக்கிடையே ஆற்றல் வேறுபாடு மிகக் குறைவாக இருந்தாலும் கூட வெற்றிகரமாகக் கணிக்கிறது."}, {"id": 91, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "NCERT நுணுக்கம்", "q": "இணைதிறன் பிணைப்புக் கோட்பாடு (Valence Bond Theory) யாரால் எப்போது அறிமுகப்படுத்தப்பட்டது மற்றும் யாரால் மேலும் வளர்த்தெடுக்கப்பட்டது?", "opts": ["கோசல் மற்றும் லூயிஸ் (1916); பாலிங் மற்றும் ஹுண்ட்", "சிட்ஜ்விக் மற்றும் பவல் (1940); நைஹோம் மற்றும் கில்லெஸ்பி", "ஹுண்ட் மற்றும் முல்லிக்கன் (1932); லூயிஸ் மற்றும் லாங்முயிர்", "ஹெய்ட்லர் மற்றும் லண்டன் (1927); பாலிங் மற்றும் பிறர்"], "ans": 3, "exp": "NCERT 4.5 (பக். 117): இணைதிறன் பிணைப்புக் கோட்பாடு 1927-இல் ஹெய்ட்லர் மற்றும் லண்டனால் அறிமுகப்படுத்தப்பட்டு, பாலிங் மற்றும் பிறரால் மேலும் வளர்த்தெடுக்கப்பட்டது."}, {"id": 92, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "கூற்று I & II", "q": "H₂ மூலக்கூறு உருவாகும்போது செயல்படும் விசைகள் தொடர்பான கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: இரு ஹைட்ரஜன் அணுக்கள் A மற்றும் B அருகருகே வரும்போது, புதிய ஈர்ப்பு விசைகள் N_A–e_B மற்றும் N_B–e_A இடையேயும், புதிய விலக்கு விசைகள் e_A–e_B மற்றும் N_A–N_B இடையேயும் தோன்றுகின்றன.\nகூற்று II: சோதனைப்படி, புதிய விலக்கு விசைகளின் அளவு புதிய ஈர்ப்பு விசைகளின் அளவை விட அதிகமாக இருப்பதால் இரு அணுக்களும் நெருங்கி நிலைப்புத்தன்மை அடைகின்றன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 2, "exp": "NCERT 4.5 (பக். 117–118): புதிய ஈர்ப்பு விசைகளின் அளவு புதிய விலக்கு விசைகளின் அளவை விட அதிகமாக இருப்பதாலேயே இரு H அணுக்களும் நெருங்கி நிலை ஆற்றல் குறைகிறது. எனவே கூற்று II தவறானது."}, {"id": 93, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "படம் சார்ந்த வினா", "q": "H₂ மூலக்கூறு உருவாதலுக்கான நிலை ஆற்றல் வளைகோட்டில் (NCERT படம் 4.8), வளைகோட்டின் மிகக்குறைந்த புள்ளி (minimum) எதைக் குறிக்கிறது?", "opts": ["சமநிலை அணுக்கரு இடைத் தொலைவு = 109 pm மற்றும் பிணைப்பு என்தால்பி = 946 kJ mol⁻¹", "சமநிலை அணுக்கரு இடைத் தொலைவு = 74 pm மற்றும் பிணைப்பு என்தால்பி = 435.8 kJ mol⁻¹ (வெளிப்படும் ஆற்றல்)", "சமநிலை அணுக்கரு இடைத் தொலைவு = 144 pm மற்றும் பிணைப்பு என்தால்பி = 155 kJ mol⁻¹", "சமநிலை அணுக்கரு இடைத் தொலைவு = 74 pm மற்றும் பிணைப்பு என்தால்பி = 0 kJ mol⁻¹"], "ans": 1, "exp": "NCERT 4.5 (படம் 4.8, பக். 118): H₂-இன் மிகக்குறைந்த நிலை ஆற்றல் புள்ளியில் பிணைப்பு நீளம் r₀ = 74 pm மற்றும் பிணைப்பு என்தால்பி = 435.8 kJ mol⁻¹ ஆகும்."}, {"id": 94, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): H₂ மற்றும் F₂ ஆகிய இரண்டிலும் ஒரு எலக்ட்ரான் இரட்டைப் பகிர்வால் ஒற்றைச் சகப்பிணைப்பு உருவானாலும், H₂-இன் பிணைப்பு பிளப்பு என்தால்பி (435.8 kJ mol⁻¹) F₂-ஐ (155 kJ mol⁻¹) விட மிக அதிகம்.\nகாரணம் (R): லூயிஸ் கோட்பாடு இந்தப் பிணைப்பு என்தால்பி மற்றும் பிணைப்பு நீள (H₂: 74 pm, F₂: 144 pm) வேறுபாட்டிற்கான காரணத்தை விளக்கத் தவறுகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 1, "exp": "NCERT 4.5 (பக். 117): இரண்டு கூற்றுகளும் நேரடி NCERT உண்மைகள்; ஆனால் (R) என்பது லூயிஸ் கோட்பாட்டின் குறைபாட்டைக் கூறுகிறதே தவிர, H₂ vs F₂ பிணைப்பு என்தால்பி வேறுபாட்டிற்கான இயற்பியல் காரணத்தை (F–F தனித்த இரட்டை விலக்கு) விளக்கவில்லை."}, {"id": 95, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "படம் சார்ந்த வினா", "q": "அணு ஆர்பிட்டால்களின் எல்லைப் பரப்பு வரைபடங்களில் (NCERT படம் 4.9) காட்டப்பட்டுள்ள '+' மற்றும் '−' குறிகள் எதைக் குறிக்கின்றன? (NCERT பயிற்சி 4.37)", "opts": ["ஆர்பிட்டால் அலைச் சார்பின் (wave function) குறி அல்லது கட்டத்தை (sign/phase) குறிக்கின்றன; அவை மின்சுமையுடன் தொடர்பில்லாதவை", "அணுக்கரு மற்றும் எலக்ட்ரானின் மின்சுமைகளைக் குறிக்கின்றன", "எலக்ட்ரானின் கடிகார மற்றும் எதிர்கடிகாரத் தற்சுழற்சியைக் குறிக்கின்றன", "அணுவின் எலக்ட்ரான் கவர்திறன் வேறுபாட்டைக் குறிக்கின்றன"], "ans": 0, "exp": "NCERT 4.5.3 (பக். 119) & பயிற்சி 4.37: '+' மற்றும் '−' குறிகள் ஆர்பிட்டால் அலைச் சார்பின் கட்டத்தைக் (phase/sign of amplitude of orbital wave function) குறிக்கின்றன; மின்சுமைக்கும் இவற்றிற்கும் தொடர்பில்லை."}, {"id": 96, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "படம் சார்ந்த வினா", "q": "z-அச்சு அணுக்கரு இடை அச்சாக (internuclear axis) இருக்கும்போது, கீழ்க்கண்ட எந்த ஆர்பிட்டால் மேற்பொருந்துதல் 'பூஜ்ஜிய மேற்பொருந்துதலை' (Zero overlap) உருவாக்கும்? (NCERT படம் 4.9)", "opts": ["p_x (+) மற்றும் (−) மடல்கள் கொண்ட ஆர்பிட்டாலுடன் s (+) ஆர்பிட்டால் z-அச்சு வழியே மேற்பொருந்துதல், அல்லது p_x மற்றும் p_y ஆர்பிட்டால்கள் மேற்பொருந்துதல்", "p_x (+) உடன் p_x (+) பக்கவாட்டில் மேற்பொருந்துதல்", "p_z (+) உடன் p_z (−) அச்சு வழியே மேற்பொருந்துதல்", "p_z (+) உடன் s (+) அச்சு வழியே மேற்பொருந்துதல்"], "ans": 0, "exp": "NCERT 4.5.3 (படம் 4.9): z-அச்சு வழியே p_x உடன் s மேற்பொருந்தும்போது நேர் மற்றும் எதிர் மேற்பொருந்துதல் சமமாக ரத்தாகி பூஜ்ஜிய மேற்பொருந்துதல் ஏற்படுகிறது; அதேபோல் செங்குத்தான p_x மற்றும் p_y ஆர்பிட்டால்களுக்கிடையேயும் பூஜ்ஜிய மேற்பொருந்துதல் ஏற்படும்."}, {"id": 97, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "கணக்கீடு", "q": "x-அச்சு அணுக்கரு இடை அச்சாகக் (internuclear axis) கருதப்படும்போது, கீழ்க்கண்டவற்றுள் எது சிக்மா (σ) பிணைப்பை உருவாக்காது? (NCERT பயிற்சி 4.29)\n(a) 1s மற்றும் 1s   (b) 1s மற்றும் 2p_x   (c) 2p_y மற்றும் 2p_y   (d) 1s மற்றும் 2s", "opts": ["(b) மட்டுமே", "(a) மட்டுமே", "(c) மற்றும் (d) இரண்டும்", "(c) மட்டுமே"], "ans": 3, "exp": "NCERT பயிற்சி 4.29: x-அச்சு அணுக்கரு இடை அச்சாக இருக்கும்போது, 2p_y மற்றும் 2p_y ஆர்பிட்டால்கள் பக்கவாட்டில் (sidewise) மேற்பொருந்தி பை (π) பிணைப்பையே உருவாக்கும்; σ பிணைப்பை உருவாக்காது."}, {"id": 98, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "பல கூற்றுகள்", "q": "சிக்மா (σ) மற்றும் பை (π) பிணைப்புகள் குறித்த கீழ்க்கண்ட கூற்றுகளில் எத்தனை சரியானவை?\n(A) சிக்மா பிணைப்பு அணுக்கரு இடை அச்சின் வழியே முனைக்கு முனை (head-on / axial) மேற்பொருந்துதலால் உருவாகிறது.\n(B) பை பிணைப்பு உருவாக்கத்தில், அணு ஆர்பிட்டால்களின் அச்சுகள் ஒன்றுக்கொன்று இணையாகவும், அணுக்கரு இடை அச்சிற்குச் செங்குத்தாகவும் இருக்கும்.\n(C) பை பிணைப்பில் எலக்ட்ரான் மேகம் அணுக்களின் தளத்திற்கு மேலும் கீழும் இரு தட்டு (saucer) போன்ற வடிவங்களில் பரவியிருக்கும்.\n(D) மேற்பொருந்துதலின் அளவு சிக்மா பிணைப்பில் அதிகமாக இருப்பதால், σ பிணைப்பு π பிணைப்பை விட வலிமையானது.", "opts": ["இரண்டு மட்டுமே", "மூன்று மட்டுமே", "நான்கும் சரியானவை", "ஒன்று மட்டுமே"], "ans": 2, "exp": "NCERT 4.5.4 & 4.5.5 (பக். 120): மேற்கண்ட நான்கு கூற்றுகளும் σ மற்றும் π பிணைப்புகளின் நேரடி NCERT பண்புகளாகும்."}, {"id": 99, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): எளிய அணு ஆர்பிட்டால் மேற்பொருந்துதல் (இனக்கலப்பு இல்லாமல்) CH₄, NH₃ மற்றும் H₂O ஆகியவற்றின் உண்மையான பிணைப்புக் கோணங்களை விளக்கத் தவறுகிறது.\nகாரணம் (R): தூய p_x, p_y, p_z ஆர்பிட்டால்கள் ஒன்றுக்கொன்று 90° கோணத்தில் அமைந்துள்ளதால், எளிய மேற்பொருந்துதல் CH₄, NH₃ மற்றும் H₂O ஆகியவற்றில் 90° பிணைப்புக் கோணங்களை மட்டுமே கணிக்கும்; இது 109.5°, 107° மற்றும் 104.5° என்ற சோதனை மதிப்புகளுடன் முரண்படுகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.5.3 (பக். 119–120): தூய p ஆர்பிட்டால்கள் 90° கோணத்தில் இருப்பதால் எளிய மேற்பொருந்துதல் 90° பிணைப்புக் கோணத்தையே கணிக்கும். இதைச் சரிசெய்யவே பாலிங் இனக்கலப்புக் கருத்தை அறிமுகப்படுத்தினார்."}, {"id": 100, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "தவறான கூற்று", "q": "ஆர்பிட்டால் மேற்பொருந்துதல் கோட்பாடு (Orbital overlap concept) குறித்த கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["இரு அணுக்களின் இணைதிறன் கூட்டில் உள்ள எதிரெதிர் தற்சுழற்சி கொண்ட எலக்ட்ரான்கள் இணைவதால் சகப்பிணைப்பு உருவாகிறது", "ஆர்பிட்டால் மேற்பொருந்துதலின் அளவு அதிகமாக இருந்தால், உருவாகும் சகப்பிணைப்பு வலிமையானதாக இருக்கும்", "எதிர் மேற்பொருந்துதல் (negative overlap) நேர் மேற்பொருந்துதலை விட வலிமையான சகப்பிணைப்பை உருவாக்குகிறது", "பல பிணைப்புகள் உருவாகும்போது, ஒரு σ பிணைப்புடன் கூடுதலாகவே π பிணைப்பு(கள்) உருவாகின்றன"], "ans": 2, "exp": "NCERT 4.5.3: ஒரே கட்டம் (phase) மற்றும் திசையமைவு கொண்ட நேர் மேற்பொருந்துதல் (positive overlap) மட்டுமே பிணைப்பை உருவாக்கும்; எதிர் மேற்பொருந்துதல் பிணைப்பை உருவாக்காது."}, {"id": 101, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "கணக்கீடு", "q": "ஒரே முதன்மைக் குவாண்டம் எண் (n = 2) கொண்ட அணு ஆர்பிட்டால்களுக்கிடையே அச்சு வழியே (axial) நடைபெறும் மேற்பொருந்துதலின் வலிமை வரிசை (அதிகத்திலிருந்து குறைவானது) யாது?", "opts": ["2s–2s > 2s–2p > 2p–2p", "2p–2p > 2s–2p > 2s–2s", "2p–2p = 2s–2p = 2s–2s", "2s–2p > 2p–2p > 2s–2s"], "ans": 1, "exp": "p-ஆர்பிட்டால்கள் திசைப்பண்பு (directional character) கொண்டிருப்பதால், ஒரே கூட்டில் (n=2) அச்சு மேற்பொருந்துதல் வலிமை: 2p–2p (அதிக திசைப்பண்பு) > 2s–2p > 2s–2s (கோள வடிவ, திசைப்பண்பற்றது)."}, {"id": 102, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள மூலக்கூறுகளைப் பட்டியல் II-இல் உள்ள அவற்றின் σ-பிணைப்பு மேற்பொருந்துதல் வகையுடன் (தூய ஆர்பிட்டால் பார்வையில்) பொருத்துக:\nபட்டியல் I | பட்டியல் II\n(A) H₂ | (i) p–p அச்சு மேற்பொருந்துதல்\n(B) HCl | (ii) s–s அச்சு மேற்பொருந்துதல்\n(C) Cl₂ | (iii) s–p அச்சு மேற்பொருந்துதல்\n(D) N₂ (π-பிணைப்புகள்) | (iv) p–p பக்கவாட்டு மேற்பொருந்துதல்", "opts": ["(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)", "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)", "(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)", "(A)-(ii), (B)-(iii), (C)-(i), (D)-(iv)"], "ans": 3, "exp": "H₂ = 1s–1s (s–s); HCl = 1s–3p (s–p); Cl₂ = 3p–3p (p–p அச்சு); N₂-இன் இரு π பிணைப்புகள் = 2p_x–2p_x & 2p_y–2p_y (p–p பக்கவாட்டு)."}, {"id": 103, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "கூற்று I & II", "q": "கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: ஒரு σ பிணைப்பைச் சுற்றி பிணைக்கப்பட்ட அணுக்களின் தடையற்ற சுழற்சி (free rotation) சாத்தியமாகும்.\nகூற்று II: ஒரு π பிணைப்பைச் சுற்றி அணுக்களின் தடையற்ற சுழற்சி சாத்தியமில்லை, ஏனெனில் சுழற்சி p-ஆர்பிட்டால்களின் பக்கவாட்டு மேற்பொருந்துதலை உடைக்கும்.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "σ பிணைப்பு அணுக்கரு இடை அச்சைப் பொறுத்து உருளைச் சமச்சீர் (cylindrically symmetrical) கொண்டதால் தடையற்ற சுழற்சி சாத்தியம்; π பிணைப்பு பக்கவாட்டு மேற்பொருந்துதலால் உருவாவதால் சுழற்சி தடைபடுகிறது."}, {"id": 104, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "படம் சார்ந்த வினா", "q": "H₂ நிலை ஆற்றல் வளைகோட்டில் (NCERT படம் 4.8), அணுக்கரு இடைத் தொலைவு r < 74 pm ஆகக் குறையும்போது நிலை ஆற்றல் திடீரென மிக வேகமாக உயர்ந்து நேர்மறையாவதற்குக் காரணம் யாது?", "opts": ["1s ஆர்பிட்டால்கள் ஒன்றையொன்று விட்டு விலகி மேற்பொருந்துதல் பூஜ்ஜியமாவதால்", "பாண்டர்வால்ஸ் விசைகள் செயல்படுவதால்", "இரு H அணுக்கருக்களுக்கிடையேயான விலக்கு விசை (N_A–N_B) மற்றும் எலக்ட்ரான் விலக்கு விசைகள் ஈர்ப்பு விசைகளை விட மிக அதிகமாக ஆதிக்கம் செலுத்துவதால்", "இரு எலக்ட்ரான்களும் ஒரே தற்சுழற்சியைப் பெறுவதால்"], "ans": 2, "exp": "NCERT சுருக்கம் (பக். 133): சமநிலைத் தொலைவை (74 pm) விட அணுக்கருக்களை மேலும் நெருக்க முயன்றால், அணுக்கரு–அணுக்கரு விலக்கு விசை ஆதிக்கம் செலுத்தி நிலை ஆற்றல் திடீரென உயர்ந்து மூலக்கூறு நிலையற்றதாகிறது."}, {"id": 105, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "NCERT நுணுக்கம்", "q": "மீத்தேன் (CH₄) உருவாக்கத்தில், கார்பனின் அடிநிலை [He]2s²2p² இலிருந்து கிளர்வுநிலை [He]2s¹2p_x¹2p_y¹2p_z¹ ஆக மாறத் தேவைப்படும் கிளர்வு ஆற்றல் (excitation energy) எவ்வாறு ஈடுசெய்யப்படுகிறது? (NCERT 4.5.3)", "opts": ["கார்பனின் அயனியாக்கும் என்தால்பியின் மூலம் ஈடுசெய்யப்படுகிறது", "வெளிப்புற வெப்ப ஆற்றலை வழங்குவதன் மூலம் மட்டுமே", "ஹைட்ரஜனின் எலக்ட்ரான் நாட்ட என்தால்பியின் மூலம் ஈடுசெய்யப்படுகிறது", "கார்பன் மற்றும் ஹைட்ரஜன் ஆர்பிட்டால்களின் மேற்பொருந்துதலால் (4 C–H பிணைப்புகள் உருவாதலால்) வெளிப்படும் ஆற்றலின் மூலம் ஈடுசெய்யப்படுகிறது"], "ans": 3, "exp": "NCERT 4.5.3 (பக். 119): கார்பனின் கிளர்வு ஆற்றல், கார்பன் மற்றும் ஹைட்ரஜன் ஆர்பிட்டால்களின் மேற்பொருந்துதலால் பிணைப்பு உருவாகும்போது வெளிப்படும் ஆற்றலால் ஈடுசெய்யப்படுகிறது."}, {"id": 106, "sec": "4.5", "secName": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு (VBT)", "fmt": "தவறான கூற்று", "q": "இணைதிறன் பிணைப்புக் கோட்பாட்டின் (VBT) நோக்கம் மற்றும் பண்புகள் குறித்து NCERT 4.5 & சுருக்கம் குறிப்பிடும் கூற்றுகளில் தவறானது எது?", "opts": ["குவாண்டம் இயக்கவியல் கோட்பாடுகளின் அடிப்படையில் உருவாக்கப்பட்ட இரு முக்கியக் கோட்பாடுகள் VBT மற்றும் MOT ஆகும்", "ஆர்பிட்டால் மேற்பொருந்துதல் ஒன்றால் மட்டுமே மூலக்கூறின் துல்லியமான பிணைப்பு என்தால்பி மற்றும் பிணைப்பு நீளத்தைக் கணக்கிட முடியும்", "லூயிஸ் மற்றும் VSEPR மாதிரிகள் மௌனமாக இருந்த சகப்பிணைப்பு உருவாக்கத்தின் ஆற்றலியல் (energetics) பற்றி VBT விளக்குகிறது", "ஆர்பிட்டால் மேற்பொருந்துதல் காரணமாக இரு அணுக்கருக்களுக்கிடையே எலக்ட்ரான் அடர்த்தி அதிகரித்து அணுக்கருக்களை நெருக்கி வைக்கிறது"], "ans": 1, "exp": "NCERT சுருக்கம் (பக். 133): ஆர்பிட்டால் மேற்பொருந்துதல் ஒன்றால் மட்டுமே உண்மையான பிணைப்பு என்தால்பி மற்றும் பிணைப்பு நீள மதிப்புகளைப் பெற முடியாது; பிற மாறிகளையும் கணக்கில் எடுத்துக்கொள்ள வேண்டும்."}, {"id": 107, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "பல கூற்றுகள்", "q": "இனக்கலப்பிற்கான முக்கிய நிபந்தனைகள் (NCERT 4.6, பக். 121) குறித்த கீழ்க்கண்ட கூற்றுகளில் எத்தனை சரியானவை?\n(A) அணுவின் இணைதிறன் கூட்டில் உள்ள ஆர்பிட்டால்களே இனக்கலப்பில் ஈடுபடுகின்றன.\n(B) இனக்கலப்பில் ஈடுபடும் ஆர்பிட்டால்கள் ஏறத்தாழ சம ஆற்றலைப் பெற்றிருக்க வேண்டும்.\n(C) இனக்கலப்பிற்கு முன் எலக்ட்ரான் கிளர்வு (promotion of electron) நிகழ்வது கட்டாய நிபந்தனையாகும்.\n(D) பாதி நிரப்பப்பட்ட ஆர்பிட்டால்கள் மட்டுமே இனக்கலப்பில் பங்கேற்க வேண்டும் என்பது அவசியமில்லை; சில சமயங்களில் முழுமையாக நிரப்பப்பட்ட இணைதிறன் கூட்டு ஆர்பிட்டால்களும் பங்கேற்கின்றன.", "opts": ["மூன்று மட்டுமே", "நான்கும் சரியானவை", "இரண்டு மட்டுமே", "ஒன்று மட்டுமே"], "ans": 0, "exp": "NCERT 4.6 (பக். 121): (A), (B), (D) சரியானவை. (C) தவறானது — இனக்கலப்பிற்கு முன் எலக்ட்ரான் கிளர்வு நிகழ்வது கட்டாய நிபந்தனை அல்ல (எ.கா. NH₃, H₂O ஆகியவற்றில் கிளர்வு இல்லாமலேயே sp³ இனக்கலப்பு நிகழ்கிறது)."}, {"id": 108, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "தவறான கூற்று", "q": "இனக்கலப்பின் (Hybridisation) சிறப்புப் பண்புகள் குறித்து கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["உருவாகும் இனக்கலப்பு ஆர்பிட்டால்களின் எண்ணிக்கை, இனக்கலப்பில் ஈடுபடும் அணு ஆர்பிட்டால்களின் எண்ணிக்கைக்குச் சமம்", "தூய அணு ஆர்பிட்டால்களை விட இனக்கலப்பு ஆர்பிட்டால்கள் நிலைப்புத்தன்மை கொண்ட பிணைப்புகளை உருவாக்குவதில் அதிகத் திறன் கொண்டவை", "இனக்கலப்பு ஆர்பிட்டால்கள் எப்போதும் ஆற்றலிலும் வடிவத்திலும் சமமானவை", "இனக்கலப்பு என்பது அணுக்களுக்கிடையே நடைபெறும் நிகழ்வாகும்; தனித்த அணுவின் ஆர்பிட்டால்களுக்கிடையே நடைபெறாது"], "ans": 3, "exp": "NCERT 4.6: இனக்கலப்பு என்பது ஒரே அணுவின் சற்று மாறுபட்ட ஆற்றலுடைய அணு ஆர்பிட்டால்கள் ஒன்றுகலந்து சம ஆற்றலும் வடிவமும் கொண்ட புதிய ஆர்பிட்டால்களை உருவாக்கும் நிகழ்வாகும்."}, {"id": 109, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "NCERT நுணுக்கம்", "q": "'மூலைவிட்ட இனக்கலப்பு' (Diagonal hybridisation) என்று அழைக்கப்படும் இனக்கலப்பு எது, அதில் உள்ள s-தன்மை மற்றும் p-தன்மை முறையே எவ்வளவு?", "opts": ["sp³ இனக்கலப்பு; 25% s-தன்மை மற்றும் 75% p-தன்மை", "sp இனக்கலப்பு; 50% s-தன்மை மற்றும் 50% p-தன்மை", "sp² இனக்கலப்பு; 33.3% s-தன்மை மற்றும் 66.7% p-தன்மை", "sp³d இனக்கலப்பு; 20% s-தன்மை மற்றும் 60% p-தன்மை"], "ans": 1, "exp": "NCERT 4.6.1(I) (பக். 121): sp இனக்கலப்பு 'மூலைவிட்ட இனக்கலப்பு' (diagonal hybridisation) என்றும் அழைக்கப்படுகிறது; இதில் 50% s-தன்மை மற்றும் 50% p-தன்மை உள்ளது."}, {"id": 110, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): மூன்றாம் வரிசைத் தனிமங்களில் 3s, 3p, 3d ஆர்பிட்டால்களுக்கிடையேயும், 3d, 4s, 4p ஆர்பிட்டால்களுக்கிடையேயும் இனக்கலப்பு சாத்தியம்; ஆனால் 3p, 3d, 4s ஆர்பிட்டால்களுக்கிடையே இனக்கலப்பு சாத்தியமில்லை.\nகாரணம் (R): 3d ஆர்பிட்டால்களின் ஆற்றல் 3s, 3p மற்றும் 4s, 4p ஆர்பிட்டால்களுடன் ஒப்பிடத்தக்கது; ஆனால் 3p மற்றும் 4s ஆர்பிட்டால்களுக்கிடையே ஆற்றல் வேறுபாடு குறிப்பிடத்தக்க அளவு அதிகமாக உள்ளது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.6.3 (பக். 124): 3p மற்றும் 4s ஆர்பிட்டால்களுக்கிடையே ஆற்றல் வேறுபாடு அதிகம் என்பதால் 3p, 3d, 4s இனக்கலப்பு சாத்தியமில்லை (நேரடி NCERT நுணுக்கம்)."}, {"id": 111, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "பொருத்துக", "q": "NCERT 4.6.3-இல் உள்ள d-ஆர்பிட்டால் பங்கேற்கும் இனக்கலப்பு அட்டவணையின்படி பட்டியல் I-ஐப் பட்டியல் II உடன் பொருத்துக:\nபட்டியல் I (சேர்மம் / அயனி) | பட்டியல் II (இனக்கலப்பு & வடிவம்)\n(A) [Ni(CN)₄]²⁻ | (i) sp³d; முக்கோண இரட்டைப் பிரமிடு\n(B) PCl₅ | (ii) dsp²; சதுரத் தளம்\n(C) BrF₅ | (iii) d²sp³; எண்முகி\n(D) [Co(NH₃)₆]³⁺ | (iv) sp³d²; சதுரப் பிரமிடு", "opts": ["(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)", "(A)-(i), (B)-(ii), (C)-(iv), (D)-(iii)", "(A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)", "(A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)"], "ans": 2, "exp": "NCERT 4.6.3 அட்டவணை (பக். 124): [Ni(CN)₄]²⁻ = dsp² (சதுரத் தளம்); PCl₅ = sp³d (முக்கோண இரட்டைப் பிரமிடு); BrF₅ = sp³d² (சதுரப் பிரமிடு); [Co(NH₃)₆]³⁺ = d²sp³ (எண்முகி)."}, {"id": 112, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): PCl₅ மூலக்கூறு அதிக வினைத்திறன் கொண்டது; இதில் உள்ள இரண்டு அச்சு (axial) P–Cl பிணைப்புகள் (240 pm) மூன்று நடுவரை (equatorial) P–Cl பிணைப்புகளை (202 pm) விட நீளமானவை மற்றும் வலிமை குறைந்தவை.\nகாரணம் (R): அச்சுப் பிணைப்பு இரட்டைகள் 90° கோணத்தில் உள்ள மூன்று நடுவரைப் பிணைப்பு இரட்டைகளால் அதிக விலக்கு விசைக்கு உள்ளாகின்றன; ஆனால் நடுவரைப் பிணைப்பு இரட்டைகள் 90° கோணத்தில் இரு அச்சுப் பிணைப்பு இரட்டைகளால் மட்டுமே விலக்கப்படுகின்றன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.6.3(i) (பக். 125) & பயிற்சி 4.38: அச்சுப் பிணைப்பு இரட்டைகள் நடுவரைப் பிணைப்பு இரட்டைகளால் அதிக விலக்கு விசைக்கு உள்ளாவதால் அச்சு P–Cl பிணைப்புகள் (240 pm) நடுவரைப் பிணைப்புகளை (202 pm) விட நீளமாகவும் வலிமை குறைந்ததாகவும் உள்ளன."}, {"id": 113, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "ஈத்தேன் (C₂H₆), எத்தீன் (C₂H₄) மற்றும் எத்தைன் (C₂H₂) மூலக்கூறுகளில் உள்ள C–C பிணைப்பு நீளங்கள் மற்றும் எத்தீனின் H–C–H மற்றும் H–C–C பிணைப்புக் கோணங்கள் (NCERT 4.6.2) முறையே:", "opts": ["154 pm, 120 pm, 134 pm; எத்தீன்: H–C–H = 121°, H–C–C = 117.6°", "154 pm, 134 pm, 120 pm; எத்தீன்: H–C–H = 117.6°, H–C–C = 121°", "154 pm, 134 pm, 120 pm; எத்தீன்: H–C–H = 120°, H–C–C = 120°", "109 pm, 108 pm, 106 pm; எத்தீன்: H–C–H = 109.5°, H–C–C = 120°"], "ans": 1, "exp": "NCERT 4.6.2 (பக். 123): C₂H₆ (C–C = 154 pm, C–H = 109 pm); C₂H₄ (C=C = 134 pm, C–H = 108 pm, H–C–H = 117.6°, H–C–C = 121°); C₂H₂ (C≡C = 120 pm)."}, {"id": 114, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "AlCl₃ + Cl⁻ → AlCl₄⁻ என்ற வினையில் அலுமினியம் (Al) அணுவின் இனக்கலப்பு மற்றும் வடிவத்தில் ஏற்படும் மாற்றம் யாது? (NCERT பயிற்சி 4.25)", "opts": ["இனக்கலப்பில் எந்த மாற்றமும் இல்லை", "sp³ (நான்முகி) இலிருந்து sp³d (முக்கோண இரட்டைப் பிரமிடு) ஆக மாறுகிறது", "sp² (முக்கோணத் தளம்) இலிருந்து dsp² (சதுரத் தளம்) ஆக மாறுகிறது", "sp² (முக்கோணத் தளம்) இலிருந்து sp³ (நான்முகி) ஆக மாறுகிறது"], "ans": 3, "exp": "NCERT பயிற்சி 4.25: AlCl₃-இல் Al (3 bp, 0 lp) sp² இனக்கலப்பும் முக்கோணத் தள வடிவமும் கொண்டது; Cl⁻ உடன் இணைந்து AlCl₄⁻ ஆகும்போது (4 bp, 0 lp) sp³ இனக்கலப்பும் நான்முகி வடிவமும் பெறுகிறது."}, {"id": 115, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "BF₃ + NH₃ → F₃B←NH₃ என்ற சேர்க்கை வினையில், போரான் (B) மற்றும் நைட்ரஜன் (N) அணுக்களின் இனக்கலப்பில் ஏற்படும் மாற்றம் முறையே யாது? (NCERT பயிற்சி 4.26)", "opts": ["B: sp² ஆகவே உள்ளது; N: sp³ → sp² ஆக மாறுகிறது", "இரண்டின் இனக்கலப்பிலும் மாற்றமில்லை", "B: sp² → sp³ ஆக மாறுகிறது; N: sp³ ஆகவே மாறாமல் உள்ளது", "B: sp² → sp³ ஆக மாறுகிறது; N: sp³ → sp³d ஆக மாறுகிறது"], "ans": 2, "exp": "NCERT பயிற்சி 4.26: BF₃-இல் B sp² இனக்கலப்பு கொண்டது; NH₃-இன் தனித்த இரட்டையைப் பெற்று 4 பிணைப்புகள் உருவாக்குவதால் B sp³ ஆக மாறுகிறது. N ஏற்கனவே NH₃-இல் sp³ (3 bp + 1 lp), சேர்க்கைச் சேர்மத்திலும் sp³ (4 bp) ஆகவே உள்ளது."}, {"id": 116, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட மூலக்கூறுகளில் உள்ள மொத்த σ மற்றும் π பிணைப்புகளின் எண்ணிக்கை முறையே:\n(i) C₂H₄   (ii) C₂H₂   (iii) பென்சீன் (C₆H₆)   (iv) CH₂=CH−C≡N", "opts": ["(i) 4σ, 1π; (ii) 3σ, 2π; (iii) 12σ, 3π; (iv) 6σ, 3π", "(i) 5σ, 1π; (ii) 3σ, 2π; (iii) 9σ, 3π; (iv) 6σ, 3π", "(i) 5σ, 1π; (ii) 3σ, 2π; (iii) 12σ, 3π; (iv) 6σ, 3π", "(i) 5σ, 1π; (ii) 2σ, 3π; (iii) 12σ, 3π; (iv) 7σ, 2π"], "ans": 2, "exp": "C₂H₄: 5σ, 1π; C₂H₂: 3σ, 2π; C₆H₆: 6(C–C)+6(C–H)=12σ, 3π; அக்ரிலோநைட்ரைல் CH₂=CH–C≡N: 3(C–H)+2(C–C)+1(C–N)=6σ, 1(C=C)+2(C≡N)=3π."}, {"id": 117, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "டெட்ராசயனோஎத்திலீன் [(NC)₂C=C(CN)₂] மூலக்கூறில் உள்ள மொத்த σ மற்றும் π பிணைப்புகளின் எண்ணிக்கை முறையே:", "opts": ["10σ மற்றும் 9π", "8σ மற்றும் 8π", "9σ மற்றும் 8π", "9σ மற்றும் 9π"], "ans": 3, "exp": "(N≡C)₂C=C(C≡N)₂: σ பிணைப்புகள் = 1 (C=C) + 4 (C–C) + 4 (C≡N) = 9σ; π பிணைப்புகள் = 1 (C=C) + 4×2 (C≡N) = 9π."}, {"id": 118, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "பொருத்துக", "q": "NCERT பயிற்சி 4.30-இன் படி, கீழ்க்கண்ட கரிமச் சேர்மங்களில் உள்ள கார்பன் அணுக்களின் இனக்கலப்புகளை (இடமிருந்து வலமாக) பொருத்துக:\nபட்டியல் I (சேர்மம்) | பட்டியல் II (கார்பன்களின் இனக்கலப்பு)\n(A) CH₃–CH₃ | (i) sp³, sp², sp²\n(B) CH₃–CH=CH₂ | (ii) sp³, sp³\n(C) CH₃–CHO | (iii) sp³, sp²\n(D) CH≡C–CH=CH₂ | (iv) sp, sp, sp², sp²", "opts": ["(A)-(i), (B)-(ii), (C)-(iii), (D)-(iv)", "(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)", "(A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)", "(A)-(ii), (B)-(iii), (C)-(i), (D)-(iv)"], "ans": 1, "exp": "NCERT பயிற்சி 4.30: CH₃–CH₃ (sp³, sp³); CH₃–CH=CH₂ (sp³, sp², sp²); CH₃–CHO (sp³, sp²); CH≡C–CH=CH₂ (sp, sp, sp², sp²)."}, {"id": 119, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "BeCl₂ மூலக்கூறில் Be–Cl பிணைப்பு எந்த இரு ஆர்பிட்டால்களின் அச்சு மேற்பொருந்துதலால் உருவாகிறது? (NCERT 4.6.1)", "opts": ["Be-இன் sp² இனக்கலப்பு ஆர்பிட்டால் மற்றும் Cl-இன் 3p ஆர்பிட்டால்", "Be-இன் 2p ஆர்பிட்டால் மற்றும் Cl-இன் 3d ஆர்பிட்டால்", "Be-இன் sp இனக்கலப்பு ஆர்பிட்டால் மற்றும் Cl-இன் 3p (அல்லது 2p என NCERT அச்சுப்பிழை இருந்தாலும் p) ஆர்பிட்டால்", "Be-இன் 2s ஆர்பிட்டால் மற்றும் Cl-இன் 3s ஆர்பிட்டால்"], "ans": 2, "exp": "NCERT 4.6.1(I): Be கிளர்வுநிலையில் 1s² 2s¹ 2p¹ → இரண்டு sp இனக்கலப்பு ஆர்பிட்டால்களை (180°) உருவாக்கி, Cl அணுக்களின் p-ஆர்பிட்டால்களுடன் அச்சு வழியே மேற்பொருந்தி இரு Be–Cl σ பிணைப்புகளை உருவாக்குகிறது."}, {"id": 120, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட மூலக்கூறு/அயனித் தொகுப்பில், அனைத்து இனங்களின் மைய அணுவும் sp³d இனக்கலப்பைப் பெற்றிருக்கும் தொகுப்பு எது?", "opts": ["PF₅, SF₄, IF₅, XeF₂, ClF₃", "PCl₅, SF₄, ClF₃, XeF₂, I₃⁻", "PCl₅, SF₆, BrF₅, XeF₄, I₃⁻", "PCl₅, SF₄, CH₄, NH₃, H₂O"], "ans": 1, "exp": "ஸ்டீரிக் எண் = 5 (sp³d): PCl₅ (5+0), SF₄ (4+1), ClF₃ (3+2), XeF₂ (2+3), I₃⁻ (2+3). இவை அனைத்தும் sp³d இனக்கலப்பு கொண்டவை."}, {"id": 121, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "திண்ம நிலையில் PCl₅ அயனிச் சேர்மமாக [PCl₄]⁺[PCl₆]⁻ ஆக உள்ளது. இதில் உள்ள நேர் அயனி மற்றும் எதிர் அயனியில் பாஸ்பரஸின் இனக்கலப்பு மற்றும் வடிவம் முறையே:", "opts": ["sp³d (முக்கோண இரட்டைப் பிரமிடு) மற்றும் sp³d² (எண்முகி)", "sp³ (நான்முகி) மற்றும் sp³d (சீ-சா)", "dsp² (சதுரத் தளம்) மற்றும் sp³d² (எண்முகி)", "sp³ (நான்முகி) மற்றும் sp³d² (எண்முகி)"], "ans": 3, "exp": "[PCl₄]⁺-இல் 4 bp + 0 lp → sp³ (நான்முகி); [PCl₆]⁻-இல் 6 bp + 0 lp → sp³d² (எண்முகி)."}, {"id": 122, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "sp³d இனக்கலப்பில் (முக்கோண இரட்டைப் பிரமிடு) பங்கேற்கும் குறிப்பிட்ட d-ஆர்பிட்டால் மற்றும் sp³d² இனக்கலப்பில் (எண்முகி) பங்கேற்கும் இரு d-ஆர்பிட்டால்கள் முறையே:", "opts": ["d_z²; d_(x²−y²) மற்றும் d_z²", "d_(x²−y²); d_xy மற்றும் d_z²", "d_xy; d_xy மற்றும் d_yz", "d_z²; d_xz மற்றும் d_yz"], "ans": 0, "exp": "முக்கோண இரட்டைப் பிரமிடு (sp³d) அமைப்பில் z-அச்சு வழியே உள்ள d_z² ஆர்பிட்டாலும்; எண்முகி (sp³d²) அமைப்பில் அச்சுகள் வழியே அமைந்துள்ள d_(x²−y²) மற்றும் d_z² ஆர்பிட்டால்களும் பங்கேற்கின்றன."}, {"id": 123, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கூற்று I & II", "q": "எத்தீன் (C₂H₄) மற்றும் எத்தைன் (C₂H₂) மூலக்கூறுகள் தொடர்பான கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: எத்தீனில் உள்ள ஒவ்வொரு கார்பன் அணுவும் ஒரு இனக்கலப்பு அடையாத p-ஆர்பிட்டாலைக் கொண்டுள்ளது; இது மூலக்கூறு தளத்திற்குச் செங்குத்தாக அமைந்து 1 π பிணைப்பை உருவாக்குகிறது.\nகூற்று II: எத்தைனில் உள்ள ஒவ்வொரு கார்பன் அணுவும் இரண்டு இனக்கலப்பு அடையாத p-ஆர்பிட்டால்களை (2p_x மற்றும் 2p_y) கொண்டுள்ளது; இவை பக்கவாட்டில் மேற்பொருந்தி 2 π பிணைப்புகளை உருவாக்குகின்றன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "NCERT 4.6.2 (பக். 123–124): எத்தீனில் sp² இனக்கலப்பு + 1 இனக்கலப்பு அடையாத p-ஆர்பிட்டால் (1 π); எத்தைனில் sp இனக்கலப்பு + 2 இனக்கலப்பு அடையாத p-ஆர்பிட்டால்கள் (2 π)."}, {"id": 124, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "இனக்கலப்பு ஆர்பிட்டாலின் s-தன்மை அதிகரிக்கும்போது (sp³ → sp² → sp), கீழ்க்கண்ட பண்புகளில் எது தவறான போக்கைக் காட்டுகிறது?", "opts": ["C–H பிணைப்பு நீளம் குறைகிறது (C₂H₆: 109 pm > C₂H₄: 108 pm > C₂H₂: 106 pm)", "பிணைப்புக் கோணம் அதிகரிக்கிறது (109.5° < 120° < 180°)", "கார்பனின் எலக்ட்ரான் கவர்திறன் அதிகரிக்கிறது (sp > sp² > sp³)", "ஆர்பிட்டாலின் உருவளவு அதிகரிக்கிறது (sp > sp² > sp³)"], "ans": 3, "exp": "s-ஆர்பிட்டால் அணுக்கருவிற்கு மிக அருகில் இருப்பதால், s-தன்மை அதிகரிக்கும்போது இனக்கலப்பு ஆர்பிட்டாலின் உருவளவு குறைகிறது (sp < sp² < sp³), அதிகரிக்காது."}, {"id": 125, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட இனங்களில் எத்தனை இனங்களின் மைய அணு sp³ இனக்கலப்பைப் பெற்றுள்ளன?\nCH₄, NH₃, H₂O, NH₄⁺, H₃O⁺, SO₄²⁻, ClO₄⁻, XeO₃, SF₄, BF₃", "opts": ["9", "6", "8", "7"], "ans": 2, "exp": "sp³ இனக்கலப்பு கொண்டவை: CH₄, NH₃, H₂O, NH₄⁺, H₃O⁺, SO₄²⁻, ClO₄⁻, XeO₃ (3 bp + 1 lp) ஆகிய 8 இனங்கள். SF₄ = sp³d, BF₃ = sp²."}, {"id": 126, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "CH₃–CH=C=CH₂ (1,2-பியூட்டாடையீன்) மூலக்கூறில் உள்ள 4 கார்பன் அணுக்களின் இனக்கலப்புகள் (C1 முதல் C4 வரை) முறையே:", "opts": ["sp³, sp², sp², sp²", "sp³, sp², sp, sp²", "sp³, sp, sp, sp²", "sp², sp, sp², sp³"], "ans": 1, "exp": "C1 (CH₃–) = 4σ → sp³; C2 (–CH=) = 3σ → sp²; C3 (=C=) = 2σ → sp; C4 (=CH₂) = 3σ → sp²."}, {"id": 127, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட எந்த அயனி/மூலக்கூறு இணையில், இரு இனங்களும் ஒரே இனக்கலப்பையும் ஒரே வடிவத்தையும் கொண்டுள்ளன?", "opts": ["SO₂ மற்றும் CO₂", "NO₃⁻ மற்றும் CO₃²⁻", "NH₃ மற்றும் BF₃", "XeF₄ மற்றும் SF₄"], "ans": 1, "exp": "NO₃⁻ மற்றும் CO₃²⁻ ஆகிய இரண்டும் sp² இனக்கலப்பும் முக்கோணத் தள வடிவமும் (3 bp, 0 lp) கொண்டுள்ளன. SO₂ (sp², வளைந்த) ≠ CO₂ (sp, நேர்க்கோட்டு); XeF₄ (sp³d²) ≠ SF₄ (sp³d); NH₃ (sp³) ≠ BF₃ (sp²)."}, {"id": 128, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): SF₆ மூலக்கூறில் ஆறு S–F பிணைப்புகளும் நீளத்திலும் வலிமையிலும் முற்றிலும் சமமானவை.\nகாரணம் (R): SF₆-இல் சல்பர் கிளர்வுநிலையில் 3s¹3p³3d² அமைப்பைப் பெற்று ஆறு சமமான sp³d² இனக்கலப்பு ஆர்பிட்டால்களை உருவாக்குகிறது; அவை ஒழுங்கான எண்முகியின் ஆறு மூலைகளை நோக்கிச் சமச்சீராக (90°) அமைந்துள்ளன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.6.3(ii) (பக். 125): SF₆-இல் ஆறு சமமான sp³d² இனக்கலப்பு ஆர்பிட்டால்கள் ஒழுங்கான எண்முகியின் ஆறு மூலைகளை நோக்கி அமைந்து 6 சமமான S–F σ பிணைப்புகளை உருவாக்குகின்றன."}, {"id": 129, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "IF₇ மூலக்கூறில் மைய அயோடின் (I) அணுவின் இனக்கலப்பு, வடிவம் மற்றும் பிணைப்புக் கோணங்கள் முறையே:", "opts": ["sp³d³; மூடப்பட்ட எண்முகி; 90° மட்டுமே", "sp³d; முக்கோண இரட்டைப் பிரமிடு; 90° மற்றும் 120°", "sp³d²; எண்முகி; 90° மற்றும் 180°", "sp³d³; ஐங்கோண இரட்டைப் பிரமிடு; 72° மற்றும் 90°"], "ans": 3, "exp": "IF₇-இல் 7 bp + 0 lp → sp³d³ இனக்கலப்பு, ஐங்கோண இரட்டைப் பிரமிடு (pentagonal bipyramidal) வடிவம். 5 நடுவரைப் பிணைப்புகள் 72° கோணத்திலும், 2 அச்சுப் பிணைப்புகள் தளத்திற்கு 90° கோணத்திலும் உள்ளன."}, {"id": 130, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 4.10-இல் காட்டப்பட்டுள்ள sp இனக்கலப்பு ஆர்பிட்டாலின் வடிவப் பண்பு குறித்து சரியான கூற்று எது?", "opts": ["இரு சம அளவுள்ள நேர் மற்றும் எதிர் மடல்களைக் கொண்டுள்ளது", "முழுவதும் கோள வடிவம் கொண்டது", "z-அச்சில் எதிரெதிர் திசைகளில் நீண்ட பெரிய நேர் மடலையும் (projecting positive lobe) மிகச்சிறிய எதிர் மடலையும் கொண்டுள்ளதால் அதிகத் திறனுடன் மேற்பொருந்தி வலிமையான பிணைப்பை உருவாக்குகிறது", "நான்கு மடல்களைக் கொண்டது"], "ans": 2, "exp": "NCERT 4.6.1(I) (பக். 121): sp இனக்கலப்பு ஆர்பிட்டால்கள் பெரிய நேர் மடலையும் மிகச்சிறிய எதிர் மடலையும் கொண்டிருப்பதால், தூய ஆர்பிட்டால்களை விட அதிகத் திறனுடன் மேற்பொருந்துகின்றன."}, {"id": 131, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்டவற்றுள் எதில் மைய அணு sp² இனக்கலப்பும், மூலக்கூறு 120° பிணைப்புக் கோணமும் கொண்டுள்ளது ஆனால் எண்ம விதியை மீறுகிறது?", "opts": ["SO₂", "NO₂⁻", "BCl₃", "CO₃²⁻"], "ans": 2, "exp": "NCERT 4.1.5 & 4.6.1(II): BCl₃-இல் போரான் sp² இனக்கலப்பும் சரியாக 120° கோணமும் கொண்டுள்ளது; ஆனால் B-ஐச் சுற்றி 6 எலக்ட்ரான்கள் மட்டுமே உள்ளதால் எண்ம விதியை மீறுகிறது."}, {"id": 132, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "XeO₂F₂ மற்றும் XeOF₄ ஆகிய சேர்மங்களில் உள்ள Xe அணுவின் இனக்கலப்பு மற்றும் வடிவம் முறையே:", "opts": ["XeO₂F₂: sp³d² (சதுரத் தளம்); XeOF₄: sp³d² (எண்முகி)", "XeO₂F₂: sp³d (T-வடிவம்); XeOF₄: sp³d² (சதுரப் பிரமிடு)", "XeO₂F₂: sp³ (நான்முகி); XeOF₄: sp³d (முக்கோண இரட்டைப் பிரமிடு)", "XeO₂F₂: sp³d (சீ-சா); XeOF₄: sp³d² (சதுரப் பிரமிடு)"], "ans": 3, "exp": "XeO₂F₂: 4 σ-பிணைப்புகள் + 1 lp = 5 → sp³d (சீ-சா). XeOF₄: 5 σ-பிணைப்புகள் + 1 lp = 6 → sp³d² (சதுரப் பிரமிடு)."}, {"id": 133, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட இனங்களில் எத்தனை இனங்கள் சமதள (planar) மூலக்கூறுகள்/அயனிகள் ஆகும்?\nBF₃, C₂H₄, C₂H₂, XeF₄, ClF₃, CO₃²⁻, NH₃, SF₄, PCl₅", "opts": ["6", "5", "7", "4"], "ans": 0, "exp": "சமதள (planar) இனங்கள்: BF₃ (முக்கோணத் தளம்), C₂H₄ (தளம்), C₂H₂ (நேர்க்கோட்டு/தளம்), XeF₄ (சதுரத் தளம்), ClF₃ (T-வடிவம், தளம்), CO₃²⁻ (முக்கோணத் தளம்) ஆகிய 6. NH₃, SF₄, PCl₅ முப்பரிமாணமானவை."}, {"id": 134, "sec": "4.6", "secName": "4.6 இனக்கலப்பு (Hybridisation)", "fmt": "கணக்கீடு", "q": "SO₂ மற்றும் SO₃ மூலக்கூறுகளில் சல்பர் (S) அணுவின் இனக்கலப்பு, pπ–pπ பிணைப்புகளின் எண்ணிக்கை மற்றும் pπ–dπ பிணைப்புகளின் எண்ணிக்கை முறையே:", "opts": ["SO₂: sp, 1 pπ–pπ, 1 pπ–dπ; SO₃: sp³, 1 pπ–pπ, 2 pπ–dπ", "SO₂: sp², 1 pπ–pπ, 1 pπ–dπ; SO₃: sp², 1 pπ–pπ, 2 pπ–dπ", "SO₂: sp², 2 pπ–pπ, 0 pπ–dπ; SO₃: sp², 3 pπ–pπ, 0 pπ–dπ", "SO₂: sp³, 0 pπ–pπ, 2 pπ–dπ; SO₃: sp², 2 pπ–pπ, 1 pπ–dπ"], "ans": 1, "exp": "SO₂-இல் S sp² (2σ + 1 lp), மீதமுள்ள 1 3p ஆர்பிட்டால் 1 pπ–pπ பிணைப்பையும், 1 3d ஆர்பிட்டால் 1 pπ–dπ பிணைப்பையும் உருவாக்கும். SO₃-இல் S sp² (3σ), மீதமுள்ள 1 3p ஆர்பிட்டால் 1 pπ–pπ மற்றும் 2 3d ஆர்பிட்டால்கள் 2 pπ–dπ பிணைப்புகளை உருவாக்கும்."}, {"id": 135, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "NCERT நுணுக்கம்", "q": "மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT) யாரால் எப்போது உருவாக்கப்பட்டது மற்றும் அணு ஆர்பிட்டாலுக்கும் மூலக்கூறு ஆர்பிட்டாலுக்கும் இடையேயான மைய வேறுபாடு எது?", "opts": ["ஹெய்ட்லர் மற்றும் லண்டன் (1927); அணு ஆர்பிட்டால் பல-மையம் கொண்டது, மூலக்கூறு ஆர்பிட்டால் ஒரு-மையம் கொண்டது", "F. ஹுண்ட் மற்றும் R.S. முல்லிக்கன் (1932); அணு ஆர்பிட்டால் ஒரு-மையம் கொண்டது (monocentric), மூலக்கூறு ஆர்பிட்டால் பல-மையம் கொண்டது (polycentric)", "பாலிங் மற்றும் ஸ்லேட்டர் (1932); அணு ஆர்பிட்டால் ஹுண்ட் விதியைப் பின்பற்றும், மூலக்கூறு ஆர்பிட்டால் பின்பற்றாது", "ஹுண்ட் மற்றும் பவுலி (1935); மூலக்கூறு ஆர்பிட்டால்களின் எண்ணிக்கை அணு ஆர்பிட்டால்களின் எண்ணிக்கையில் பாதியாகும்"], "ans": 1, "exp": "NCERT 4.7 (பக். 125–126): 1932-இல் F. ஹுண்ட் மற்றும் R.S. முல்லிக்கன் MOT-ஐ உருவாக்கினர். அணு ஆர்பிட்டால் ஒரு அணுக்கருவின் தாக்கத்தில் உள்ளதால் ஒரு-மையம் (monocentric); மூலக்கூறு ஆர்பிட்டால் பல அணுக்கருக்களின் தாக்கத்தில் உள்ளதால் பல-மையம் (polycentric)."}, {"id": 136, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "பல கூற்றுகள்", "q": "LCAO முறையில் பிணைப்பு (BMO) மற்றும் எதிர்பிணைப்பு (ABMO) மூலக்கூறு ஆர்பிட்டால்கள் உருவாதல் குறித்த கீழ்க்கண்ட கூற்றுகளில் எத்தனை சரியானவை?\n(A) BMO (σ = ψ_A + ψ_B) எலக்ட்ரான் அலைகளின் ஆக்கக் குறுக்கீட்டு விளைவால் (constructive interference) உருவாகிறது.\n(B) ABMO (σ* = ψ_A − ψ_B) எலக்ட்ரான் அலைகளின் அழிவுக் குறுக்கீட்டு விளைவால் (destructive interference) உருவாகிறது; இதில் அணுக்கருக்களுக்கிடையே எலக்ட்ரான் அடர்த்தி பூஜ்ஜியமாக உள்ள கணுத்தளம் (nodal plane) உள்ளது.\n(C) BMO-இன் ஆற்றல் பெற்றோர் அணு ஆர்பிட்டால்களை விடக் குறைவாகவும், ABMO-இன் ஆற்றல் அதிகமாகவும் இருக்கும்.\n(D) உருவான இரு மூலக்கூறு ஆர்பிட்டால்களின் மொத்த ஆற்றல், இணைந்த இரு அசல் அணு ஆர்பிட்டால்களின் மொத்த ஆற்றலுக்குச் சமமாகவே இருக்கும்.", "opts": ["இரண்டு மட்டுமே", "ஒன்று மட்டுமே", "நான்கும் சரியானவை", "மூன்று மட்டுமே"], "ans": 2, "exp": "NCERT 4.7.1 (பக். 126–127): மேற்கண்ட நான்கு கூற்றுகளும் LCAO, BMO மற்றும் ABMO குறித்த நேரடி NCERT வரிகளாகும்."}, {"id": 137, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "தவறான கூற்று", "q": "அணு ஆர்பிட்டால்களின் நேரியல் இணைவிற்கான (LCAO) நிபந்தனைகள் (NCERT 4.7.2) தொடர்பான கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["இணையும் அணு ஆர்பிட்டால்கள் மூலக்கூறு அச்சைப் (மரபுப்படி z-அச்சு) பொறுத்து ஒரே சமச்சீரைப் (same symmetry) பெற்றிருக்க வேண்டும்", "இணையும் அணு ஆர்பிட்டால்கள் சமமான அல்லது ஏறத்தாழ சமமான ஆற்றலைப் பெற்றிருக்க வேண்டும்", "ஒரே ஆற்றலைக் கொண்டிருந்தாலும், சமச்சீர் வேறுபட்டால் (எ.கா. 2p_z மற்றும் 2p_x) அவை இணையாது", "2p_z ஆர்பிட்டால் 2p_y ஆர்பிட்டாலுடன் இணைந்து π மூலக்கூறு ஆர்பிட்டாலை உருவாக்கும்"], "ans": 3, "exp": "NCERT 4.7.2 (பக். 127): z-அச்சு மூலக்கூறு அச்சாக இருக்கும்போது, 2p_z ஆர்பிட்டால் மற்றொரு அணுவின் 2p_z உடன் மட்டுமே இணையும்; சமச்சீர் வேறுபடுவதால் 2p_x அல்லது 2p_y உடன் இணையாது."}, {"id": 138, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கூற்று I & II", "q": "கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: σ மூலக்கூறு ஆர்பிட்டால்கள் பிணைப்பு அச்சைச் சுற்றி சமச்சீராக (symmetrical) இருக்கும்; ஆனால் π மூலக்கூறு ஆர்பிட்டால்கள் பிணைப்பு அச்சைச் சுற்றி சமச்சீராக இருப்பதில்லை.\nகூற்று II: π* எதிர்பிணைப்பு மூலக்கூறு ஆர்பிட்டாலில் அணுக்கருக்களுக்கிடையே கணுத்தளம் (node) காணப்படும்.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "NCERT 4.7.3 (பக். 127): σ MO-கள் பிணைப்பு அச்சைச் சுற்றி சமச்சீர்; π MO-கள் மூலக்கூறு தளத்திற்கு மேலும் கீழும் எதிர் கட்ட மடல்கள் உள்ளதால் சமச்சீரற்றவை; π* MO-இல் அணுக்கருக்களுக்கிடையே கணு உள்ளது."}, {"id": 139, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "NCERT நுணுக்கம்", "q": "O₂ மற்றும் F₂ மூலக்கூறுகளுக்கான மூலக்கூறு ஆர்பிட்டால்களின் ஆற்றல் ஏறுவரிசை (NCERT 4.7.4) எது?", "opts": ["σ1s < σ*1s < σ2s < σ*2s < σ2p_z < (π2p_x = π2p_y) < (π*2p_x = π*2p_y) < σ*2p_z", "σ1s < σ*1s < σ2s < σ*2s < (π2p_x = π2p_y) < σ2p_z < (π*2p_x = π*2p_y) < σ*2p_z", "σ1s < σ*1s < σ2s < σ*2s < σ2p_z < (π*2p_x = π*2p_y) < (π2p_x = π2p_y) < σ*2p_z", "σ1s < σ*1s < σ2s < σ*2s < (π2p_x = π2p_y) < (π*2p_x = π*2p_y) < σ2p_z < σ*2p_z"], "ans": 0, "exp": "NCERT 4.7.4 (பக். 129): O₂ மற்றும் F₂-இல் (>14 e⁻) σ2p_z ஆர்பிட்டாலின் ஆற்றல் (π2p_x = π2p_y) ஆர்பிட்டால்களை விடக் குறைவாக இருக்கும்."}, {"id": 140, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "NCERT நுணுக்கம்", "q": "Li₂, Be₂, B₂, C₂ மற்றும் N₂ ஆகிய மூலக்கூறுகளுக்கான மூலக்கூறு ஆர்பிட்டால்களின் ஆற்றல் ஏறுவரிசையில் உள்ள சிறப்புப் பண்பு (NCERT 4.7.4) எது?", "opts": ["π2p_x மற்றும் π2p_y ஆர்பிட்டால்கள் சம ஆற்றல் (degenerate) கொண்டவை அல்ல", "σ*2p_z மூலக்கூறு ஆர்பிட்டாலின் ஆற்றல், π*2p_x மற்றும் π*2p_y ஆர்பிட்டால்களை விடக் குறைவாக உள்ளது", "σ2p_z மூலக்கூறு ஆர்பிட்டாலின் ஆற்றல், π2p_x மற்றும் π2p_y மூலக்கூறு ஆர்பிட்டால்களின் ஆற்றலை விட அதிகமாக உள்ளது", "σ*2s ஆர்பிட்டாலின் ஆற்றல், π2p_x ஆர்பிட்டாலை விட அதிகமாக உள்ளது"], "ans": 2, "exp": "NCERT 4.7.4 (பக். 129): Li₂ முதல் N₂ வரை (≤14 e⁻), 2s–2p கலப்பு காரணமாக σ2p_z-இன் ஆற்றல் (π2p_x = π2p_y)-ஐ விட அதிகமாக உள்ளது."}, {"id": 141, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): போரான் மூலக்கூறு (B₂) பாரா காந்தத்தன்மை (paramagnetic) கொண்டது.\nகாரணம் (R): B₂ மூலக்கூறில் (10 e⁻) π2p_x மற்றும் π2p_y ஆர்பிட்டால்கள் σ2p_z-ஐ விடக் குறைந்த ஆற்றலைக் கொண்டிருப்பதால், ஹுண்ட் விதிப்படி இரு எலக்ட்ரான்கள் (π2p_x¹ = π2p_y¹) தனித்தனியாக நிரம்பி இரு தனித்த எலக்ட்ரான்களைத் தருகின்றன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.7.4 & படம் 4.21: B₂ = KK(σ2s)²(σ*2s)²(π2p_x¹ = π2p_y¹). 2 தனித்த எலக்ட்ரான்கள் உள்ளதால் B₂ பாரா காந்தத்தன்மை கொண்டது (சோதனைப்படி உறுதி செய்யப்பட்டது; σ2p_z கீழே இருந்திருந்தால் B₂ டயா காந்தமாக இருந்திருக்கும்!)."}, {"id": 142, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஆவி நிலையில் கண்டறியப்பட்ட கார்பன் மூலக்கூறு (C₂) டயா காந்தத்தன்மை கொண்டது மற்றும் அதன் இரட்டைப் பிணைப்பு இரண்டு பை (π) பிணைப்புகளால் மட்டுமே ஆனது.\nகாரணம் (R): C₂ மூலக்கூறின் (12 e⁻) எலக்ட்ரான் அமைப்பு KK(σ2s)²(σ*2s)²(π2p_x² = π2p_y²) ஆகும்; இதில் பிணைப்புத் தரம் 2-க்குக் காரணமான நான்கு எலக்ட்ரான்களும் இரு π மூலக்கூறு ஆர்பிட்டால்களில் உள்ளன.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "NCERT 4.8 (பக். 130): C₂-இல் பிணைப்புத் தரம் = ½(8−4) = 2; அனைத்து எலக்ட்ரான்களும் இரட்டையாக உள்ளதால் டயா காந்தம். மிக முக்கிய NEET நுணுக்கம்: C₂-இன் இரட்டைப் பிணைப்பில் 0 σ பிணைப்பு மற்றும் 2 π பிணைப்புகள் உள்ளன!"}, {"id": 143, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "O₂, O₂⁺, O₂⁻ (சூப்பர் ஆக்சைடு) மற்றும் O₂²⁻ (பெராக்சைடு) ஆகிய இனங்களின் பிணைப்புத் தரம் மற்றும் காந்தப் பண்பு முறையே யாவை? (NCERT பயிற்சி 4.36 & 4.40)", "opts": ["O₂: 2 (பாரா), O₂⁺: 2.5 (டயா), O₂⁻: 1.5 (பாரா), O₂²⁻: 1 (பாரா)", "O₂: 2 (டயா), O₂⁺: 2.5 (பாரா), O₂⁻: 1.5 (பாரா), O₂²⁻: 1 (டயா)", "O₂: 2 (பாரா), O₂⁺: 1.5 (பாரா), O₂⁻: 2.5 (பாரா), O₂²⁻: 1 (டயா)", "O₂: 2 (பாரா), O₂⁺: 2.5 (பாரா), O₂⁻: 1.5 (பாரா), O₂²⁻: 1 (டயா)"], "ans": 3, "exp": "NCERT 4.8 & பயிற்சி 4.36: O₂ (16 e⁻): BO=2, 2 தனித்த e⁻ (பாரா); O₂⁺ (15 e⁻): BO=2.5, 1 தனித்த e⁻ (பாரா); O₂⁻ (17 e⁻): BO=1.5, 1 தனித்த e⁻ (பாரா); O₂²⁻ (18 e⁻): BO=1, 0 தனித்த e⁻ (டயா)."}, {"id": 144, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "O₂⁺, O₂, O₂⁻ மற்றும் O₂²⁻ ஆகிய இனங்களின் O–O பிணைப்பு நீளத்தின் சரியான ஏறுவரிசை (குறைவிலிருந்து அதிகம்) எது?", "opts": ["O₂²⁻ < O₂⁻ < O₂ < O₂⁺", "O₂⁺ < O₂ < O₂⁻ < O₂²⁻", "O₂⁺ < O₂⁻ < O₂ < O₂²⁻", "O₂ < O₂⁺ < O₂⁻ < O₂²⁻"], "ans": 1, "exp": "பிணைப்பு நீளம் ∝ 1 / பிணைப்புத் தரம். BO வரிசை: O₂⁺ (2.5) > O₂ (2.0) > O₂⁻ (1.5) > O₂²⁻ (1.0). எனவே பிணைப்பு நீள வரிசை: O₂⁺ < O₂ < O₂⁻ < O₂²⁻."}, {"id": 145, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "O₂⁺, O₂, O₂⁻ மற்றும் O₂²⁻ ஆகிய இனங்களின் நிலைப்புத்தன்மையின் (stability) சரியான இறங்கு வரிசை எது? (NCERT பயிற்சி 4.36)", "opts": ["O₂⁺ > O₂⁻ > O₂ > O₂²⁻", "O₂²⁻ > O₂⁻ > O₂ > O₂⁺", "O₂ > O₂⁺ > O₂⁻ > O₂²⁻", "O₂⁺ > O₂ > O₂⁻ > O₂²⁻"], "ans": 3, "exp": "நிலைப்புத்தன்மை பிணைப்புத் தரத்திற்கு நேர் விகிதத்தில் இருக்கும்: O₂⁺ (2.5) > O₂ (2.0) > O₂⁻ (1.5) > O₂²⁻ (1.0)."}, {"id": 146, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட ஈரணு மூலக்கூறுகளில், பிணைப்புத் தரம் பூஜ்ஜியம் (BO = 0) என்பதால் இயற்கையில் தோன்றாத (do not exist) மூலக்கூறுகளின் தொகுப்பு எது?", "opts": ["He₂, B₂, Ne₂", "Be₂, C₂, Ne₂", "He₂, Be₂, Ne₂", "Li₂, Be₂, B₂"], "ans": 2, "exp": "NCERT 4.8 & படம் 4.21: He₂: ½(2−2)=0; Be₂: ½(4−4)=0; Ne₂: ½(10−10)=0. எனவே He₂, Be₂, Ne₂ ஆகிய மூன்றும் நிலையற்றவை மற்றும் தோன்றுவதில்லை."}, {"id": 147, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "N₂ → N₂⁺ + e⁻ மற்றும் O₂ → O₂⁺ + e⁻ ஆகிய இரு அயனியாக்க மாற்றங்களிலும் பிணைப்புத் தரம் (BO) மற்றும் பிணைப்பு நீளத்தில் ஏற்படும் மாற்றம் முறையே:", "opts": ["N₂ → N₂⁺: BO அதிகரிக்கிறது; O₂ → O₂⁺: BO குறைகிறது", "N₂ → N₂⁺: BO குறைகிறது (3 → 2.5), நீளம் அதிகரிக்கிறது; O₂ → O₂⁺: BO அதிகரிக்கிறது (2 → 2.5), நீளம் குறைகிறது", "இரண்டிலும் BO குறைகிறது மற்றும் பிணைப்பு நீளம் அதிகரிக்கிறது", "இரண்டிலும் BO அதிகரிக்கிறது மற்றும் பிணைப்பு நீளம் குறைகிறது"], "ans": 1, "exp": "N₂-இல் எலக்ட்ரான் பிணைப்பு ஆர்பிட்டாலிலிருந்து (σ2p_z) நீக்கப்படுவதால் BO 3 → 2.5 ஆகக் குறைகிறது. O₂-இல் எலக்ட்ரான் எதிர்பிணைப்பு ஆர்பிட்டாலிலிருந்து (π*2p) நீக்கப்படுவதால் BO 2 → 2.5 ஆக அதிகரிக்கிறது!"}, {"id": 148, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "H₂⁺ மற்றும் H₂⁻ ஆகிய இரு அயனிகளும் ஒரே பிணைப்புத் தரம் (0.5) கொண்டிருந்தாலும், இவற்றில் எது அதிக நிலைப்புத்தன்மை கொண்டது மற்றும் ஏன்?", "opts": ["H₂⁻ அதிக நிலைப்புத்தன்மை கொண்டது, ஏனெனில் அதில் அதிக எலக்ட்ரான்கள் உள்ளன", "H₂⁻-இல் 2 பிணைப்பு எலக்ட்ரான்களும் 0 எதிர்பிணைப்பு எலக்ட்ரான்களும் உள்ளன", "H₂⁺ அதிக நிலைப்புத்தன்மை கொண்டது, ஏனெனில் H₂⁺-இல் எதிர்பிணைப்பு ஆர்பிட்டாலில் (σ*1s) எலக்ட்ரான் இல்லை; ஆனால் H₂⁻-இல் σ*1s ஆர்பிட்டாலில் 1 எலக்ட்ரான் உள்ளது", "இரண்டும் ஒரே பிணைப்புத் தரம் கொண்டதால் சமமான நிலைப்புத்தன்மை கொண்டவை"], "ans": 2, "exp": "H₂⁺: (σ1s)¹ (N_a = 0, BO = 0.5); H₂⁻: (σ1s)²(σ*1s)¹ (N_a = 1, BO = 0.5). சம பிணைப்புத் தரம் இருக்கும்போது குறைந்த எதிர்பிணைப்பு எலக்ட்ரான்கள் (N_a) கொண்ட இனம் அதிக நிலைப்புத்தன்மை கொண்டது."}, {"id": 149, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள இரண்டாம் வரிசை ஈரணு மூலக்கூறுகளைப் பட்டியல் II-இல் உள்ள அவற்றின் பிணைப்புத் தரம் மற்றும் காந்தப் பண்புடன் (NCERT படம் 4.21) பொருத்துக:\nபட்டியல் I | பட்டியல் II\n(A) B₂ | (i) BO = 3; டயா காந்தம்\n(B) C₂ | (ii) BO = 1; பாரா காந்தம்\n(C) N₂ | (iii) BO = 2; டயா காந்தம்\n(D) F₂ | (iv) BO = 1; டயா காந்தம்", "opts": ["(A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)", "(A)-(iii), (B)-(ii), (C)-(i), (D)-(iv)", "(A)-(iv), (B)-(iii), (C)-(i), (D)-(ii)", "(A)-(ii), (B)-(iii), (C)-(i), (D)-(iv)"], "ans": 3, "exp": "NCERT படம் 4.21: B₂ (BO=1, பாரா), C₂ (BO=2, டயா), N₂ (BO=3, டயா), F₂ (BO=1, டயா)."}, {"id": 150, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட இனங்களில் எத்தனை இனங்கள் பாரா காந்தத்தன்மை (paramagnetic) கொண்டவை?\nB₂, C₂, N₂, O₂, F₂, O₂⁺, O₂⁻, O₂²⁻, N₂⁺, NO", "opts": ["7", "6", "4", "5"], "ans": 1, "exp": "பாரா காந்த இனங்கள் (தனித்த எலக்ட்ரான் கொண்டவை): B₂ (2), O₂ (2), O₂⁺ (1), O₂⁻ (1), N₂⁺ (1), NO (1) ஆகிய 6 இனங்கள். C₂, N₂, F₂, O₂²⁻ ஆகிய 4-ம் டயா காந்தம்."}, {"id": 151, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "Li₂ மூலக்கூறின் (6 e⁻) மூலக்கூறு ஆர்பிட்டால் எலக்ட்ரான் அமைப்பு, பிணைப்புத் தரம் மற்றும் காந்தப் பண்பு (NCERT 4.8) யாது?", "opts": ["KK(σ2s)¹(σ*2s)¹; BO = 0; பாரா காந்தம்", "KK(σ2s)²(σ*2s)²; BO = 0; டயா காந்தம்", "KK(σ2s)²; BO = 1; டயா காந்தம் (ஆவி நிலையில் காணப்படுகிறது)", "KK(σ2s)²; BO = 2; பாரா காந்தம்"], "ans": 2, "exp": "NCERT 4.8 (பக். 130): Li₂ = (σ1s)²(σ*1s)²(σ2s)² = KK(σ2s)²; N_b = 4, N_a = 2 → BO = ½(4−2) = 1; தனித்த e⁻ இல்லாததால் டயா காந்தம்; ஆவி நிலையில் உள்ளது."}, {"id": 152, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "N₂, N₂⁺, N₂⁻ மற்றும் N₂²⁻ ஆகிய இனங்களின் பிணைப்புத் தரங்கள் முறையே:", "opts": ["2.5, 2.0, 2.5, 1.5", "3.0, 2.5, 2.5, 2.0", "3.0, 2.5, 3.0, 2.0", "3.0, 3.5, 2.5, 2.0"], "ans": 1, "exp": "N₂ (14 e⁻): BO = 3.0; N₂⁺ (13 e⁻, σ2p_z-இல் 1 நீக்கம்): BO = 2.5; N₂⁻ (15 e⁻, π*2p-இல் 1 சேர்ப்பு): BO = 2.5; N₂²⁻ (16 e⁻, π*2p-இல் 2 சேர்ப்பு): BO = 2.0."}, {"id": 153, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "N₂⁺ மற்றும் N₂⁻ ஆகிய இரண்டும் 2.5 என்ற சம பிணைப்புத் தரம் கொண்டிருந்தாலும், அவற்றின் நிலைப்புத்தன்மை ஒப்பீடு குறித்த சரியான கூற்று எது?", "opts": ["இரண்டும் முற்றிலும் சமமான நிலைப்புத்தன்மை கொண்டவை", "N₂⁻ ஆனது N₂⁺-ஐ விட அதிக நிலைப்புத்தன்மை கொண்டது, ஏனெனில் அதில் அதிக எலக்ட்ரான்கள் உள்ளன", "N₂⁺ டயா காந்தம் மற்றும் N₂⁻ பாரா காந்தம்", "N₂⁺ ஆனது N₂⁻-ஐ விட அதிக நிலைப்புத்தன்மை கொண்டது, ஏனெனில் N₂⁻-இல் எதிர்பிணைப்பு ஆர்பிட்டாலில் (π*2p) ஒரு கூடுதல் எலக்ட்ரான் உள்ளது"], "ans": 3, "exp": "N₂⁺-இல் N_a = 4; N₂⁻-இல் N_a = 5 (கூடுதல் எலக்ட்ரான் π*2p-இல் செல்கிறது). குறைந்த எதிர்பிணைப்பு எலக்ட்ரான்கள் கொண்ட N₂⁺ அதிக நிலைப்புத்தன்மை கொண்டது."}, {"id": 154, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "He₂ மூலக்கூறு தோன்றாது; ஆனால் He₂⁺ அயனி உருவாக வாய்ப்புள்ளதா? அதன் பிணைப்புத் தரம் மற்றும் காந்தப் பண்பு யாது?", "opts": ["ஆம்; BO = 0.5 மற்றும் பாரா காந்தம்", "ஆம்; BO = 1.0 மற்றும் டயா காந்தம்", "ஆம்; BO = 0.5 மற்றும் டயா காந்தம்", "இல்லை; BO = 0 மற்றும் டயா காந்தம்"], "ans": 0, "exp": "He₂⁺ (3 e⁻): (σ1s)²(σ*1s)¹. BO = ½(2−1) = 0.5 > 0. நேர்மறை BO கொண்டதால் He₂⁺ நிலையுள்ளதாகத் தோன்றலாம்; 1 தனித்த எலக்ட்ரான் உள்ளதால் பாரா காந்தம்."}, {"id": 155, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "NO, NO⁺, NO²⁺ மற்றும் NO⁻ ஆகிய இனங்களில் மிக அதிக பிணைப்பு வலிமையும் மிகக் குறைந்த பிணைப்பு நீளமும் கொண்ட இனம் எது?", "opts": ["NO⁺ (BO = 3.0)", "NO (BO = 2.5)", "NO⁻ (BO = 2.0)", "NO²⁺ (BO = 2.5)"], "ans": 0, "exp": "எலக்ட்ரான்கள் & BO: NO (15 e⁻, 2.5), NO⁺ (14 e⁻, 3.0), NO²⁺ (13 e⁻, 2.5), NO⁻ (16 e⁻, 2.0). அதிகபட்ச BO = 3.0 கொண்ட NO⁺ மிக அதிக பிணைப்பு வலிமையும் மிகக் குறைந்த பிணைப்பு நீளமும் கொண்டது."}, {"id": 156, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட எந்த மாற்றத்தில், பிணைப்புத் தரம் அதிகரிப்பதோடு மட்டுமல்லாமல், காந்தப் பண்பு பாரா காந்தத்திலிருந்து டயா காந்தமாக மாறுகிறது?", "opts": ["O₂ → O₂⁺", "NO → NO⁺", "N₂ → N₂⁺", "O₂ → O₂⁻"], "ans": 1, "exp": "NO (15 e⁻, BO = 2.5, பாரா) → NO⁺ (14 e⁻, BO = 3.0, டயா). BO அதிகரிக்கிறது மற்றும் பாரா → டயா மாற்றம் நிகழ்கிறது!"}, {"id": 157, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "கீழ்க்கண்ட எந்த மாற்றத்தில், பிணைப்புத் தரம் குறைந்து காந்தப் பண்பு பாரா காந்தத்திலிருந்து டயா காந்தமாக மாறுகிறது?", "opts": ["O₂ → O₂⁺", "N₂ → N₂⁻", "NO → NO⁺", "O₂ → O₂²⁻"], "ans": 3, "exp": "O₂ (16 e⁻, BO = 2.0, பாரா) → O₂²⁻ (18 e⁻, BO = 1.0, டயா). BO குறைந்து பாரா → டயா மாற்றம் நிகழ்கிறது."}, {"id": 158, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "O₂ மூலக்கூறில் (16 e⁻) உள்ள பிணைப்பு எலக்ட்ரான்கள் (N_b) மற்றும் எதிர்பிணைப்பு எலக்ட்ரான்கள் (N_a) ஆகியவற்றின் எண்ணிக்கை முறையே:", "opts": ["12 மற்றும் 4", "8 மற்றும் 8", "10 மற்றும் 6", "9 மற்றும் 7"], "ans": 2, "exp": "NCERT 4.8 (பக். 130–131): O₂-இல் N_b = 2(σ1s) + 2(σ2s) + 2(σ2p_z) + 4(π2p) = 10; N_a = 2(σ*1s) + 2(σ*2s) + 2(π*2p) = 6. BO = ½(10−6) = 2."}, {"id": 159, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "CO → CO⁺ + e⁻ என்ற மாற்றத்தில், CO-இன் பிணைப்புத் தரம் 3.0-இலிருந்து எவ்வாறு மாறுகிறது?", "opts": ["மாறாமல் 3.0 ஆகவே இருக்கும்", "3.0 இலிருந்து 4.0 ஆக அதிகரிக்கிறது", "3.0 இலிருந்து 1.5 ஆகக் குறைகிறது", "3.0 இலிருந்து 3.5 ஆக அதிகரிக்கிறது (பிறழும் ஆற்றல் வரிசையில் சற்று எதிர்பிணைப்புத் தன்மை கொண்ட σ2s* போன்ற HOMO-இலிருந்து எலக்ட்ரான் நீக்கப்படுவதால்) — ஆனால் எளிய ஹோமோநியூக்ளியர் MOT விதிப்படி 2.5 ஆகக் கணிக்கப்படும்; இவற்றில் CO-இன் சோதனைப் பிணைப்பு நீளம் CO⁺-இல் குறைவதால் BO = 3.5"], "ans": 3, "exp": "CO (112.8 pm) → CO⁺ (111.5 pm): CO-இன் HOMO சற்று எதிர்பிணைப்புத் தன்மை கொண்ட கார்பன் தனித்த இரட்டை ஆர்பிட்டால் என்பதால் எலக்ட்ரான் நீக்கத்தில் BO 3.0 → 3.5 ஆக உயர்ந்து பிணைப்பு நீளம் குறைகிறது (முக்கிய NEET உயர்நிலை வினா)."}, {"id": 160, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 4.20-இன் படி, இரு அணுக்களின் 2s மற்றும் 2p அணு ஆர்பிட்டால்கள் (மொத்தம் 8 அணு ஆர்பிட்டால்கள்) இணையும்போது உருவாகும் பிணைப்பு (BMO) மற்றும் எதிர்பிணைப்பு (ABMO) மூலக்கூறு ஆர்பிட்டால்களின் எண்ணிக்கை முறையே:", "opts": ["6 பிணைப்பு MOs மற்றும் 2 எதிர்பிணைப்பு MOs", "5 பிணைப்பு MOs மற்றும் 3 எதிர்பிணைப்பு MOs", "4 பிணைப்பு MOs (σ2s, σ2p_z, π2p_x, π2p_y) மற்றும் 4 எதிர்பிணைப்பு MOs (σ*2s, σ*2p_z, π*2p_x, π*2p_y)", "2 பிணைப்பு MOs மற்றும் 6 எதிர்பிணைப்பு MOs"], "ans": 2, "exp": "NCERT 4.7.4 (பக். 128): 8 அணு ஆர்பிட்டால்கள் இணைந்து 4 BMO-களையும் (σ2s, σ2p_z, π2p_x, π2p_y) 4 ABMO-களையும் (σ*2s, σ*2p_z, π*2p_x, π*2p_y) உருவாக்குகின்றன."}, {"id": 161, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "CN⁻, CN மற்றும் CN⁺ ஆகிய இனங்களின் பிணைப்புத் தரம் (BO) முறையே:", "opts": ["3.0, 2.0, 2.5", "3.0, 2.5, 2.0", "2.0, 2.5, 3.0", "2.5, 3.0, 2.0"], "ans": 1, "exp": "CN⁻ (14 e⁻) → BO = 3.0; CN (13 e⁻) → BO = 2.5; CN⁺ (12 e⁻) → BO = 2.0."}, {"id": 162, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கூற்று I & II", "q": "கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: சோதனைப்படி உறுதி செய்யப்பட்டபடி, B₂-இலிருந்து Ne₂ வரையிலான மூலக்கூறுகளில் (NCERT படம் 4.21), மிக அதிக பிணைப்பு ஆற்றலும் மிகக் குறைந்த பிணைப்பு நீளமும் கொண்ட மூலக்கூறு N₂ ஆகும்.\nகூற்று II: F₂ மூலக்கூறின் எலக்ட்ரான் அமைப்பு KK(σ2s)²(σ*2s)²(σ2p_z)²(π2p_x²=π2p_y²)(π*2p_x²=π*2p_y²) ஆகும்; இதன் பிணைப்புத் தரம் 1 மற்றும் இது டயா காந்தத்தன்மை கொண்டது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "NCERT படம் 4.21: N₂ (BO=3, 946 kJ mol⁻¹, 109 pm) மிக அதிக பிணைப்பு ஆற்றலும் மிகக் குறைந்த பிணைப்பு நீளமும் கொண்டது; F₂ (18 e⁻, BO=1, டயா காந்தம்)."}, {"id": 163, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "பின்வரும் எந்த இனங்களின் இணை ஒரே பிணைப்புத் தரத்தையும் ஒரே காந்தப் பண்பையும் கொண்டுள்ளது?", "opts": ["O₂ மற்றும் N₂", "B₂ மற்றும் C₂", "O₂²⁻ மற்றும் F₂", "NO⁺ மற்றும் O₂"], "ans": 2, "exp": "O₂²⁻ (18 e⁻) மற்றும் F₂ (18 e⁻) ஆகிய இரண்டும் BO = 1 மற்றும் டயா காந்தத்தன்மை கொண்டவை."}, {"id": 164, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "தவறான கூற்று", "q": "மூலக்கூறு ஆர்பிட்டால் கோட்பாட்டின்படி (MOT) கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["மூலக்கூறு ஆர்பிட்டால்களில் எலக்ட்ரான்கள் ஆஃப்பா தத்துவம், பவுலி தவிர்ப்புத் தத்துவம் மற்றும் ஹுண்ட் விதிப்படி நிரப்பப்படுகின்றன", "பின்னம் கொண்ட பிணைப்புத் தரம் (எ.கா. 0.5, 1.5, 2.5) கொண்ட இனங்கள் ஒருபோதும் நிலையுள்ளவையாக இருக்க முடியாது", "பிணைப்பு மூலக்கூறு ஆர்பிட்டாலில் எலக்ட்ரான் அடர்த்தி இரு அணுக்கருக்களுக்கிடையே குவிந்துள்ளதால் அணுக்கரு–அணுக்கரு விலக்கு மிகக் குறைவு", "எதிர்பிணைப்பு மூலக்கூறு ஆர்பிட்டாலில் எலக்ட்ரான்களுக்கிடையேயான விலக்கு, எலக்ட்ரான்–அணுக்கரு ஈர்ப்பை விட அதிகமாக உள்ளதால் ஆற்றல் உயர்கிறது"], "ans": 1, "exp": "NCERT 4.7.5: பிணைப்புத் தரம் நேர்மறையாக (> 0) இருந்தாலே (பின்னமாக இருந்தாலும், எ.கா. H₂⁺ = 0.5, O₂⁺ = 2.5, O₂⁻ = 1.5, NO = 2.5) அந்த இனம் நிலையுள்ளதாக இருக்கும்."}, {"id": 165, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "B₂, C₂, N₂, O₂ மற்றும் F₂ ஆகிய மூலக்கூறுகளில், சோதனை பிணைப்பு நீளத்தின் (NCERT படம் 4.21 & அட்டவணை 4.3) அடிப்படையில் சரியான இறங்கு வரிசை எது?", "opts": ["F₂ > B₂ > O₂ > C₂ > N₂", "N₂ > O₂ > C₂ > F₂ > B₂", "B₂ > C₂ > N₂ > O₂ > F₂", "B₂ (159 pm) > F₂ (144 pm) > C₂ (131 pm) > O₂ (121 pm) > N₂ (109 pm)"], "ans": 3, "exp": "NCERT படம் 4.21 & அட்டவணை 4.3: B₂ (BO=1, 159 pm) > F₂ (BO=1, 144 pm) > C₂ (BO=2, 131 pm) > O₂ (BO=2, 121 pm) > N₂ (BO=3, 109 pm)."}, {"id": 166, "sec": "4.7", "secName": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் கோட்பாடு (MOT)", "fmt": "கணக்கீடு", "q": "2s–2p கலப்பு (s–p mixing) நடைபெறவில்லை என்று கற்பனையாகக் கருதினால், கீழ்க்கண்ட எந்த இரு மூலக்கூறுகளின் காந்தப் பண்பு மாறுபடும்?", "opts": ["B₂ (பாரா → டயா) மற்றும் C₂ (டயா → பாரா)", "N₂ (டயா → பாரா) மற்றும் O₂ (பாரா → டயா)", "B₂ (பாரா → டயா) மற்றும் N₂ (டயா → பாரா)", "Li₂ (டயா → பாரா) மற்றும் F₂ (டயா → பாரா)"], "ans": 0, "exp": "s–p கலப்பு இல்லாவிட்டால் σ2p_z கீழே இருக்கும்: B₂ → (σ2p_z)² (டயா); C₂ → (σ2p_z)²(π2p_x¹ = π2p_y¹) (பாரா!). N₂-இல் 6 எலக்ட்ரான்களும் நிரம்புவதால் N₂ எப்போதும் டயா காந்தமாகவே இருக்கும்."}, {"id": 167, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "NCERT நுணுக்கம்", "q": "ஹைட்ரஜன் பிணைப்பின் வலிமை (magnitude of H-bonding) சேர்மத்தின் இயற்பியல் நிலையைப் பொறுத்து எவ்வாறு மாறுபடுகிறது? (NCERT 4.9.1)", "opts": ["திரவ நிலையில் மட்டுமே காணப்படும்; திண்ம மற்றும் வாயு நிலைகளில் இருக்காது", "அனைத்து இயற்பியல் நிலைகளிலும் சமமாக இருக்கும்", "திண்ம நிலையில் அதிகபட்சமாகவும், வாயு நிலையில் குறைந்தபட்சமாகவும் இருக்கும் (திண்மம் > திரவம் > வாயு)", "வாயு நிலையில் அதிகபட்சமாகவும், திண்ம நிலையில் குறைந்தபட்சமாகவும் இருக்கும்"], "ans": 2, "exp": "NCERT 4.9.1 (பக். 132): ஹைட்ரஜன் பிணைப்பின் அளவு திண்ம நிலையில் அதிகபட்சமாகவும் (maximum) வாயு நிலையில் குறைந்தபட்சமாகவும் (minimum) இருக்கும்."}, {"id": 168, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "கூற்று I & II", "q": "ஹைட்ரஜன் பிணைப்பு குறித்த கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: ஹைட்ரஜன் பிணைப்பு என்பது ஒரு மூலக்கூறின் ஹைட்ரஜன் அணுவை மற்றொரு மூலக்கூறின் அதிக எலக்ட்ரான் கவர்திறன் கொண்ட அணுவுடன் (F, O அல்லது N) பிணைக்கும் ஈர்ப்பு விசையாகும்.\nகூற்று II: ஹைட்ரஜன் பிணைப்பு வாண்டர்வால்ஸ் விசைகளை விட வலிமையானது, ஆனால் சகப்பிணைப்பை விட வலிமை குறைந்தது. (NCERT பயிற்சி 4.39)\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "NCERT 4.9 & பயிற்சி 4.39: சகப்பிணைப்பு > ஹைட்ரஜன் பிணைப்பு > வாண்டர்வால்ஸ் விசைகள். இரு கூற்றுகளும் சரியானவை."}, {"id": 169, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): நைட்ரஜனும் குளோரினும் ஏறத்தாழ சம எலக்ட்ரான் கவர்திறன் (≈ 3.0) கொண்டிருந்தாலும், NH₃ ஹைட்ரஜன் பிணைப்பை உருவாக்குகிறது, ஆனால் HCl உருவாக்குவதில்லை.\nகாரணம் (R): நைட்ரஜனின் அணு உருவளவு குளோரினை விட மிகச் சிறியதாக இருப்பதால், நைட்ரஜனின் மீது எலக்ட்ரான் அடர்த்தி அதிகமாகக் குவிந்து வலுவான நிலைமின் ஈர்ப்பை ஏற்படுத்துகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "ஹைட்ரஜன் பிணைப்பு உருவாக அதிக எலக்ட்ரான் கவர்திறனுடன் சிறிய அணு உருவளவும் அவசியம். Cl பெரிய உருவளவு கொண்டதால் HCl-இல் குறிப்பிடத்தக்க H-பிணைப்பு உருவாவதில்லை."}, {"id": 170, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 4.22-இல் காட்டப்பட்டுள்ள o-நைட்ரோபீனால் மூலக்கூறில் உள்ள ஹைட்ரஜன் பிணைப்பு எந்த வகையைச் சேர்ந்தது மற்றும் அதனால் ஏற்படும் விளைவு யாது?", "opts": ["அயனிப் பிணைப்பு; இது நீரில் முழுமையாகக் கரைய உதவுகிறது", "மூலக்கூறினுள் நிகழும் (Intramolecular) ஹைட்ரஜன் பிணைப்பு; இது o-நைட்ரோபீனாலுக்கு p-நைட்ரோபீனாலை விடக் குறைந்த கொதிநிலையையும் அதிக நீராவி ஆவியாகும் தன்மையையும் (steam volatility) அளிக்கிறது", "மூலக்கூறினுள் நிகழும் ஹைட்ரஜன் பிணைப்பு; இதில் H அணு இரு N அணுக்களுக்கிடையே அமைந்துள்ளது", "மூலக்கூறுகளுக்கு இடைப்பட்ட (Intermolecular) ஹைட்ரஜன் பிணைப்பு; இது o-நைட்ரோபீனாலின் கொதிநிலையை மிக அதிகமாக்குகிறது"], "ans": 1, "exp": "NCERT 4.9.2 (படம் 4.22): o-நைட்ரோபீனாலில் H அணு ஒரே மூலக்கூறில் உள்ள இரு O அணுக்களுக்கிடையே (–OH மற்றும் –NO₂) மூலக்கூறினுள் நிகழும் H-பிணைப்பை உருவாக்குகிறது; இதனால் மூலக்கூறு இணைதல் (association) தடுக்கப்பட்டு கொதிநிலை குறைந்து நீராவி ஆவியாகும் தன்மை அதிகரிக்கிறது."}, {"id": 171, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "பொருத்துக", "q": "பட்டியல் I-இல் உள்ள சேர்மங்களைப் பட்டியல் II-இல் உள்ள அவற்றின் ஹைட்ரஜன் பிணைப்பு வகையுடன் பொருத்துக:\nபட்டியல் I | பட்டியல் II\n(A) HF மற்றும் H₂O | (i) மூலக்கூறினுள் நிகழும் H-பிணைப்பு (Intramolecular)\n(B) o-நைட்ரோபீனால் | (ii) மூலக்கூறுகளுக்கு இடைப்பட்ட H-பிணைப்பு (Intermolecular)\n(C) p-நைட்ரோபீனால் | (iii) ஹைட்ரஜன் பிணைப்பு இல்லை\n(D) CH₄ மற்றும் H₂S | (iv) மூலக்கூறுகளுக்கு இடைப்பட்ட H-பிணைப்பு (அதிக கொதிநிலை)", "opts": ["(A)-(i), (B)-(ii), (C)-(iv), (D)-(iii)", "(A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)", "(A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)", "(A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)"], "ans": 3, "exp": "NCERT 4.9.2: HF, H₂O, ஆல்கஹால்கள், p-நைட்ரோபீனால் ஆகியவை மூலக்கூறுகளுக்கு இடைப்பட்ட H-பிணைப்பு; o-நைட்ரோபீனால் மூலக்கூறினுள் நிகழும் H-பிணைப்பு; CH₄, H₂S ஆகியவற்றில் H-பிணைப்பு இல்லை."}, {"id": 172, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஒரு தனித்த H–F···H–F பிணைப்பு ஒரு தனித்த O–H···O–H பிணைப்பை விட வலிமையானதாக இருந்தாலும், நீரின் (H₂O) கொதிநிலை (373 K) ஹைட்ரஜன் ஃபுளூரைடின் (HF) கொதிநிலையை (292.5 K) விட மிக அதிகமாக உள்ளது.\nகாரணம் (R): ஒவ்வொரு H₂O மூலக்கூறும் சராசரியாக 4 ஹைட்ரஜன் பிணைப்புகளை உருவாக்கி முப்பரிமாண வலையமைப்பை ஏற்படுத்துகிறது; ஆனால் HF மூலக்கூறு 2 ஹைட்ரஜன் பிணைப்புகளை மட்டுமே உருவாக்கி நேரியல்/வளைவுச் சங்கிலியாக அமைகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "H₂O-இல் 2 H அணுக்கள் + 2 தனித்த இரட்டைகள் உள்ளதால் ஒரு மூலக்கூறுக்கு 4 H-பிணைப்புகள் உருவாகின்றன; HF-இல் 1 H அணு மட்டுமே உள்ளதால் ஒரு மூலக்கூறுக்கு 2 H-பிணைப்புகளே உருவாகின்றன. எனவே H₂O-இன் கொதிநிலை > HF."}, {"id": 173, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "கணக்கீடு", "q": "16-ஆம் தொகுதி ஹைட்ரைடுகளின் கொதிநிலையின் சரியான ஏறுவரிசை எது?", "opts": ["H₂Te < H₂Se < H₂S < H₂O", "H₂S < H₂O < H₂Se < H₂Te", "H₂O < H₂S < H₂Se < H₂Te", "H₂S < H₂Se < H₂Te < H₂O"], "ans": 3, "exp": "மூலக்கூறு நிறை அதிகரிப்பதால் H₂S < H₂Se < H₂Te என்ற வரிசையில் வாண்டர்வால்ஸ் விசை அதிகரிக்கும்; ஆனால் வலுவான மூலக்கூறுகளுக்கு இடைப்பட்ட H-பிணைப்பு காரணமாக H₂O மிக அதிக கொதிநிலையைக் கொண்டுள்ளது."}, {"id": 174, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "கணக்கீடு", "q": "15-ஆம் தொகுதி மற்றும் 17-ஆம் தொகுதி ஹைட்ரைடுகளின் கொதிநிலையின் சரியான வரிசைகள் முறையே:", "opts": ["PH₃ < NH₃ < AsH₃ < SbH₃ மற்றும் HCl < HI < HBr < HF", "PH₃ < AsH₃ < NH₃ < SbH₃ மற்றும் HCl < HBr < HI < HF", "PH₃ < AsH₃ < SbH₃ < NH₃ மற்றும் HCl < HBr < HF < HI", "NH₃ < PH₃ < AsH₃ < SbH₃ மற்றும் HF < HCl < HBr < HI"], "ans": 1, "exp": "முக்கிய NEET விதிவிலக்கு: 15-ஆம் தொகுதியில் SbH₃-இன் அதிக மூலக்கூறு நிறையால் வாண்டர்வால்ஸ் விசை NH₃-இன் H-பிணைப்பை மிஞ்சுவதால் PH₃ < AsH₃ < NH₃ < SbH₃! 17-ஆம் தொகுதியில் HCl < HBr < HI < HF."}, {"id": 175, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): பனிக்கட்டியின் (Ice) அடர்த்தி திரவ நீரின் அடர்த்தியை விடக் குறைவாக இருப்பதால் பனிக்கட்டி நீரில் மிதக்கிறது.\nகாரணம் (R): பனிக்கட்டியில் உள்ள முப்பரிமாண நான்முகி ஹைட்ரஜன் பிணைப்பு வலையமைப்பு திறந்த கூண்டு போன்ற (open cage-like) அமைப்பை உருவாக்கி, அதிக வெற்றிடங்களைக் கொண்டிருப்பதால் கன அளவு அதிகரித்து அடர்த்தி குறைகிறது.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(A) மற்றும் (R) இரண்டும் சரியானவை; (R) என்பது (A)-க்கான சரியான விளக்கமாகும்", "(A) மற்றும் (R) இரண்டும் சரியானவை; ஆனால் (R) என்பது (A)-க்கான சரியான விளக்கமல்ல", "(A) சரியானது, ஆனால் (R) தவறானது", "(A) தவறானது, ஆனால் (R) சரியானது"], "ans": 0, "exp": "பனிக்கட்டியில் ஒவ்வொரு O அணுவும் நான்முகி வடிவில் 4 H அணுக்களால் (2 சகப்பிணைப்பு + 2 H-பிணைப்பு) சூழப்பட்டு திறந்த கூண்டு அமைப்பை உருவாக்குவதால் அடர்த்தி திரவ நீரை விடக் குறைகிறது."}, {"id": 176, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட சேர்மங்களில் எத்தனை சேர்மங்கள் 'மூலக்கூறினுள் நிகழும் ஹைட்ரஜன் பிணைப்பை' (Intramolecular H-bonding) உருவாக்குகின்றன?\no-நைட்ரோபீனால், சாலிசிலால்டிஹைடு (o-ஹைட்ராக்ஸிபென்சால்டிஹைடு), சாலிசிலிக் அமிலம், p-நைட்ரோபீனால், எத்தனால், நீர்ம HF", "opts": ["5", "2", "3", "4"], "ans": 2, "exp": "o-நைட்ரோபீனால், சாலிசிலால்டிஹைடு மற்றும் சாலிசிலிக் அமிலம் ஆகிய 3 சேர்மங்களும் 6-உறுப்பு வளையம் அமைத்து மூலக்கூறினுள் நிகழும் H-பிணைப்பை உருவாக்குகின்றன. p-நைட்ரோபீனால், எத்தனால், HF ஆகியவை மூலக்கூறுகளுக்கு இடைப்பட்ட H-பிணைப்பு."}, {"id": 177, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "NCERT நுணுக்கம்", "q": "HF மூலக்கூறுகளுக்கு இடையேயான ஹைட்ரஜன் பிணைப்பைக் குறிக்கும் சரியான குறியீட்டு முறை (NCERT 4.9) எது?", "opts": ["H=F=H=F (இரட்டைப் பிணைப்புகள்)", "---H^(δ+)–F^(δ-)---H^(δ+)–F^(δ-)---H^(δ+)–F^(δ-) (புள்ளிக் கோடு H-பிணைப்பையும், திடக் கோடு சகப்பிணைப்பையும் குறிக்கும்)", "---H^(δ-)–F^(δ+)---H^(δ-)–F^(δ+)--- (திடக் கோடு H-பிணைப்பைக் குறிக்கும்)", "H⁺–F⁻–H⁺–F⁻ (அனைத்தும் அயனிப் பிணைப்புகள்)"], "ans": 1, "exp": "NCERT 4.9 (பக். 131): ஹைட்ரஜன் பிணைப்பு புள்ளிக் கோட்டாலும் (---), சகப்பிணைப்பு திடக் கோட்டாலும் (–) குறிக்கப்படுகிறது; H மீது δ+ மற்றும் F மீது δ− மின்சுமை இருக்கும்."}, {"id": 178, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "கணக்கீடு", "q": "நீரில் (H₂O) ஒரு மூலக்கூறு அதிகபட்சமாக எத்தனை ஹைட்ரஜன் பிணைப்புகளை உருவாக்க முடியும், மேலும் KHF₂ சேர்மம் உருவாவதற்குக் காரணமான அயனி எது?", "opts": ["2 ஹைட்ரஜன் பிணைப்புகள்; H₂F⁺ அயனி", "3 ஹைட்ரஜன் பிணைப்புகள்; HF₂⁻ அயனி", "4 ஹைட்ரஜன் பிணைப்புகள்; HF₂⁻ அயனி ([F···H–F]⁻)", "4 ஹைட்ரஜன் பிணைப்புகள்; F₂²⁻ அயனி"], "ans": 2, "exp": "H₂O-இல் 2 H அணுக்கள் + 2 தனித்த இரட்டைகள் = 4 H-பிணைப்புகள். வலுவான H-பிணைப்பால் F⁻ + HF → [F···H–F]⁻ (HF₂⁻) உருவாவதால் KHF₂ சேர்மம் நிலையாக உள்ளது (KHCl₂ உருவாவதில்லை)."}, {"id": 179, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "தவறான கூற்று", "q": "ஹைட்ரஜன் பிணைப்பின் விளைவுகள் தொடர்பான கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["பாகுத்தன்மை (viscosity) மற்றும் பரப்பு இழுவிசை ஆகியவை மூலக்கூறுகளுக்கு இடைப்பட்ட H-பிணைப்பால் அதிகரிக்கின்றன", "அசிட்டிக் அமிலம் (CH₃COOH) பென்சீன் போன்ற முனைவற்ற கரைப்பான்களில் மூலக்கூறுகளுக்கு இடைப்பட்ட H-பிணைப்பால் இருபடியாக (dimer) உள்ளது", "எத்தனால் (C₂H₅OH) மற்றும் டைமெத்தில் ஈதர் (CH₃OCH₃) ஒரே மூலக்கூறு எடை கொண்டிருந்தாலும், H-பிணைப்பு காரணமாக எத்தனாலின் கொதிநிலை மிக அதிகம்", "மூலக்கூறினுள் நிகழும் ஹைட்ரஜன் பிணைப்பு எப்போதும் சேர்மத்தின் கொதிநிலையையும் நீரில் கரையும் தன்மையையும் அதிகரிக்கிறது"], "ans": 3, "exp": "மூலக்கூறினுள் நிகழும் H-பிணைப்பு (intramolecular) பிற மூலக்கூறுகளுடனும் நீருடனும் H-பிணைப்பு உருவாவதைத் தடுப்பதால் கொதிநிலையையும் நீரில் கரையும் தன்மையையும் குறைக்கிறது (அதிகரிக்காது)."}, {"id": 180, "sec": "4.9", "secName": "4.9 ஹைட்ரஜன் பிணைப்பு", "fmt": "கூற்று I & II", "q": "கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\nகூற்று I: ஹைட்ரஜன் பிணைப்பு என்பது அடிப்படையில் ஒரு நிலைமின் ஈர்ப்பு விசையாகும் (electrostatic force of attraction), இது H^(δ+)–X^(δ-) முனைவுற்ற மூலக்கூறுகளுக்கிடையே செயல்படுகிறது.\nகூற்று II: F–H···F, O–H···O மற்றும் N–H···N ஆகியவற்றின் ஹைட்ரஜன் பிணைப்பு வலிமையின் சரியான வரிசை: F–H···F > O–H···O > N–H···N ஆகும்.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரியானவை", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறானவை", "கூற்று I சரியானது, ஆனால் கூற்று II தவறானது", "கூற்று I தவறானது, ஆனால் கூற்று II சரியானது"], "ans": 0, "exp": "NCERT 4.9.1: ஹைட்ரஜன் பிணைப்பு முனைவுற்ற H^(δ+)–X^(δ-) மூலக்கூறுகளுக்கிடையேயான நிலைமின் ஈர்ப்பு விசையாகும். எலக்ட்ரான் கவர்திறன் F (4.0) > O (3.5) > N (3.0) என்பதால் H-பிணைப்பு வலிமை F–H···F > O–H···O > N–H···N."}];
+const SECTIONS = [{"id": "4.1", "label": "4.1 கோசல்–லூயிஸ் & எண்ம விதி"}, {"id": "4.2", "label": "4.2 அயனிப் பிணைப்பு & படிகக்கூடு என்தால்பி"}, {"id": "4.3", "label": "4.3 பிணைப்பு அளவுருக்கள் & இருமுனை"}, {"id": "4.4", "label": "4.4 VSEPR கோட்பாடு"}, {"id": "4.5", "label": "4.5 இணைதிறன் பிணைப்புக் கோட்பாடு"}, {"id": "4.6", "label": "4.6 இனக்கலப்பு (Hybridisation)"}, {"id": "4.7", "label": "4.7–4.8 மூலக்கூறு ஆர்பிட்டால் (MOT)"}, {"id": "4.9", "label": "4.9 ஹைட்ரஜன் பிணைப்பு"}];
+const CHAPTER_TA = "வேதிப் பிணைப்பு மற்றும் மூலக்கூறு அமைப்பு";
+const PART1_TITLE = "பகுதி 1 : வினா 1–90 (பிரிவு 4.1–4.4)";
+const PART2_TITLE = "பகுதி 2 : வினா 91–180 (பிரிவு 4.5–4.9)";
+
+const FORMATS = [...new Set(ALL_QUESTIONS.map(q => q.fmt))];
+
+let appMode = "exam";
+let selectedSecs = new Set();
+let selectedFmts = new Set();
+
+let activeTest = [];
+let userAnswers = [];
+let visited = [];
+let marked = [];
+let curIdx = 0;
+let timerInterval = null;
+let totalSeconds = 0;
+let remainingSeconds = 0;
+let testTitle = "";
+let testSubmitted = false;
+
+function initLobby() {
+  const secWrap = document.getElementById("secChips");
+  SECTIONS.forEach(s => {
+    const cnt = ALL_QUESTIONS.filter(q => q.sec === s.id).length;
+    const btn = document.createElement("button");
+    btn.className = "filter-chip";
+    btn.textContent = `${s.label} (${cnt})`;
+    btn.onclick = () => {
+      if (selectedSecs.has(s.id)) { selectedSecs.delete(s.id); btn.classList.remove("selected"); }
+      else { selectedSecs.add(s.id); btn.classList.add("selected"); }
+      updateCustomCount();
+    };
+    secWrap.appendChild(btn);
+  });
+
+  const fmtWrap = document.getElementById("fmtChips");
+  FORMATS.forEach(f => {
+    const cnt = ALL_QUESTIONS.filter(q => q.fmt === f).length;
+    const btn = document.createElement("button");
+    btn.className = "filter-chip";
+    btn.textContent = `${f} (${cnt})`;
+    btn.onclick = () => {
+      if (selectedFmts.has(f)) { selectedFmts.delete(f); btn.classList.remove("selected"); }
+      else { selectedFmts.add(f); btn.classList.add("selected"); }
+      updateCustomCount();
+    };
+    fmtWrap.appendChild(btn);
+  });
+  updateCustomCount();
+}
+
+function getCustomFilteredPool() {
+  return ALL_QUESTIONS.filter(q => {
+    const secOk = selectedSecs.size === 0 || selectedSecs.has(q.sec);
+    const fmtOk = selectedFmts.size === 0 || selectedFmts.has(q.fmt);
+    return secOk && fmtOk;
+  });
+}
+
+function updateCustomCount() {
+  const n = getCustomFilteredPool().length;
+  document.getElementById("customMatchCount").textContent = `பொருந்தும் வினாக்கள்: ${n}`;
+}
+
+function clearCustomFilters() {
+  selectedSecs.clear();
+  selectedFmts.clear();
+  document.querySelectorAll("#secChips .filter-chip, #fmtChips .filter-chip").forEach(b => b.classList.remove("selected"));
+  updateCustomCount();
+}
+
+function setMode(m) {
+  appMode = m;
+  document.getElementById("modeExamBtn").classList.toggle("active", m === "exam");
+  document.getElementById("modePracticeBtn").classList.toggle("active", m === "practice");
+}
+
+function shuffleArr(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function prepareQuestion(q, doShuffleOpts) {
+  const indexed = q.opts.map((text, idx) => ({ text, isCorrect: idx === q.ans }));
+  const finalOpts = doShuffleOpts ? shuffleArr(indexed) : indexed;
+  return {
+    ...q,
+    opts: finalOpts.map(o => o.text),
+    ans: finalOpts.findIndex(o => o.isCorrect)
+  };
+}
+
+function startPreset(type, count) {
+  let pool = [];
+  let title = "";
+  let forceShuffle = false;
+  if (type === "random") {
+    pool = shuffleArr(ALL_QUESTIONS).slice(0, count);
+    title = `சீரற்ற ${count} வினாக்கள் — ${CHAPTER_TA} NEET தேர்வு`;
+    forceShuffle = true;
+  } else if (type === "all") {
+    pool = ALL_QUESTIONS.slice();
+    title = `முழு அத்தியாயம் (அனைத்து ${ALL_QUESTIONS.length} வினாக்கள்) — ${CHAPTER_TA}`;
+  } else if (type === "part1") {
+    const mid = Math.ceil(ALL_QUESTIONS.length / 2);
+    pool = ALL_QUESTIONS.slice(0, mid);
+    title = PART1_TITLE;
+  } else if (type === "part2") {
+    const mid = Math.ceil(ALL_QUESTIONS.length / 2);
+    pool = ALL_QUESTIONS.slice(mid);
+    title = PART2_TITLE;
+  }
+  launchTest(pool, title, forceShuffle);
+}
+
+function startCustomTest() {
+  const pool = getCustomFilteredPool();
+  if (pool.length === 0) { alert("தேர்ந்தெடுத்த வடிகட்டிகளுக்குப் பொருந்தும் வினாக்கள் இல்லை."); return; }
+  launchTest(pool, `தனிப்பயன் ${CHAPTER_TA} தேர்வு (${pool.length} வினாக்கள்)`, false);
+}
+
+function launchTest(rawPool, title, forceShuffle) {
+  const doShuffleQs = forceShuffle || document.getElementById("shuffleQsChk").checked;
+  const doShuffleOpts = document.getElementById("shuffleOptsChk").checked;
+  const ordered = doShuffleQs ? shuffleArr(rawPool) : rawPool.slice();
+  activeTest = ordered.map(q => prepareQuestion(q, doShuffleOpts));
+  userAnswers = new Array(activeTest.length).fill(null);
+  visited = new Array(activeTest.length).fill(false);
+  marked = new Array(activeTest.length).fill(false);
+  curIdx = 0;
+  testTitle = title;
+  testSubmitted = false;
+
+  totalSeconds = activeTest.length * 60;
+  remainingSeconds = totalSeconds;
+
+  document.getElementById("lobbyScreen").classList.add("hidden");
+  document.getElementById("resultScreen").classList.add("hidden");
+  document.getElementById("examScreen").classList.remove("hidden");
+  document.getElementById("homeBtn").classList.remove("hidden");
+  document.getElementById("submitTopBtn").classList.remove("hidden");
+  document.getElementById("timerDisplay").classList.remove("hidden");
+  document.getElementById("progressStrip").classList.remove("hidden");
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.add("hidden");
+
+  startTimer();
+  renderQuestion();
+  renderPalette();
+}
+
+function startTimer() {
+  clearInterval(timerInterval);
+  updateTimerUI();
+  timerInterval = setInterval(() => {
+    remainingSeconds--;
+    updateTimerUI();
+    if (remainingSeconds <= 0) {
+      clearInterval(timerInterval);
+      if (appMode === "exam") submitTest(true);
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  const s = Math.max(0, remainingSeconds);
+  const mins = Math.floor(s / 60);
+  const secs = s % 60;
+  el.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+  el.classList.toggle("low", appMode === "exam" && s <= 120);
+}
+
+function renderQuestion() {
+  visited[curIdx] = true;
+  const q = activeTest[curIdx];
+  document.getElementById("qNumBadge").textContent = `வினா ${curIdx + 1} / ${activeTest.length}`;
+  document.getElementById("qSecBadge").textContent = q.secName;
+  document.getElementById("qFmtBadge").textContent = q.fmt;
+  document.getElementById("qText").innerHTML = q.q;
+  const pf = document.getElementById("progressFill");
+  if (pf) pf.style.width = `${Math.round(((curIdx + 1) / activeTest.length) * 100)}%`;
+  const mMark = document.getElementById("mMarkBtn");
+  if (mMark) mMark.textContent = marked[curIdx] ? "★ குறித்தது" : "☆ குறி";
+
+  const list = document.getElementById("optionsList");
+  list.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+  const picked = userAnswers[curIdx];
+
+  q.opts.forEach((optText, i) => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    if (appMode === "practice" && picked !== null) {
+      if (i === q.ans) btn.classList.add("correct");
+      else if (i === picked) btn.classList.add("wrong");
+    } else if (picked === i) {
+      btn.classList.add("selected");
+    }
+    btn.innerHTML = `<span class="opt-key">${letters[i]}</span><span>${optText}</span>`;
+    btn.onclick = () => selectOption(i);
+    list.appendChild(btn);
+  });
+
+  const expEl = document.getElementById("practiceExp");
+  if (appMode === "practice" && picked !== null) {
+    const isRight = picked === q.ans;
+    expEl.className = "exp-box" + (isRight ? "" : " wrong-exp");
+    expEl.innerHTML = `<b>${isRight ? "சரியான விடை! (+4)" : "தவறான விடை (-1) • சரியான விடை: (" + letters[q.ans] + ")"}</b><br>${q.exp}`;
+    expEl.classList.remove("hidden");
+  } else {
+    expEl.classList.add("hidden");
+  }
+  renderPalette();
+}
+
+function selectOption(i) {
+  if (appMode === "practice" && userAnswers[curIdx] !== null) return;
+  userAnswers[curIdx] = i;
+  renderQuestion();
+}
+
+function clearResponse() {
+  userAnswers[curIdx] = null;
+  renderQuestion();
+}
+
+function markAndNext() {
+  marked[curIdx] = !marked[curIdx];
+  if (curIdx < activeTest.length - 1) curIdx++;
+  renderQuestion();
+}
+
+function nextQuestion() {
+  if (curIdx < activeTest.length - 1) { curIdx++; renderQuestion(); }
+}
+
+function prevQuestion() {
+  if (curIdx > 0) { curIdx--; renderQuestion(); }
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let ansCount = 0;
+  activeTest.forEach((_, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    if (idx === curIdx) btn.classList.add("current");
+    const hasAns = userAnswers[idx] !== null;
+    if (hasAns) ansCount++;
+    if (hasAns && marked[idx]) btn.classList.add("ans-marked");
+    else if (marked[idx]) btn.classList.add("marked");
+    else if (hasAns) btn.classList.add("answered");
+    else if (visited[idx]) btn.classList.add("not-answered");
+    btn.textContent = idx + 1;
+    btn.onclick = () => { curIdx = idx; toggleOmrDrawer(false); renderQuestion(); window.scrollTo({top: 0, behavior: 'smooth'}); };
+    grid.appendChild(btn);
+  });
+  document.getElementById("omrSummary").textContent = `${ansCount} / ${activeTest.length} விடையளித்தது`;
+  const mOmr = document.getElementById("mOmrBtn");
+  if (mOmr) mOmr.textContent = `OMR (${ansCount}/${activeTest.length})`;
+}
+
+function toggleOmrDrawer(open) {
+  const card = document.getElementById("paletteCard");
+  const back = document.getElementById("omrBackdrop");
+  if (card) card.classList.toggle("open", open);
+  if (back) back.classList.toggle("open", open);
+}
+
+function submitTest(auto = false) {
+  if (!auto && !confirm("தேர்வைச் சமர்ப்பித்து மதிப்பெண் மற்றும் விளக்கங்களைப் பார்க்கவா?")) return;
+  clearInterval(timerInterval);
+  testSubmitted = true;
+
+  let correct = 0, wrong = 0, skip = 0;
+  const secStats = {};
+  const fmtStats = {};
+
+  activeTest.forEach((q, idx) => {
+    if (!secStats[q.secName]) secStats[q.secName] = { c: 0, t: 0 };
+    if (!fmtStats[q.fmt]) fmtStats[q.fmt] = { c: 0, t: 0 };
+    secStats[q.secName].t++;
+    fmtStats[q.fmt].t++;
+
+    const u = userAnswers[idx];
+    if (u === null) skip++;
+    else if (u === q.ans) { correct++; secStats[q.secName].c++; fmtStats[q.fmt].c++; }
+    else wrong++;
+  });
+
+  const score = correct * 4 - wrong;
+  const maxScore = activeTest.length * 4;
+  const attempted = correct + wrong;
+  const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
+  const spent = Math.max(0, totalSeconds - remainingSeconds);
+  const spentStr = `${Math.floor(spent / 60)} நி ${spent % 60} வி`;
+
+  document.getElementById("examScreen").classList.add("hidden");
+  document.getElementById("submitTopBtn").classList.add("hidden");
+  document.getElementById("timerDisplay").classList.add("hidden");
+  document.getElementById("progressStrip").classList.add("hidden");
+  toggleOmrDrawer(false);
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.remove("hidden");
+  document.getElementById("resultScreen").classList.remove("hidden");
+
+  document.getElementById("resultTitle").textContent = testTitle;
+  document.getElementById("resultSubtitle").textContent = `NEET-UG மதிப்பெண் முறை (+4 / -1 / 0) • பயன்முறை: ${appMode === "exam" ? "தேர்வு" : "உடனடிப் பயிற்சி"}`;
+  document.getElementById("resScore").textContent = `${score} / ${maxScore}`;
+  document.getElementById("resMax").textContent = `NEET மதிப்பெண் (${Math.round((Math.max(0,score)/maxScore)*100)}%)`;
+  document.getElementById("resAccuracy").textContent = `${accuracy}%`;
+  document.getElementById("resCorrect").textContent = correct;
+  document.getElementById("resWrong").textContent = wrong;
+  document.getElementById("resSkip").textContent = skip;
+  document.getElementById("resTime").textContent = spentStr;
+  document.getElementById("retryWrongBtn").classList.toggle("hidden", wrong === 0);
+
+  renderBars("secAnalytics", secStats);
+  renderBars("fmtAnalytics", fmtStats);
+  renderReviewList("all");
+}
+
+function renderBars(containerId, statsObj) {
+  const el = document.getElementById(containerId);
+  el.innerHTML = "";
+  Object.keys(statsObj).sort().forEach(k => {
+    const { c, t } = statsObj[k];
+    const pct = Math.round((c / t) * 100);
+    el.innerHTML += `
+      <div class="bar-row">
+        <div class="bar-top"><span>${k}</span><span>${c}/${t} (${pct}%)</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div>
+      </div>`;
+  });
+}
+
+function filterReview(mode, btn) {
+  document.querySelectorAll("#resultScreen .filter-chip").forEach(b => b.classList.remove("selected"));
+  if (btn) btn.classList.add("selected");
+  renderReviewList(mode);
+}
+
+function renderReviewList(filter) {
+  const letters = ["A", "B", "C", "D"];
+  const wrap = document.getElementById("reviewList");
+  wrap.innerHTML = "";
+  let shown = 0;
+  activeTest.forEach((q, idx) => {
+    const u = userAnswers[idx];
+    const status = u === null ? "skip" : (u === q.ans ? "correct" : "wrong");
+    if (filter === "wrong" && status !== "wrong") return;
+    if (filter === "skip" && status !== "skip") return;
+    if (filter === "correct" && status !== "correct") return;
+    if (filter === "marked" && !marked[idx]) return;
+    shown++;
+
+    const statusBadge = status === "correct"
+      ? `<span class="badge" style="background:var(--primary-soft);color:var(--primary);">சரி (+4)</span>`
+      : status === "wrong"
+      ? `<span class="badge" style="background:var(--danger-soft);color:var(--danger);">தவறு (-1)</span>`
+      : `<span class="badge marks">தவிர்த்தது (0)</span>`;
+
+    const optsHtml = q.opts.map((o, i) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:13.5px;border:1px solid var(--border);";
+      if (i === q.ans) style += "background:var(--primary-soft);border-color:var(--primary);font-weight:700;";
+      else if (i === u) style += "background:var(--danger-soft);border-color:var(--danger);";
+      return `<div style="${style}"><b>(${letters[i]})</b> ${o}${i === q.ans ? " ✓" : (i === u ? " ✗ (உங்கள் விடை)" : "")}</div>`;
+    }).join("");
+
+    wrap.innerHTML += `
+      <div class="review-item rev-${status}">
+        <div class="q-badges" style="margin-bottom:8px;">
+          <span class="badge qnum">வினா ${idx + 1}</span>
+          <span class="badge sec">${q.secName}</span>
+          <span class="badge fmt">${q.fmt}</span>
+          ${statusBadge}
+        </div>
+        <div class="q-text" style="font-size:14px; margin-bottom:8px;">${q.q}</div>
+        ${optsHtml}
+        <div class="exp-box" style="margin-top:8px; margin-bottom:0;"><b>NCERT விளக்கம்:</b> ${q.exp}</div>
+      </div>`;
+  });
+  if (shown === 0) {
+    wrap.innerHTML = `<div style="color:var(--muted); padding:14px; text-align:center;">இந்தப் பிரிவில் வினாக்கள் இல்லை.</div>`;
+  }
+}
+
+function retryWrongOnly() {
+  const wrongIds = new Set();
+  activeTest.forEach((q, idx) => {
+    if (userAnswers[idx] !== null && userAnswers[idx] !== q.ans) wrongIds.add(q.id);
+  });
+  const pool = ALL_QUESTIONS.filter(q => wrongIds.has(q.id));
+  if (pool.length > 0) launchTest(pool, `தவறான வினாக்கள் மறுபயிற்சி (${pool.length} வினாக்கள்)`, true);
+}
+
+function confirmGoHome() {
+  if (!testSubmitted && !confirm("தற்போதைய தேர்விலிருந்து வெளியேறி முகப்புக்குச் செல்லவா?")) return;
+  goHome();
+}
+
+function goHome() {
+  clearInterval(timerInterval);
+  document.getElementById("examScreen").classList.add("hidden");
+  document.getElementById("resultScreen").classList.add("hidden");
+  document.getElementById("homeBtn").classList.add("hidden");
+  document.getElementById("submitTopBtn").classList.add("hidden");
+  document.getElementById("timerDisplay").classList.add("hidden");
+  document.getElementById("progressStrip").classList.add("hidden");
+  toggleOmrDrawer(false);
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.remove("hidden");
+  document.getElementById("lobbyScreen").classList.remove("hidden");
+}
+
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+  document.getElementById("themeBtn").textContent = document.body.classList.contains("dark") ? "ஒளிப் பயன்முறை" : "இருண்ட பயன்முறை";
+}
+
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("examScreen").classList.contains("hidden")) return;
+  const k = e.key.toLowerCase();
+  if (k === "arrowright") nextQuestion();
+  else if (k === "arrowleft") prevQuestion();
+  else if (k === "m") markAndNext();
+  else if (["1","a"].includes(k)) selectOption(0);
+  else if (["2","b"].includes(k)) selectOption(1);
+  else if (["3","c"].includes(k)) selectOption(2);
+  else if (["4","d"].includes(k)) selectOption(3);
+});
+
+initLobby();
+</script>
+</body>
+</html>

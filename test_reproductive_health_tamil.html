@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET-UG இனப்பெருக்க நலன் (அத்தியாயம் 3) — முழுமையான NCERT வரி-வரி தேர்வு (180 வினாக்கள்)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface2: #f8fafc;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --primary: #15803d;
+    --primary-dark: #14532d;
+    --primary-soft: #dcfce7;
+    --accent: #d97706;
+    --accent-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --purple: #7c3aed;
+    --purple-soft: #ede9fe;
+    --blue: #2563eb;
+    --blue-soft: #dbeafe;
+    --shadow: 0 4px 16px rgba(15, 23, 42, 0.07);
+    --radius: 12px;
+    --font-display: 'Baloo Thambi 2', 'Noto Sans Tamil', 'Nirmala UI', sans-serif;
+    --font-body: 'Noto Sans Tamil', 'Nirmala UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  body.dark {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+    --primary: #22c55e;
+    --primary-dark: #16a34a;
+    --primary-soft: rgba(34, 197, 94, 0.16);
+    --accent: #f59e0b;
+    --accent-soft: rgba(245, 158, 11, 0.16);
+    --danger: #f87171;
+    --danger-soft: rgba(248, 113, 113, 0.16);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.16);
+    --blue: #60a5fa;
+    --blue-soft: rgba(96, 165, 250, 0.16);
+    --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+  h1, h2, h3, .section-title, .brand-badge, .score-val {
+    font-family: var(--font-display);
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, #14532d 0%, #166534 100%);
+    color: #fff;
+    padding: 12px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-badge {
+    background: #f59e0b; color: #111827; font-weight: 800; font-size: 12.5px;
+    padding: 3px 10px; border-radius: 6px; letter-spacing: 0.4px;
+  }
+  .brand h1 { margin: 0; font-size: 18px; font-weight: 700; }
+  .top-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pill-btn {
+    font-family: var(--font-body);
+    background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.28);
+    padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 12.5px; font-weight: 600;
+    transition: background 0.15s;
+  }
+  .pill-btn:hover { background: rgba(255,255,255,0.25); }
+  .pill-btn.danger { background: #dc2626; border-color: #ef4444; }
+  .pill-btn.danger:hover { background: #b91c1c; }
+  .timer-pill {
+    background: #0f172a; color: #fbbf24; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 15px; font-weight: 700; padding: 5px 12px; border-radius: 8px;
+    border: 1px solid rgba(251,191,36,0.45);
+  }
+  .timer-pill.low { background: #7f1d1d; color: #fecaca; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.65; } }
+
+  .container { max-width: 1220px; margin: 0 auto; padding: 20px 16px 40px; }
+  .hidden { display: none !important; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow);
+    margin-bottom: 18px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #14532d 0%, #15803d 65%, #0f766e 100%);
+    color: #fff; border: none; padding: 24px 28px;
+  }
+  .hero h2 { margin: 0 0 6px; font-size: 25px; font-weight: 800; }
+  .hero p { margin: 0; color: #dcfce7; font-size: 14px; }
+  .stat-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .stat-chip {
+    background: rgba(255,255,255,0.16); padding: 5px 12px; border-radius: 999px;
+    font-size: 12.5px; font-weight: 600;
+  }
+
+  .section-title {
+    font-size: 17px; font-weight: 700; margin: 0 0 12px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .preset-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 12px;
+  }
+  .preset-card {
+    font-family: var(--font-body);
+    background: var(--surface2); border: 1.5px solid var(--border);
+    border-radius: 10px; padding: 15px; cursor: pointer; text-align: left;
+    transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
+    color: var(--text);
+  }
+  .preset-card:hover {
+    transform: translateY(-2px); border-color: var(--primary);
+    box-shadow: 0 6px 16px rgba(21,128,61,0.14);
+  }
+  .preset-tag {
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px;
+    border-radius: 999px; background: var(--primary-soft); color: var(--primary);
+    margin-bottom: 6px;
+  }
+  .preset-tag.amber { background: var(--accent-soft); color: var(--accent); }
+  .preset-tag.purple { background: var(--purple-soft); color: var(--purple); }
+  .preset-card h3 { margin: 2px 0 4px; font-size: 16.5px; }
+  .preset-card .meta { font-size: 12px; color: var(--muted); }
+
+  .controls-row {
+    display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px;
+  }
+  .toggle-group {
+    display: inline-flex; background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 8px; overflow: hidden;
+  }
+  .toggle-btn {
+    font-family: var(--font-body);
+    border: none; background: transparent; color: var(--muted); padding: 8px 14px;
+    font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }
+  .toggle-btn.active { background: var(--primary); color: #fff; }
+  .check-label {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 13px;
+    font-weight: 600; cursor: pointer; color: var(--text);
+  }
+  .chip-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .filter-chip {
+    font-family: var(--font-body);
+    background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+    padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    cursor: pointer; transition: all 0.12s;
+  }
+  .filter-chip.selected { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .btn {
+    font-family: var(--font-body);
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+    padding: 9px 16px; border-radius: 8px; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: all 0.14s;
+  }
+  .btn:hover { border-color: var(--primary); }
+  .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .btn.primary:hover { background: var(--primary-dark); }
+  .btn.purple { background: var(--purple); border-color: var(--purple); color: #fff; }
+  .btn.amber { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+  .exam-layout { display: grid; grid-template-columns: 1fr 295px; gap: 18px; align-items: start; }
+  @media (max-width: 900px) { .exam-layout { grid-template-columns: 1fr; } }
+  .q-header {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px; padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 14px;
+  }
+  .q-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .badge { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
+  .badge.qnum { background: var(--primary); color: #fff; font-size: 12.5px; }
+  .badge.sec { background: var(--blue-soft); color: var(--blue); }
+  .badge.fmt { background: var(--accent-soft); color: var(--accent); }
+  .badge.marks { background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
+
+  .q-text { font-size: 15px; line-height: 1.8; margin-bottom: 16px; white-space: pre-line; }
+  .match-tbl { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 13.5px; }
+  .match-tbl th, .match-tbl td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+  .match-tbl th { background: var(--surface2); font-weight: 700; }
+
+  .options-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .opt-btn {
+    font-family: var(--font-body);
+    display: flex; align-items: flex-start; gap: 12px; width: 100%;
+    text-align: left; background: var(--surface2); border: 1.5px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; cursor: pointer; color: var(--text);
+    font-size: 14px; line-height: 1.6; transition: all 0.12s;
+  }
+  .opt-btn:hover { border-color: var(--primary); }
+  .opt-key {
+    flex: 0 0 26px; height: 26px; border-radius: 50%;
+    background: var(--surface); border: 1.5px solid var(--border);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 12.5px; color: var(--muted);
+  }
+  .opt-btn.selected { border-color: var(--blue); background: var(--blue-soft); }
+  .opt-btn.selected .opt-key { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .opt-btn.correct { border-color: var(--primary); background: var(--primary-soft); }
+  .opt-btn.correct .opt-key { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .opt-btn.wrong { border-color: var(--danger); background: var(--danger-soft); }
+  .opt-btn.wrong .opt-key { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+  .exp-box {
+    background: var(--primary-soft); border-left: 4px solid var(--primary);
+    border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; font-size: 13.5px; line-height: 1.7;
+  }
+  .exp-box.wrong-exp { background: var(--accent-soft); border-left-color: var(--accent); }
+  .q-footer {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    padding-top: 12px; border-top: 1px solid var(--border);
+  }
+
+  .palette-card { position: sticky; top: 72px; }
+  .palette-legend {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+    font-size: 11px; color: var(--muted); margin-bottom: 12px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .dot.ans { background: #16a34a; }
+  .dot.notans { background: #dc2626; }
+  .dot.mark { background: #7c3aed; }
+  .dot.unvis { background: #cbd5e1; }
+  .palette-grid {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+    max-height: 360px; overflow-y: auto; padding-right: 2px;
+  }
+  .pal-btn {
+    border: 1.5px solid var(--border); background: var(--surface2); color: var(--text);
+    border-radius: 7px; padding: 7px 0; font-size: 12.5px; font-weight: 700;
+    cursor: pointer; position: relative;
+  }
+  .pal-btn.current { outline: 2px solid var(--blue); outline-offset: 1px; }
+  .pal-btn.answered { background: #16a34a; border-color: #15803d; color: #fff; }
+  .pal-btn.not-answered { background: #dc2626; border-color: #b91c1c; color: #fff; }
+  .pal-btn.marked { background: #7c3aed; border-color: #6d28d9; color: #fff; }
+  .pal-btn.ans-marked { background: #4f46e5; border-color: #4338ca; color: #fff; }
+  .pal-btn.ans-marked::after {
+    content: ""; position: absolute; right: 3px; bottom: 3px;
+    width: 6px; height: 6px; border-radius: 50%; background: #4ade80;
+  }
+
+  .score-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
+    margin-bottom: 18px;
+  }
+  .score-box {
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px; text-align: center;
+  }
+  .score-val { font-size: 25px; font-weight: 800; line-height: 1.2; }
+  .score-lbl { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 3px; }
+  .analytics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 820px) { .analytics-grid { grid-template-columns: 1fr; } }
+  .bar-row { margin-bottom: 9px; }
+  .bar-top { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 600; margin-bottom: 3px; }
+  .bar-track { height: 8px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--primary); border-radius: 999px; }
+
+  .review-item {
+    border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+    margin-bottom: 12px; background: var(--surface2);
+  }
+  .review-item.rev-correct { border-left: 4px solid var(--primary); }
+  .review-item.rev-wrong { border-left: 4px solid var(--danger); }
+  .review-item.rev-skip { border-left: 4px solid var(--muted); }
+
+  @media print {
+    .topbar, .palette-card, .q-footer, .no-print, .mobile-bottom-bar, .omr-backdrop, .progress-strip { display: none !important; }
+    body { background: #fff; color: #000; }
+    .card, .review-item { box-shadow: none; break-inside: avoid; }
+  }
+
+  /* Thin live progress bar */
+  .progress-strip {
+    height: 4px; width: 100%; background: rgba(21,128,61,0.16);
+    position: sticky; top: 52px; z-index: 45;
+  }
+  .progress-strip-fill {
+    height: 100%; width: 0%; background: linear-gradient(90deg, #16a34a, #f59e0b);
+    transition: width 0.2s ease;
+  }
+
+  /* Mobile Bottom Action Bar & OMR Drawer (hidden on desktop) */
+  .mobile-bottom-bar { display: none; }
+  .omr-backdrop { display: none; }
+  .omr-close-btn { display: none; }
+
+  html, body { overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
+
+  @media (max-width: 900px) {
+    .exam-layout { grid-template-columns: 1fr; gap: 12px; }
+    .palette-card {
+      display: none;
+      position: fixed; left: 0; right: 0; bottom: 0; top: auto;
+      z-index: 120; margin: 0;
+      border-radius: 18px 18px 0 0;
+      max-height: 78vh;
+      overflow-y: auto;
+      box-shadow: 0 -10px 32px rgba(0,0,0,0.35);
+      animation: slideUp 0.2s ease-out;
+    }
+    .palette-card.open { display: block; }
+    .omr-backdrop.open {
+      display: block; position: fixed; inset: 0;
+      background: rgba(15, 23, 42, 0.55); z-index: 110;
+    }
+    .omr-close-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+      border-radius: 8px; padding: 4px 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+
+    .mobile-bottom-bar {
+      display: grid; grid-template-columns: 1fr 1fr 1fr 1.25fr; gap: 6px;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
+      background: var(--surface); border-top: 1.5px solid var(--border);
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      box-shadow: 0 -4px 16px rgba(15,23,42,0.12);
+    }
+    .mobile-bottom-bar .m-btn {
+      font-family: var(--font-body);
+      border: 1px solid var(--border); background: var(--surface2); color: var(--text);
+      border-radius: 9px; padding: 10px 4px; font-size: 12px; font-weight: 700;
+      cursor: pointer; text-align: center; white-space: nowrap;
+    }
+    .mobile-bottom-bar .m-btn.m-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .mobile-bottom-bar .m-btn.m-purple { background: var(--purple-soft); border-color: var(--purple); color: var(--purple); }
+    .mobile-bottom-bar .m-btn.m-omr { background: var(--blue-soft); border-color: var(--blue); color: var(--blue); }
+
+    #examScreen { padding-bottom: 84px; }
+    .q-footer { display: none; }
+  }
+
+  @media (max-width: 640px) {
+    .topbar { padding: 9px 12px; gap: 8px; flex-wrap: nowrap; }
+    .brand { min-width: 0; flex: 1; gap: 7px; }
+    .brand-badge { font-size: 10.5px; padding: 2px 7px; flex-shrink: 0; }
+    .brand h1 {
+      font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .top-actions { gap: 6px; flex-shrink: 0; flex-wrap: nowrap; }
+    .pill-btn { padding: 5px 8px; font-size: 11.5px; }
+    #themeBtn { display: none; }
+    .timer-pill { font-size: 13px; padding: 4px 8px; }
+    .progress-strip { top: 44px; }
+
+    .container { padding: 12px 10px 36px; }
+    .card { padding: 14px 13px; border-radius: 12px; margin-bottom: 12px; }
+    .hero { padding: 16px 14px; }
+    .hero h2 { font-size: 18.5px; line-height: 1.3; }
+    .hero p { font-size: 12.8px; line-height: 1.55; }
+    .stat-strip { gap: 6px; margin-top: 10px; }
+    .stat-chip { font-size: 11px; padding: 4px 9px; }
+
+    .section-title { font-size: 15.5px; }
+    .controls-row { flex-direction: column; align-items: stretch; gap: 10px; }
+    .toggle-group { flex-direction: column; width: 100%; }
+    .toggle-btn { width: 100%; padding: 10px 12px; font-size: 12.5px; text-align: center; }
+
+    .preset-grid { grid-template-columns: 1fr; gap: 10px; }
+    .preset-card { padding: 13px 14px; }
+    .preset-card h3 { font-size: 15.5px; }
+    .filter-chip { padding: 7px 11px; font-size: 12px; }
+
+    .q-header { padding-bottom: 9px; margin-bottom: 10px; }
+    .badge { font-size: 11px; padding: 3px 7px; }
+    .q-text { font-size: 14.5px; line-height: 1.75; margin-bottom: 13px; }
+    .match-tbl { display: block; overflow-x: auto; font-size: 12.5px; }
+    .match-tbl th, .match-tbl td { padding: 6px 8px; }
+
+    .options-list { gap: 9px; }
+    .opt-btn { padding: 12px 12px; font-size: 14px; min-height: 52px; border-radius: 11px; }
+    .opt-key { flex: 0 0 25px; height: 25px; font-size: 12px; }
+
+    .score-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .score-box { padding: 11px 8px; }
+    .score-val { font-size: 20px; }
+    .score-lbl { font-size: 11px; }
+    .review-item { padding: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="brand-badge">NEET-UG தமிழ்</span>
+    <h1>அத்தியாயம் 3 : இனப்பெருக்க நலன் — முழுமையான NCERT வரி-வரி தேர்வு (180 வினாக்கள்)</h1>
+  </div>
+  <div class="top-actions">
+    <span id="timerDisplay" class="timer-pill hidden">00:00</span>
+    <button id="homeBtn" class="pill-btn hidden" onclick="confirmGoHome()">முகப்பு</button>
+    <button id="submitTopBtn" class="pill-btn danger hidden" onclick="submitTest()">சமர்ப்பி</button>
+    <a href="index.html" id="hubLinkBtn" class="pill-btn" style="text-decoration:none;">← Hub</a>
+    <button class="pill-btn" onclick="toggleTheme()" id="themeBtn">இருண்ட பயன்முறை</button>
+  </div>
+</div>
+<div id="progressStrip" class="progress-strip hidden"><div id="progressFill" class="progress-strip-fill"></div></div>
+
+<!-- ==================== முகப்புத் திரை ==================== -->
+<div id="lobbyScreen" class="container">
+  <div class="card hero">
+    <h2>NCERT வகுப்பு 12 உயிரியல் — அத்தியாயம் 3 : இனப்பெருக்க நலன் (Reproductive Health)</h2>
+    <p>தமிழ்நாடு பாடநூல் (TNSCERT) கலைச்சொற்களுடன் அத்தியாயம் 3-இன் ஒவ்வொரு வரி, அனைத்துக் கருத்தடை முறைகள், MTP 2017 திருத்தச் சட்டம், STIs, ART (IVF, ZIFT, IUT, GIFT, ICSI, AI), சுருக்கம் மற்றும் பயிற்சிகள் (1–12) உள்ளடக்கிய 180 மிகக் கடினமான NEET-UG வினாக்கள்.</p>
+    <div class="stat-strip">
+      <span class="stat-chip">180 முழுமையான NCERT வரி-வரி வினாக்கள்</span>
+      <span class="stat-chip">100% பாடப் பகுதி + அனைத்துப் படங்கள் + பயிற்சிகள்</span>
+      <span class="stat-chip">NEET மதிப்பெண்: +4 / -1 / 0</span>
+      <span class="stat-chip">முழுப் பாடம் (3.1 – 3.5)</span>
+      <span class="stat-chip">இணையமில்லாமல் இயங்கும் HTML</span>
+    </div>
+  </div>
+
+  <!-- தேர்வு முறை -->
+  <div class="card">
+    <div class="section-title">1. தேர்வு முறை மற்றும் விருப்பங்களைத் தேர்ந்தெடுக்கவும்</div>
+    <div class="controls-row">
+      <div class="toggle-group">
+        <button id="modeExamBtn" class="toggle-btn active" onclick="setMode('exam')">NEET தேர்வு முறை (+4 / -1, நேரம், OMR)</button>
+        <button id="modePracticeBtn" class="toggle-btn" onclick="setMode('practice')">உடனடிப் பயிற்சி முறை (நேரடி விடை &amp; விளக்கம்)</button>
+      </div>
+      <label class="check-label"><input type="checkbox" id="shuffleOptsChk" checked> A/B/C/D விருப்பங்களைக் கலக்குக</label>
+      <label class="check-label"><input type="checkbox" id="shuffleQsChk" checked> வினா வரிசையைக் கலக்குக</label>
+    </div>
+  </div>
+
+  <!-- விரைவுத் தேர்வுகள் -->
+  <div class="card">
+    <div class="section-title">2. விரைவுத் தொடக்கம் — சீரற்ற (Random) &amp; பகுதி வாரியான தேர்வுகள்</div>
+    <div class="preset-grid">
+      <button class="preset-card" onclick="startPreset('random', 25)">
+        <span class="preset-tag">சீரற்ற தேர்வு</span>
+        <h3>சீரற்ற 25 வினாக்கள் (Random 25)</h3>
+        <div class="meta">100 மதிப்பெண் • 25 நிமிடம் • 3.1 – 3.5 அனைத்துப் பிரிவுகளும்</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('random', 50)">
+        <span class="preset-tag">சீரற்ற தேர்வு</span>
+        <h3>சீரற்ற 50 வினாக்கள் (Random 50)</h3>
+        <div class="meta">200 மதிப்பெண் • 50 நிமிடம் • NEET உயிரியல் பிரிவு அளவு</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('random', 100)">
+        <span class="preset-tag amber">மெகா தேர்வு</span>
+        <h3>சீரற்ற 100 வினாக்கள் (Random 100)</h3>
+        <div class="meta">400 மதிப்பெண் • 100 நிமிடம் • முழுமையான ஆழ்பயிற்சி</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('all', ALL_QUESTIONS.length)">
+        <span class="preset-tag purple">முழு அத்தியாயம் (100%)</span>
+        <h3>முழுப் பாடம் (அனைத்து 180 வினாக்கள்)</h3>
+        <div class="meta">720 மதிப்பெண் • 180 நிமிடம் • ஒரு வரியும் விடுபடாமல்</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('part1', 0)">
+        <span class="preset-tag amber">பகுதி 1</span>
+        <h3>பகுதி 1 : வினா 1–90 (பிரிவு 3.1–3.2)</h3>
+        <div class="meta">இனப்பெருக்க நலன் உத்திகள், மக்கள்தொகை & அனைத்துக் கருத்தடை முறைகள்</div>
+      </button>
+      <button class="preset-card" onclick="startPreset('part2', 0)">
+        <span class="preset-tag amber">பகுதி 2</span>
+        <h3>பகுதி 2 : வினா 91–180 (பிரிவு 3.3–3.5)</h3>
+        <div class="meta">மருத்துவக் கருக்கலைப்பு (MTP), பால்வினைத் தொற்றுகள் (STIs), மலட்டுத்தன்மை & ART</div>
+      </button>
+    </div>
+  </div>
+
+  <!-- தனிப்பயன் தேர்வு -->
+  <div class="card">
+    <div class="section-title">3. தலைப்பு மற்றும் வினா வடிவம் சார்ந்த தனிப்பயன் தேர்வு</div>
+    <div style="font-size:13px; color:var(--muted); margin-bottom:8px; font-weight:600;">NCERT பிரிவைத் தேர்ந்தெடுக்கவும் (எதுவும் தேர்வு செய்யாவிட்டால் முழுப் பாடம்):</div>
+    <div id="secChips" class="chip-wrap"></div>
+
+    <div style="font-size:13px; color:var(--muted); margin-bottom:8px; font-weight:600;">NEET வினா வடிவத்தைத் தேர்ந்தெடுக்கவும் (எதுவும் தேர்வு செய்யாவிட்டால் அனைத்து வடிவங்களும்):</div>
+    <div id="fmtChips" class="chip-wrap"></div>
+
+    <div class="controls-row" style="margin-top:12px; margin-bottom:0;">
+      <span id="customMatchCount" style="font-size:13.5px; font-weight:700; color:var(--primary);">பொருந்தும் வினாக்கள்: 180</span>
+      <button class="btn primary" onclick="startCustomTest()">தேர்ந்தெடுத்த வினாக்களில் தேர்வைத் தொடங்கு</button>
+      <button class="btn" onclick="clearCustomFilters()">வடிகட்டிகளை நீக்கு</button>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== தேர்வுத் திரை ==================== -->
+<div id="examScreen" class="container hidden">
+  <div class="exam-layout">
+    <div class="card">
+      <div class="q-header">
+        <div class="q-badges">
+          <span id="qNumBadge" class="badge qnum">வினா 1 / 25</span>
+          <span id="qSecBadge" class="badge sec"></span>
+          <span id="qFmtBadge" class="badge fmt"></span>
+        </div>
+        <span class="badge marks">+4 / -1</span>
+      </div>
+
+      <div id="qText" class="q-text"></div>
+      <div id="optionsList" class="options-list"></div>
+      <div id="practiceExp" class="exp-box hidden"></div>
+
+      <div class="q-footer">
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn" onclick="prevQuestion()">← முந்தையது</button>
+          <button class="btn" onclick="clearResponse()">அழி</button>
+          <button class="btn purple" onclick="markAndNext()">மறுபரிசீலனைக் குறியிட்டு அடுத்து</button>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn primary" onclick="nextQuestion()">சேமித்து அடுத்து →</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="omrBackdrop" class="omr-backdrop" onclick="toggleOmrDrawer(false)"></div>
+    <div id="paletteCard" class="card palette-card">
+      <div class="section-title" style="justify-content:space-between;">
+        <span>OMR வினாப் பலகை</span>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="omrSummary" style="font-size:12px; color:var(--muted);">0 / 25</span>
+          <button class="omr-close-btn" onclick="toggleOmrDrawer(false)">✕ மூடு</button>
+        </div>
+      </div>
+      <div class="palette-legend">
+        <div class="leg-item"><span class="dot ans"></span> விடையளித்தது</div>
+        <div class="leg-item"><span class="dot notans"></span> விடையளிக்காதது</div>
+        <div class="leg-item"><span class="dot mark"></span> மறுபரிசீலனை</div>
+        <div class="leg-item"><span class="dot unvis"></span> பார்க்காதது</div>
+      </div>
+      <div id="paletteGrid" class="palette-grid"></div>
+      <button class="btn danger" style="width:100%; margin-top:14px;" onclick="submitTest()">தேர்வை முடித்துச் சமர்ப்பி</button>
+      <div style="font-size:11px; color:var(--muted); margin-top:8px; text-align:center;">
+        குறுக்குவழி: A–D / 1–4 தேர்வு • ← / → நகர்வு • M குறியீடு
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Mobile Bottom Action Bar -->
+  <div class="mobile-bottom-bar">
+    <button class="m-btn" onclick="prevQuestion()">← முன்பு</button>
+    <button class="m-btn m-purple" id="mMarkBtn" onclick="markAndNext()">★ குறி</button>
+    <button class="m-btn m-omr" id="mOmrBtn" onclick="toggleOmrDrawer(true)">OMR</button>
+    <button class="m-btn m-primary" onclick="nextQuestion()">அடுத்து →</button>
+  </div>
+</div>
+
+<!-- ==================== மதிப்பெண் & பகுப்பாய்வுத் திரை ==================== -->
+<div id="resultScreen" class="container hidden">
+  <div class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+      <div>
+        <h2 style="margin:0;" id="resultTitle">NEET-UG மதிப்பெண் அட்டை</h2>
+        <div style="font-size:13px; color:var(--muted);" id="resultSubtitle"></div>
+      </div>
+      <div class="no-print" style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn amber" id="retryWrongBtn" onclick="retryWrongOnly()">தவறான வினாக்களை மட்டும் மீண்டும் எழுது</button>
+        <button class="btn" onclick="window.print()">அச்சிடு (Print)</button>
+        <button class="btn primary" onclick="goHome()">புதிய தேர்வு</button>
+      </div>
+    </div>
+
+    <div class="score-grid">
+      <div class="score-box"><div class="score-val" id="resScore" style="color:var(--primary);">0</div><div class="score-lbl" id="resMax">NEET மதிப்பெண்</div></div>
+      <div class="score-box"><div class="score-val" id="resAccuracy" style="color:var(--blue);">0%</div><div class="score-lbl">துல்லியம் (Accuracy)</div></div>
+      <div class="score-box"><div class="score-val" id="resCorrect" style="color:#16a34a;">0</div><div class="score-lbl">சரி (+4)</div></div>
+      <div class="score-box"><div class="score-val" id="resWrong" style="color:#dc2626;">0</div><div class="score-lbl">தவறு (-1)</div></div>
+      <div class="score-box"><div class="score-val" id="resSkip" style="color:var(--muted);">0</div><div class="score-lbl">தவிர்த்தவை (0)</div></div>
+      <div class="score-box"><div class="score-val" id="resTime" style="color:var(--accent);">0:00</div><div class="score-lbl">எடுத்துக்கொண்ட நேரம்</div></div>
+    </div>
+
+    <div class="analytics-grid">
+      <div>
+        <div class="section-title">பிரிவு வாரியான துல்லியம் (3.1 – 3.5)</div>
+        <div id="secAnalytics"></div>
+      </div>
+      <div>
+        <div class="section-title">வினா வடிவம் வாரியான துல்லியம்</div>
+        <div id="fmtAnalytics"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+      <div class="section-title" style="margin:0;">விரிவான NCERT விடை &amp; விளக்கப் பார்வை</div>
+      <div class="chip-wrap no-print" style="margin:0;">
+        <button class="filter-chip selected" onclick="filterReview('all', this)">அனைத்தும்</button>
+        <button class="filter-chip" onclick="filterReview('wrong', this)">தவறானவை மட்டும்</button>
+        <button class="filter-chip" onclick="filterReview('skip', this)">தவிர்த்தவை</button>
+        <button class="filter-chip" onclick="filterReview('correct', this)">சரியானவை</button>
+        <button class="filter-chip" onclick="filterReview('marked', this)">மறுபரிசீலனை</button>
+      </div>
+    </div>
+    <div id="reviewList"></div>
+  </div>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"id": 1, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "NCERT நுணுக்கம்", "q": "உலக சுகாதார நிறுவனத்தின் (WHO) வரையறையின்படி, 'இனப்பெருக்க நலன்' (Reproductive Health) என்பது இனப்பெருக்கத்தின் எந்தெந்த அம்சங்களில் முழுமையான நலத்தைக் குறிக்கிறது?", "opts": ["உடல், உணர்ச்சி, நடத்தை மற்றும் சமூக அம்சங்கள்", "உடல், பொருளாதார, உணர்ச்சி மற்றும் சமூக அம்சங்கள்", "உடல், மனநல, மரபணு மற்றும் நடத்தை அம்சங்கள்", "உடல், சமூக, கலாச்சார மற்றும் கல்வி அம்சங்கள்"], "ans": 0, "exp": "WHO வரையறையின்படி இனப்பெருக்க நலன் என்பது உடல் (physical), உணர்ச்சி (emotional), நடத்தை (behavioural) மற்றும் சமூக (social) ஆகிய நான்கு அம்சங்களிலும் முழுமையான நலத்தைக் குறிக்கும்."}, {"id": 2, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஒரு சமுதாயத்தில் உள்ள மக்கள் உடல்ரீதியாகவும் செயல்பாட்டுரீதியாகவும் இயல்பான இனப்பெருக்க உறுப்புகளைப் பெற்றிருந்தால் மட்டுமே அச்சமுதாயம் இனப்பெருக்க நலமுள்ளதாகக் கருதப்படும்.\nகாரணம் (R): இனப்பெருக்க நலன் என்பது வெறும் இனப்பெருக்க உறுப்புகளின் இயல்பான செயல்பாட்டைத் தாண்டி, பாலியல் தொடர்பான அனைத்து அம்சங்களிலும் இயல்பான உணர்ச்சி மற்றும் நடத்தை சார்ந்த தொடர்புகளையும் உள்ளடக்கியது.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 3, "exp": "உடல் மற்றும் செயல்பாட்டு நலம் மட்டுமே போதாது; இயல்பான உணர்ச்சி மற்றும் நடத்தை சார்ந்த தொடர்புகளும் இருந்தால்தான் ஒரு சமுதாயம் இனப்பெருக்க நலமுள்ளதாகக் கருதப்படும். எனவே A தவறு, R சரி."}, {"id": 3, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "காலவரிசை", "q": "இந்தியாவில் இனப்பெருக்க நலனை ஒரு சமூக இலக்காக அடைய தேசிய அளவில் தொடங்கப்பட்ட 'குடும்பக் கட்டுப்பாடு' (Family Planning) திட்டம் எந்த ஆண்டில் தொடங்கப்பட்டது?", "opts": ["1947", "1951", "1971", "1981"], "ans": 1, "exp": "தேசிய அளவில் 'குடும்பக் கட்டுப்பாடு' திட்டங்களை 1951-ஆம் ஆண்டில் தொடங்கிய உலகின் முதல் நாடுகளில் இந்தியாவும் ஒன்றாகும்."}, {"id": 4, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று I & II", "q": "கூற்று I: 1951-இல் தொடங்கப்பட்ட குடும்பக் கட்டுப்பாட்டுத் திட்டங்களின் மேம்படுத்தப்பட்ட விரிவான வடிவமே தற்போது 'இனப்பெருக்க மற்றும் குழந்தை நலப் பாதுகாப்புத் திட்டங்கள்' (RCH) என்ற பெயரில் செயல்படுகிறது.\nகூற்று II: RCH திட்டங்களின் முக்கியப் பணிகள் மக்களிடையே விழிப்புணர்வு ஏற்படுத்துவதும், இனப்பெருக்க நலமுள்ள சமுதாயத்தை உருவாக்க வசதிகள் மற்றும் ஆதரவு வழங்குவதும் ஆகும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "NCERT பிரிவு 3.1-இன்படி குடும்பக் கட்டுப்பாட்டுத் திட்டத்தின் மேம்படுத்தப்பட்ட வடிவமே RCH ஆகும். விழிப்புணர்வு மற்றும் வசதி/ஆதரவு வழங்குதல் இதன் இரு முக்கியப் பணிகள்."}, {"id": 5, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "பல கூற்றுகள்", "q": "இனப்பெருக்க நலன் தொடர்பான விழிப்புணர்வை மக்களிடையே பரப்புவதில் பங்கு வகிப்பவை குறித்து கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\n(a) ஒலி-ஒளி (Audio-visual) மற்றும் அச்சு ஊடகங்கள் மூலம் அரசு மற்றும் அரசு சாரா நிறுவனங்கள் விழிப்புணர்வு ஏற்படுத்துகின்றன.\n(b) பெற்றோர், நெருங்கிய உறவினர்கள், ஆசிரியர்கள் மற்றும் நண்பர்கள் இத்தகவல்களைப் பரப்புவதில் முக்கியப் பங்கு வகிக்கின்றனர்.\n(c) பள்ளிகளில் பாலியல் கல்வி (Sex education) வழங்குவது இளம் பருவத்தினரிடையே மூடநம்பிக்கைகள் மற்றும் தவறான கருத்துகளைத் தவிர்க்க உதவுகிறது.\n(d) பள்ளிகளில் பாலியல் கல்வி என்பது வெறும் கருத்தடை சாதனங்களைப் பற்றி மட்டுமே போதிக்கிறது.\nமேற்கண்டவற்றுள் எத்தனை கூற்றுகள் சரியானவை?", "opts": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி"], "ans": 2, "exp": "(a), (b), (c) ஆகிய மூன்றும் சரி. (d) தவறு — பாலியல் கல்வி இனப்பெருக்க உறுப்புகள், வளரிளம் பருவ மாற்றங்கள், பாதுகாப்பான சுகாதாரப் பாலியல் பழக்கங்கள், STDs, AIDS போன்றவற்றையும் கற்பிக்கிறது."}, {"id": 6, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "NCERT நுணுக்கம்", "q": "பனிக்குடத் துளைப்பு (Amniocentesis) சோதனையில் கருவின் எதைப் பகுப்பாய்வு செய்து மரபணுக் குறைபாடுகள் கண்டறியப்படுகின்றன?", "opts": ["தாயின் இரத்தத்திலுள்ள கருவின் செல்கள் மட்டுமே", "வளரும் கருவைச் சூழ்ந்துள்ள பனிக்குடத் திரவத்தில் உள்ள கருவின் செல்கள் மற்றும் கரைந்துள்ள பொருட்கள்", "நஞ்சுக்கொடியின் வெளிப்புறக் கோரியானிக் சவ்வு செல்கள் மட்டுமே", "கருவின் தொப்புள்கொடி இரத்தத்தில் உள்ள ஹீமோகுளோபின் மட்டுமே"], "ans": 1, "exp": "பனிக்குடத் துளைப்பில் வளரும் கருவின் பனிக்குடத் திரவம் (amniotic fluid) சிறிதளவு எடுக்கப்பட்டு, அதிலுள்ள கருவின் செல்கள் (fetal cells) மற்றும் கரைந்துள்ள பொருட்கள் (dissolved substances) பகுப்பாய்வு செய்யப்படுகின்றன."}, {"id": 7, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "பல கூற்றுகள்", "q": "பனிக்குடத் துளைப்பு (Amniocentesis) மூலம் கீழ்க்கண்ட எந்தெந்த மரபணுக் குறைபாடுகளைக் கண்டறியலாம் என NCERT-இல் நேரடியாகக் குறிப்பிடப்பட்டுள்ளது?\n(1) டவுன் நோய்க்குறி (Down syndrome)\n(2) ஹீமோபீலியா (Haemophilia)\n(3) அரிவாள் செல் இரத்தச்சோகை (Sickle-cell anaemia)\n(4) மஞ்சள் காமாலை (Jaundice)\nசரியான தொகுப்பைத் தேர்ந்தெடுக்கவும்:", "opts": ["(1) மற்றும் (2) மட்டும்", "(1), (2) மற்றும் (3) மட்டும்", "(2), (3) மற்றும் (4) மட்டும்", "(1), (2), (3) மற்றும் (4)"], "ans": 1, "exp": "NCERT பக்கம் 42-இல் பனிக்குடத் துளைப்பு மூலம் டவுன் நோய்க்குறி, ஹீமோபீலியா, அரிவாள் செல் இரத்தச்சோகை போன்ற மரபணுக் குறைபாடுகள் மற்றும் கருவின் உயிர்வாழும் திறனைக் கண்டறியலாம் எனக் கூறப்பட்டுள்ளது. மஞ்சள் காமாலை மரபணுக் குறைபாடு அல்ல."}, {"id": 8, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): இந்தியாவில் பாலினம் கண்டறிவதற்காகப் பனிக்குடத் துளைப்பு (Amniocentesis) செய்வதற்குச் சட்டப்பூர்வத் தடை (Statutory ban) விதிக்கப்பட்டுள்ளது.\nகாரணம் (R): அதிகரித்து வரும் பெண் சிசுக்கொலையை (Female foeticide) சட்டரீதியாகத் தடுப்பதே இத்தடையின் முக்கிய நோக்கமாகும்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "பெண் சிசுக்கொலையைச் சட்டப்பூர்வமாகத் தடுப்பதற்காகவே பாலினம் கண்டறியப் பனிக்குடத் துளைப்புப் பயன்படுத்தப்படுவது தடை செய்யப்பட்டுள்ளது."}, {"id": 9, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "தவறான கூற்று", "q": "'சஹேலி' (Saheli) குறித்த கீழ்க்கண்ட கூற்றுகளில் தவறானதைத் தேர்ந்தெடுக்கவும்:", "opts": ["இது பெண்களுக்கான ஒரு புதிய வாய்வழி கருத்தடை மாத்திரையாகும்", "இது லக்னோவில் உள்ள மத்திய மருந்து ஆராய்ச்சி நிறுவனத்தின் (CDRI) விஞ்ஞானிகளால் உருவாக்கப்பட்டது", "இது ஸ்டீராய்டு ஹார்மோன்களைக் கொண்ட தினசரி உட்கொள்ளும் மாத்திரையாகும்", "இது மிகக் குறைந்த பக்கவிளைவுகளையும் அதிக கருத்தடைத் திறனையும் கொண்டுள்ளது"], "ans": 2, "exp": "சஹேலி ஒரு ஸ்டீராய்டு அல்லாத (non-steroidal), வாரத்திற்கு ஒருமுறை ('once a week') உட்கொள்ளும் மாத்திரையாகும். எனவே ஸ்டீராய்டு தினசரி மாத்திரை என்பது தவறு."}, {"id": 10, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "பொருத்துக", "q": "பட்டியல் I-ஐ பட்டியல் II உடன் சரியாகப் பொருத்துக:\nபட்டியல் I:\nA. RCH\nB. CDRI\nC. பனிக்குடத் துளைப்பு\nD. குடும்பக் கட்டுப்பாடு\nபட்டியல் II:\n1. லக்னோவில் சஹேலி உருவாக்கம்\n2. 1951-இல் இந்தியாவில் தொடக்கம்\n3. கருவின் மரபணுக் குறைபாடுகள் சோதனை\n4. இனப்பெருக்க மற்றும் குழந்தை நலப் பாதுகாப்புத் திட்டம்", "opts": ["A-4, B-1, C-3, D-2", "A-4, B-3, C-1, D-2", "A-2, B-1, C-3, D-4", "A-1, B-4, C-2, D-3"], "ans": 0, "exp": "RCH = இனப்பெருக்க மற்றும் குழந்தை நலப் பாதுகாப்புத் திட்டம் (4); CDRI = லக்னோ (1); பனிக்குடத் துளைப்பு = மரபணுக் குறைபாடுகள் சோதனை (3); குடும்பக் கட்டுப்பாடு = 1951 (2)."}, {"id": 11, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "பல கூற்றுகள்", "q": "ஒரு சமுதாயத்தில் இனப்பெருக்க நலன் மேம்பட்டுள்ளது என்பதைக் குறிக்கும் குறியீடுகள் (Indicators) எவை?\n(i) மருத்துவ உதவியுடன் கூடிய பிரசவங்களின் எண்ணிக்கை அதிகரிப்பு\n(ii) தாய்மார்கள் இறப்பு விகிதம் (MMR) மற்றும் சிசு இறப்பு விகிதம் (IMR) குறைதல்\n(iii) சிறிய குடும்பங்களைக் கொண்ட தம்பதியரின் எண்ணிக்கை அதிகரிப்பு\n(iv) பால்வினை நோய்களை (STDs) முன்கூட்டியே கண்டறிதல் மற்றும் குணப்படுத்துதல் மேம்படுதல்\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(i) மற்றும் (ii) மட்டும்", "(i), (ii) மற்றும் (iii) மட்டும்", "(ii), (iii) மற்றும் (iv) மட்டும்", "(i), (ii), (iii) மற்றும் (iv) அனைத்தும்"], "ans": 3, "exp": "NCERT பக்கம் 43-இன்படி மேற்கண்ட நான்குமே சமுதாயத்தில் இனப்பெருக்க நலன் மேம்பட்டுள்ளதற்கான தெளிவான குறியீடுகளாகும்."}, {"id": 12, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "NCERT நுணுக்கம்", "q": "பனிக்குடத் துளைப்பு (Amniocentesis) சோதனையில் கருவின் பாலினம் எவ்வாறு கண்டறியப்படுகிறது?", "opts": ["பனிக்குடத் திரவத்தில் உள்ள ஹார்மோன் அளவை அளவிடுவதன் மூலம்", "பனிக்குடத் திரவத்தில் உள்ள கருவின் செல்களின் குரோமோசோம் அமைப்பை (Chromosomal pattern / Barr body) ஆராய்வதன் மூலம்", "கருவின் இதயத் துடிப்பு வேகத்தை அளவிடுவதன் மூலம்", "தாயின் இரத்த அணுக்களின் வடிவத்தை ஆராய்வதன் மூலம்"], "ans": 1, "exp": "பனிக்குடத் திரவத்தில் உள்ள கருவின் செல்களின் குரோமோசோம் அமைப்பை (XX அல்லது XY) ஆராய்வதன் மூலம் கருவின் பாலினமும் மரபணுக் குறைபாடுகளும் கண்டறியப்படுகின்றன."}, {"id": 13, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று I & II", "q": "கூற்று I: இனப்பெருக்க நலத் திட்டங்களை வெற்றிகரமாகச் செயல்படுத்த வலுவான உள்கட்டமைப்பு வசதிகள், தொழில்முறை நிபுணத்துவம் மற்றும் பொருள் உதவி (material support) ஆகியவை அவசியம்.\nகாரணம் / கூற்று II: இவை கர்ப்பம், பிரசவம், STDs, கருக்கலைப்பு, கருத்தடை, மாதவிடாய் பிரச்சனைகள் மற்றும் மலட்டுத்தன்மை போன்றவற்றிற்கு மருத்துவ உதவி வழங்க இன்றியமையாதவை.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "வலுவான உள்கட்டமைப்பு, தொழில்முறை நிபுணத்துவம் மற்றும் பொருள் உதவி ஆகிய மூன்றும் மருத்துவப் பராமரிப்பு வழங்க அவசியம் என்று NCERT பிரிவு 3.1 வலியுறுத்துகிறது."}, {"id": 14, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "பல கூற்றுகள்", "q": "கருவுறுதல் திறனுள்ள தம்பதியர் மற்றும் திருமண வயதுடையோருக்கு வழங்கப்பட வேண்டிய கல்வியில் NCERT குறிப்பிடும் அம்சங்கள் எவை?\n1. கிடைக்கும் பிறப்புக் கட்டுப்பாட்டு முறைகள்\n2. கர்ப்பிணித் தாய்மார்களின் பராமரிப்பு மற்றும் பிரசவத்திற்குப் பிந்தைய தாய்-சேய் பராமரிப்பு\n3. தாய்ப்பாலின் முக்கியத்துவம்\n4. ஆண் மற்றும் பெண் குழந்தைகளுக்குச் சம வாய்ப்புகள்\nசரியானதைத் தேர்ந்தெடுக்கவும்:", "opts": ["1 மற்றும் 2 மட்டும்", "1, 2 மற்றும் 3 மட்டும்", "2, 3 மற்றும் 4 மட்டும்", "1, 2, 3 மற்றும் 4 அனைத்தும்"], "ans": 3, "exp": "இந்நான்கும் விரும்பிய அளவிலான சமூகப் பொறுப்புள்ள ஆரோக்கியமான குடும்பங்களை உருவாக்க அவசியமான கல்வி அம்சங்களாக NCERT-இல் குறிப்பிடப்பட்டுள்ளன."}, {"id": 15, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "தவறான கூற்று", "q": "பனிக்குடத் துளைப்பு (Amniocentesis) தொடர்பாக கீழ்க்கண்டவற்றில் எது தவறான கூற்று?", "opts": ["இதன் மூலம் டவுன் நோய்க்குறி போன்ற குரோமோசோம் கோளாறுகளைக் கண்டறியலாம்", "கருவின் உயிர்வாழும் திறனை (survivability of the foetus) மதிப்பிட இது பயன்படுகிறது", "இந்தியாவில் பனிக்குடத் துளைப்பு முற்றிலுமாக எந்தவொரு மருத்துவக் காரணத்திற்கும் தடை செய்யப்பட்டுள்ளது", "பெண் சிசுக்கொலையைத் தடுக்க பாலினம் கண்டறிவதற்கான பனிக்குடத் துளைப்பு சட்டப்பூர்வமாகத் தடை செய்யப்பட்டுள்ளது"], "ans": 2, "exp": "பனிக்குடத் துளைப்பு முற்றிலுமாகத் தடை செய்யப்படவில்லை; பாலினம் கண்டறிவதற்காகப் பயன்படுத்தப்படுவது மட்டுமே சட்டப்பூர்வமாகத் தடை செய்யப்பட்டுள்ளது. மரபணுக் குறைபாடுகளைக் கண்டறிய இது மருத்துவ ரீதியாகப் பயன்படுகிறது."}, {"id": 16, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): பள்ளிகளில் பாலியல் கல்வியை அறிமுகப்படுத்துவதை ஊக்குவிக்க வேண்டும்.\nகாரணம் (R): இளம் பருவத்தினருக்குச் சரியான தகவல்களை வழங்கி, பாலியல் தொடர்பான மூடநம்பிக்கைகள் மற்றும் தவறான கருத்துகளில் நம்பிக்கை கொள்வதைத் தடுக்க இது உதவுகிறது.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பயிற்சி வினா 3 மற்றும் பிரிவு 3.1-இன்படி, மூடநம்பிக்கைகள் மற்றும் தவறான கருத்துகளை நீக்கி வளரிளம் பருவத்தினர் ஆரோக்கியமான வாழ்க்கை வாழ பாலியல் கல்வி அவசியம்."}, {"id": 17, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "NCERT நுணுக்கம்", "q": "NCERT-இல் குறிப்பிடப்பட்டுள்ளபடி, கட்டுப்பாடற்ற மக்கள்தொகைப் பெருக்கத்தால் ஏற்படும் சிக்கல்கள் மற்றும் எத்தகைய சமூகத் தீமைகள் குறித்த விழிப்புணர்வு மக்களுக்கு உருவாக்கப்பட வேண்டும்?", "opts": ["பாலியல் துஷ்பிரயோகம் (Sex-abuse) மற்றும் பாலியல் தொடர்பான குற்றங்கள் (Sex-related crimes)", "கல்வியறிவின்மை மற்றும் வேலையின்மை மட்டும்", "நவீன வேளாண்மைப் பிரச்சனைகள் மட்டும்", "தொழிற்சாலை மாசுபாடு மற்றும் காலநிலை மாற்றம் மட்டும்"], "ans": 0, "exp": "NCERT பக்கம் 42-இல் கட்டுப்பாடற்ற மக்கள்தொகைப் பெருக்கம், பாலியல் துஷ்பிரயோகம் மற்றும் பாலியல் தொடர்பான குற்றங்கள் ஆகிய சமூகத் தீமைகள் குறித்த விழிப்புணர்வு அவசியம் எனக் கூறப்பட்டுள்ளது."}, {"id": 18, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று I & II", "q": "கூற்று I: இனப்பெருக்க நலனுக்கான ஆராய்ச்சிகளை அரசு நிறுவனங்கள் மட்டுமே ஆதரிக்கின்றன; அரசு சாரா நிறுவனங்கள் இதில் ஈடுபடுவதில்லை.\nகூற்று II: பிரசவத்திற்குப் பிந்தைய சிறந்த பராமரிப்பு தாய்மார்கள் இறப்பு விகிதம் (MMR) மற்றும் சிசு இறப்பு விகிதம் (IMR) குறைய வழிவகுத்துள்ளது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "அரசு மற்றும் அரசு சாரா நிறுவனங்கள் (governmental and non-governmental agencies) இரண்டுமே இனப்பெருக்க ஆராய்ச்சியை ஊக்குவித்து ஆதரிக்கின்றன. எனவே கூற்று I தவறு, கூற்று II சரி."}, {"id": 19, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "NCERT நுணுக்கம்", "q": "NCERT சுருக்கத்தின்படி (Summary), இனப்பெருக்க நலனை நோக்கிய முதன்மைப் படி (Primary step towards reproductive health) எது?", "opts": ["அனைத்துத் தம்பதியருக்கும் கட்டாய அறுவை சிகிச்சை கருத்தடை செய்தல்", "இனப்பெருக்க உறுப்புகள், வளரிளம் பருவ மாற்றங்கள், பாதுகாப்பான சுகாதாரப் பாலியல் பழக்கங்கள், STIs மற்றும் AIDS குறித்து ஆலோசனை மற்றும் விழிப்புணர்வு ஏற்படுத்துதல்", "அனைத்து மருத்துவமனைகளிலும் IVF மையங்களை அமைத்தல்", "பனிக்குடத் துளைப்பு சோதனையைக் கட்டாயமாக்குதல்"], "ans": 1, "exp": "NCERT Summary பக்கம் 49: ஆலோசனை (Counselling) மற்றும் விழிப்புணர்வு ஏற்படுத்துதலே இனப்பெருக்க நலனை நோக்கிய முதன்மைப் படியாகும்."}, {"id": 20, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "பல கூற்றுகள்", "q": "NCERT-இன் 'மருத்துவ வசதிகள் மற்றும் பராமரிப்பு' பட்டியலில் RCH திட்டத்தின் கீழ் கையாளப்படும் பிரச்சனைகள் எவை?\n(a) மாதவிடாய் ஒழுங்கின்மை\n(b) கர்ப்பம் மற்றும் பிரசவம் தொடர்பான அம்சங்கள்\n(c) மருத்துவக் கருக்கலைப்பு (MTP) மற்றும் பிறப்புக் கட்டுப்பாடு\n(d) மலட்டுத்தன்மை மற்றும் பிரசவத்திற்குப் பிந்தைய தாய்-சேய் மேலாண்மை\nஎத்தனை சரியானவை?", "opts": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி"], "ans": 3, "exp": "NCERT Summary-இல் இவை நான்குமே RCH திட்டங்களின் மருத்துவ வசதி மற்றும் பராமரிப்பு அம்சங்களாகப் பட்டியலிடப்பட்டுள்ளன."}, {"id": 21, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "தவறான கூற்று", "q": "குடும்பக் கட்டுப்பாடு மற்றும் RCH திட்டங்கள் குறித்த தவறான கூற்றைத் தேர்ந்தெடுக்கவும்:", "opts": ["தேசிய அளவில் இனப்பெருக்க நலத் திட்டங்களைத் தொடங்கிய உலகின் முதல் நாடுகளில் இந்தியா ஒன்று", "குடும்பக் கட்டுப்பாட்டுத் திட்டம் 1951-இல் தொடங்கப்பட்டு கடந்த பல தசாப்தங்களாக அவ்வப்போது மதிப்பீடு செய்யப்பட்டது", "பெரும் அளவிலான குழந்தைத் தடுப்பூசித் திட்டம் (Massive child immunisation) இனப்பெருக்க நல முயற்சிகளுடன் தொடர்புடையது", "RCH என்பது 'Reproductive Control and Health' என்பதன் சுருக்கமாகும்"], "ans": 3, "exp": "RCH என்பதன் சரியான விரிவாக்கம் 'Reproductive and Child Health Care' (இனப்பெருக்க மற்றும் குழந்தை நலப் பாதுகாப்பு) ஆகும்."}, {"id": 22, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்டவற்றில் எது பனிக்குடத் துளைப்பு (Amniocentesis) மூலம் கண்டறியப்பட முடியாதது?", "opts": ["டவுன் நோய்க்குறி (Down syndrome)", "ஹீமோபீலியா (Haemophilia)", "அரிவாள் செல் இரத்தச்சோகை (Sickle-cell anaemia)", "பிளவுபட்ட உதடு அல்லது மஞ்சள் காமாலை (Jaundice)"], "ans": 3, "exp": "பனிக்குடத் துளைப்பு குரோமோசோம்/மரபணு மற்றும் வளர்சிதை மாற்றக் குறைபாடுகளைக் கண்டறிய உதவும்; மஞ்சள் காமாலை போன்ற மரபணு அல்லாத நிலைகளைக் கண்டறிய இது பயன்படாது."}, {"id": 23, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): பாலியல் தொடர்பான விஷயங்களில் விழிப்புணர்வு ஏற்படுத்துவது மக்களின் இனப்பெருக்க நலனை மேம்படுத்தும் ஒரு பயனுள்ள முறையாகும்.\nகாரணம் (R): சரியான தகவல் வளரிளம் பருவத்தினருக்கு பாதுகாப்பான மற்றும் சுகாதாரமான பாலியல் பழக்கங்களைப் பின்பற்றவும், STDs மற்றும் AIDS-இலிருந்து தங்களைப் பாதுகாத்துக் கொள்ளவும் உதவுகிறது.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பயிற்சி வினா 11(d)-இன்படி கூற்று A சரி; மேலும் R அதற்குத் துல்லியமான NCERT விளக்கமாகும்."}, {"id": 24, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "பொருத்துக", "q": "பட்டியல் I (சிக்கல்/இலக்கு) மற்றும் பட்டியல் II (உத்தி) ஆகியவற்றைப் பொருத்துக:\nA. பெண் சிசுக்கொலைத் தடுப்பு\nB. வளரிளம் பருவ மூடநம்பிக்கை நீக்கம்\nC. சிசு இறப்பு விகிதம் (IMR) குறைப்பு\nD. புதிய கருத்தடை மருந்து உருவாக்கம்\nபட்டியல் II:\n1. பள்ளிகளில் பாலியல் கல்வி\n2. பனிக்குடத் துளைப்பு பாலின சோதனைக்குச் சட்டத் தடை\n3. CDRI போன்ற நிறுவனங்களில் ஆராய்ச்சி\n4. மருத்துவ உதவியுடன் பிரசவம் மற்றும் குழந்தைத் தடுப்பூசி", "opts": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-4, C-1, D-3", "A-3, B-1, C-4, D-2"], "ans": 0, "exp": "பெண் சிசுக்கொலைத் தடுப்பு → சட்டத் தடை (2); மூடநம்பிக்கை நீக்கம் → பாலியல் கல்வி (1); IMR குறைப்பு → மருத்துவ பிரசவம் & தடுப்பூசி (4); புதிய மருந்து → CDRI ஆராய்ச்சி (3)."}, {"id": 25, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று I & II", "q": "கூற்று I: இனப்பெருக்க நலன் என்ற சொல் சுருக்கமாக இயல்பான செயல்பாடுகளுடன் கூடிய ஆரோக்கியமான இனப்பெருக்க உறுப்புகளை மட்டுமே குறிக்கிறது.\nகூற்று II: ஆனால் பரந்த பார்வையில் இது இனப்பெருக்கத்தின் உணர்ச்சி மற்றும் சமூக அம்சங்களையும் உள்ளடக்கியது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "NCERT பக்கம் 41-இன் முதல் பத்தியில் இவ்விரு வாக்கியங்களும் நேரடியாக இடம்பெற்றுள்ளன."}, {"id": 26, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "NCERT நுணுக்கம்", "q": "மத்திய மருந்து ஆராய்ச்சி நிறுவனம் (CDRI) எங்கு அமைந்துள்ளது?", "opts": ["புது தில்லி", "மும்பை", "லக்னோ", "ஹைதராபாத்"], "ans": 2, "exp": "Central Drug Research Institute (CDRI) இந்தியாவின் உத்தரப் பிரதேச மாநிலம் லக்னோவில் அமைந்துள்ளது. இங்குதான் 'சஹேலி' உருவாக்கப்பட்டது."}, {"id": 27, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "பல கூற்றுகள்", "q": "பனிக்குடத் துளைப்பு (Amniocentesis) குறித்த கீழ்க்கண்ட கூற்றுகளில் சரியானவற்றை மட்டும் தேர்ந்தெடுக்கவும்:\n(I) இது கருவின் வளர்ச்சியின்போது பனிக்குடத் திரவத்தை எடுத்துச் செய்யப்படும் சோதனையாகும்.\n(II) இதில் கருவின் செல்களும் கரைந்துள்ள பொருட்களும் பகுப்பாய்வு செய்யப்படுகின்றன.\n(III) இது கருவின் பாலினத்தைக் கண்டறியச் சட்டப்பூர்வமாக ஊக்குவிக்கப்படுகிறது.\n(IV) இது கருவின் உயிர்வாழும் திறன் மற்றும் மரபணுக் குறைபாடுகளைக் கண்டறிய உதவுகிறது.", "opts": ["I, II மற்றும் III மட்டும்", "I, II மற்றும் IV மட்டும்", "II, III மற்றும் IV மட்டும்", "I, II, III மற்றும் IV"], "ans": 1, "exp": "கூற்று III தவறு — பாலினம் கண்டறிவதற்கான பனிக்குடத் துளைப்பு சட்டப்பூர்வமாகத் தடை செய்யப்பட்டுள்ளது. I, II, IV சரியானவை."}, {"id": 28, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "தவறான கூற்று", "q": "இனப்பெருக்க நலன் குறித்த கீழ்க்கண்ட கூற்றுகளில் தவறானதை அடையாளம் காண்க:", "opts": ["கடந்த 50 ஆண்டுகளில் இந்தியாவில் தாய்மார்கள் மற்றும் சிசு இறப்பு விகிதம் குறைந்துள்ளது", "ஆண் மற்றும் பெண் குழந்தைகளுக்குச் சம வாய்ப்புகள் வழங்குவது சமூகப் பொறுப்புள்ள குடும்ப உருவாக்கத்தின் பகுதியாகும்", "மருத்துவ உதவியுடன் பிரசவங்கள் குறைவது இனப்பெருக்க நல மேம்பாட்டின் அறிகுறியாகும்", "அவ்வப்போது சிறந்த நுட்பங்கள் மற்றும் புதிய உத்திகளைச் செயல்படுத்துவது திறமையான மருத்துவப் பராமரிப்புக்கு அவசியம்"], "ans": 2, "exp": "மருத்துவ உதவியுடன் கூடிய பிரசவங்கள் *அதிகரிப்பதே* (increased number of medically assisted deliveries) இனப்பெருக்க நல மேம்பாட்டின் அறிகுறியாகும்."}, {"id": 29, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): இனப்பெருக்க நலத் தகவல்களைப் பரப்புவதில் பெற்றோரும் ஆசிரியர்களும் நண்பர்களும் முக்கியப் பங்கு வகிக்கின்றனர்.\nகாரணம் (R): அரசு ஊடகங்களை விடத் தனிப்பட்ட சமூகத் தொடர்புகள் மூலம் வளரிளம் பருவத்தினருக்குச் சரியான வழிகாட்டுதல் எளிதில் சென்றடையும்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "ஊடகங்களுடன் சேர்த்து பெற்றோர், நெருங்கிய உறவினர்கள், ஆசிரியர்கள் மற்றும் நண்பர்களும் இனப்பெருக்க நலத் தகவல்களைப் பரப்புவதில் முக்கியப் பங்காற்றுகின்றனர்."}, {"id": 30, "sec": "3.1", "secName": "3.1 இனப்பெருக்க நலன் – சிக்கல்களும் உத்திகளும்", "fmt": "NCERT நுணுக்கம்", "q": "NCERT-இல் குறிப்பிடப்பட்டுள்ளபடி, சமுதாயத்தில் ஆரோக்கியமான மற்றும் விரும்பிய அளவிலான குடும்பங்களை உருவாக்க எந்த வயதுப் பிரிவினருக்குப் பிறப்புக் கட்டுப்பாடு மற்றும் தாய்ப்பால் முக்கியத்துவம் குறித்துக் கல்வி அளிக்கப்பட வேண்டும்?", "opts": ["முதியோர்களுக்கு மட்டும்", "கருவுறுதல் திறனுள்ள தம்பதியர் (Fertile couples) மற்றும் திருமண வயதுடையோருக்கு (Marriageable age group)", "பள்ளிக்குச் செல்லும் சிறுவர்களுக்கு மட்டும்", "மருத்துவ மாணவர்களுக்கு மட்டும்"], "ans": 1, "exp": "NCERT பக்கம் 42: கருவுறுதல் திறனுள்ள தம்பதியர் மற்றும் திருமண வயதுடையோருக்குப் பிறப்புக் கட்டுப்பாடு, கர்ப்பிணி மற்றும் பிரசவத்திற்குப் பிந்தைய பராமரிப்பு, தாய்ப்பால் முக்கியத்துவம் ஆகியவற்றைக் கற்பிக்க வேண்டும்."}, {"id": 31, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "காலவரிசை", "q": "NCERT தரவுகளின்படி, 1900, 2000 மற்றும் 2011 ஆகிய ஆண்டுகளில் உலக மக்கள்தொகை (பில்லியனில்) முறையே எவ்வளவு இருந்தது?", "opts": ["2 பில்லியன் → 6 பில்லியன் → 7.2 பில்லியன்", "1 பில்லியன் → 5 பில்லியன் → 7.2 பில்லியன்", "2 பில்லியன் → 5.5 பில்லியன் → 6.8 பில்லியன்", "3 பில்லியன் → 6 பில்லியன் → 7.5 பில்லியன்"], "ans": 0, "exp": "உலக மக்கள்தொகை 1900-இல் 2 பில்லியன் (2000 மில்லியன்), 2000-இல் சுமார் 6 பில்லியன், 2011-இல் 7.2 பில்லியன் ஆகும்."}, {"id": 32, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "காலவரிசை", "q": "இந்தியாவின் மக்கள்தொகை சுதந்திரத்தின் போது (1947), 2000-ஆம் ஆண்டில் மற்றும் மே 2011-இல் முறையே எவ்வளவு இருந்தது?", "opts": ["350 மில்லியன் → சுமார் 1 பில்லியன் → 1.2 பில்லியனுக்கும் மேல்", "300 மில்லியன் → 900 மில்லியன் → 1.1 பில்லியன்", "450 மில்லியன் → 1.1 பில்லியன் → 1.3 பில்லியன்", "250 மில்லியன் → 1 பில்லியன் → 1.2 பில்லியன்"], "ans": 0, "exp": "இந்திய மக்கள்தொகை சுதந்திரத்தின்போது சுமார் 350 மில்லியன், 2000-இல் 1 பில்லியனை நெருங்கியது, மே 2011-இல் 1.2 பில்லியனைக் கடந்தது."}, {"id": 33, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "2011-ஆம் ஆண்டு மக்கள்தொகைக் கணக்கெடுப்பு அறிக்கையின்படி, இந்தியாவின் மக்கள்தொகை வளர்ச்சி விகிதம் எவ்வளவு?", "opts": ["1.7% அதாவது 17/1000/ஆண்டு", "2%-க்கும் குறைவாக, அதாவது 20/1000/ஆண்டு", "2.5%-க்கும் அதிகமாக, அதாவது 25/1000/ஆண்டு", "1%-க்கும் குறைவாக, அதாவது 10/1000/ஆண்டு"], "ans": 1, "exp": "NCERT (Reprint 2025-26) பக்கம் 43-இன்படி, 2011 கணக்கெடுப்பு அறிக்கையில் மக்கள்தொகை வளர்ச்சி விகிதம் 2 சதவீதத்திற்கும் குறைவாக, அதாவது 20/1000/ஆண்டு எனக் குறிப்பிடப்பட்டுள்ளது."}, {"id": 34, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "மக்கள்தொகை வெடிப்பிற்கான (Population explosion) முக்கியக் காரணங்களாக NCERT குறிப்பிடுபவை எவை?\n(i) இறப்பு விகிதம் (Death rate) வேகமாகக் குறைதல்\n(ii) தாய்மார்கள் இறப்பு விகிதம் (MMR) குறைதல்\n(iii) சிசு இறப்பு விகிதம் (IMR) குறைதல்\n(iv) இனப்பெருக்க வயதில் உள்ள மக்களின் எண்ணிக்கை அதிகரித்தல்\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(i) மற்றும் (iv) மட்டும்", "(i), (ii) மற்றும் (iii) மட்டும்", "(ii), (iii) மற்றும் (iv) மட்டும்", "(i), (ii), (iii) மற்றும் (iv) அனைத்தும்"], "ans": 3, "exp": "இறப்பு விகிதம், MMR, IMR ஆகியவற்றின் விரைவான வீழ்ச்சி மற்றும் இனப்பெருக்க வயது மக்கள்தொகை அதிகரிப்பு ஆகிய நான்குமே மக்கள்தொகை வெடிப்பிற்குக் காரணங்களாகும்."}, {"id": 35, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று I & II", "q": "கூற்று I: இந்தியாவில் சட்டப்பூர்வ திருமண வயது பெண்களுக்கு 18 ஆண்டுகள் மற்றும் ஆண்களுக்கு 21 ஆண்டுகளாக உயர்த்தப்பட்டுள்ளது.\nகூற்று II: 'நாம் இருவர் நமக்கு இருவர்' (Hum Do Hamare Do) என்ற முழக்கத்துடன் சிறிய குடும்பங்களுக்கு ஊக்கத்தொகை (Incentives) வழங்குதலும் மக்கள்தொகைக் கட்டுப்பாட்டு நடவடிக்கைகளில் அடங்கும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "இரண்டு கூற்றுகளும் NCERT பிரிவு 3.2-இன் படி முற்றிலும் சரியானவை."}, {"id": 36, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "ஒரு சிறந்த கருத்தடை சாதனத்திற்கு (Ideal contraceptive) இருக்க வேண்டிய பண்புகள் யாவை?\n1. பயன்படுத்துவதற்கு எளிமையானது (User-friendly) மற்றும் எளிதில் கிடைக்கக்கூடியது\n2. பயனுள்ளது (Effective) மற்றும் மீளக்கூடியது (Reversible)\n3. பக்கவிளைவுகள் இல்லாதது அல்லது மிகக் குறைந்தது\n4. பயனரின் பாலியல் உந்துதல் (sexual drive), விருப்பம் அல்லது பாலியல் செயலில் எந்த வகையிலும் குறுக்கிடாதது\nஎத்தனை பண்புகள் சரியானவை?", "opts": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி"], "ans": 3, "exp": "NCERT பக்கம் 43-இன்படி ஒரு சிறந்த கருத்தடை சாதனத்திற்கு இவை நான்கு பண்புகளும் இருக்க வேண்டும்."}, {"id": 37, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "NCERT பயிற்சி வினா 7-இன்படி, இனப்பெருக்கச் சுரப்பிகளை (Gonads - விந்தகம்/அண்டகம்) அறுவை சிகிச்சை மூலம் அகற்றுவது ஏன் ஒரு கருத்தடை முறையாகக் கருதப்பட முடியாது?", "opts": ["அது மிகவும் விலை உயர்ந்தது என்பதால் மட்டும்", "அது மீள முடியாத நிரந்தர மலட்டுத்தன்மையை ஏற்படுத்துவதோடு, பாலியல் ஹார்மோன்களின் உற்பத்தியை நிறுத்தி உடலியல் மற்றும் பாலியல் உந்துதலைப் பாதிக்கும் என்பதால்", "இனப்பெருக்கச் சுரப்பிகளை அகற்றினாலும் கருத்தரிப்பு நிகழும் என்பதால்", "அது பெண்களுக்கு மட்டுமே சாத்தியம் என்பதால்"], "ans": 1, "exp": "சிறந்த கருத்தடை மீளக்கூடியதாகவும் பாலியல் உந்துதலில் குறுக்கிடாததாகவும் இருக்க வேண்டும். கோனாட்களை அகற்றுவது மீள முடியாத மலட்டுத்தன்மையையும் பாலியல் ஹார்மோன் குறைபாட்டையும் ஏற்படுத்தும்."}, {"id": 38, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): இயற்கை/பாரம்பரிய கருத்தடை முறைகளில் பக்கவிளைவுகள் ஏறக்குறைய இல்லை என்றாலும், தோல்வி அடையும் வாய்ப்புகள் (Chances of failure) மிக அதிகம்.\nகாரணம் (R): இம்முறைகளில் எந்த மருந்துகளோ அல்லது சாதனங்களோ பயன்படுத்தப்படுவதில்லை; இவை அண்டமும் விந்தணுவும் சந்திக்கும் வாய்ப்பைத் தவிர்க்கும் கோட்பாட்டில் செயல்படுகின்றன.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 1, "exp": "A மற்றும் R இரண்டும் NCERT-இன்படி சரி. மருந்து/சாதனம் இல்லாததால் பக்கவிளைவு இல்லை என்பது சரி, ஆனால் தோல்வி அதிகமாக இருப்பதற்கான முழு விளக்கம் R-இல் இல்லை."}, {"id": 39, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "கால இடைவெளித் தவிர்ப்பு (Periodic abstinence) முறையில், மாதவிடாய் சுழற்சியின் எந்த நாட்களில் கருவுறுதல் வாய்ப்பு மிக அதிகமாக இருப்பதால் அது 'வளமான காலம்' (Fertile period) என அழைக்கப்படுகிறது?", "opts": ["1 முதல் 5-ஆம் நாள் வரை", "10 முதல் 17-ஆம் நாள் வரை", "18 முதல் 25-ஆம் நாள் வரை", "14-ஆம் நாள் மட்டுமே"], "ans": 1, "exp": "மாதவிடாய் சுழற்சியின் 10 முதல் 17-ஆம் நாள் வரை அண்டவிடுப்பு (ovulation) எதிர்பார்க்கப்படுவதால், இக்காலம் 'வளமான காலம்' (fertile period) எனப்படும்."}, {"id": 40, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "'விலகல் முறை' அல்லது 'கோய்டஸ் இன்டரப்டஸ்' (Withdrawal / Coitus interruptus) என்பது எதைத் தடுக்கும் இயற்கை கருத்தடை முறையாகும்?", "opts": ["அண்டவிடுப்பைத் (Ovulation) தடுத்தல்", "விந்துசெல் உட்செலுத்துதலைத் (Insemination) தடுத்தல்", "கருப்பதிதலைத் (Implantation) தடுத்தல்", "விந்துசெல் உருவாக்கத்தைத் (Spermatogenesis) தடுத்தல்"], "ans": 1, "exp": "விந்து வெளியேறுவதற்குச் சற்று முன்னர் ஆண்குறியை யோனியிலிருந்து விலக்கிக் கொள்வதன் மூலம் விந்துசெல் உட்செலுத்துதல் (insemination) தவிர்க்கப்படுகிறது."}, {"id": 41, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): பாலூட்டும் கால மாதவிடாய் இன்மை (Lactational amenorrhea) முறையானது பிரசவத்திற்குப் பிறகு அதிகபட்சமாக 6 மாதங்கள் வரை மட்டுமே பயனுள்ளதாக இருக்கும்.\nகாரணம் (R): பிரசவத்தைத் தொடர்ந்து தாய் குழந்தைக்கு முழுமையாகத் தாய்ப்பால் ஊட்டும் தீவிர பாலூட்டும் காலத்தில் அண்டவிடுப்பும் மாதவிடாய் சுழற்சியும் நிகழ்வதில்லை.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "தீவிர பாலூட்டும் காலத்தில் அண்டவிடுப்பு மற்றும் மாதவிடாய் சுழற்சி ஏற்படாது; ஆனால் இம்முறை பிரசவத்திற்குப் பின் அதிகபட்சம் 6 மாதங்கள் வரை மட்டுமே பயனுள்ளது."}, {"id": 42, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 3.1(a) மற்றும் 3.1(b) முறையே ஆண் மற்றும் பெண் ஆணுறைகளைக் (Condoms) காட்டுகின்றன. இவை குறித்த சரியான கூற்று எது?", "opts": ["ஆண் ஆணுறை மட்டுமே ஒருமுறை பயன்படுத்தித் தூக்கி எறியக்கூடியது (disposable); பெண் ஆணுறை மீண்டும் பயன்படுத்தக்கூடியது", "ஆண் மற்றும் பெண் ஆணுறைகள் இரண்டும் ஒருமுறை பயன்படுத்தித் தூக்கி எறியக்கூடியவை (disposable), சுயமாக அணிந்து கொள்ளக்கூடியவை, பயனருக்குத் தனியுரிமை (privacy) தருபவை", "இவை இரண்டும் STIs மற்றும் AIDS-இலிருந்து பாதுகாப்பு வழங்குவதில்லை", "இவை இரண்டும் மருத்துவர் அல்லது பயிற்சி பெற்ற செவிலியரால் மட்டுமே பொருத்தப்பட வேண்டும்"], "ans": 1, "exp": "ஆண் மற்றும் பெண் ஆணுறைகள் இரண்டும் மெல்லிய ரப்பர்/லேடெக்ஸ் உறைகளால் ஆனவை; ஒருமுறை பயன்படுத்தக்கூடியவை (disposable), சுயமாகப் பொருத்தக்கூடியவை, தனியுரிமை தருபவை மற்றும் STIs/AIDS-இலிருந்து காப்பவை."}, {"id": 43, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "ஆண்களுக்கான பிரபலமான ஆணுறை (Condom) வணிகப் பெயர் எது, மற்றும் ஆணுறைகள் உடலுறவுக்குச் சற்று முன் எவற்றை மூடப் பயன்படுகின்றன?", "opts": ["சஹேலி; கருப்பை வாய் மட்டும்", "நிரோத் (Nirodh); ஆண்களில் ஆண்குறி அல்லது பெண்களில் யோனி மற்றும் கருப்பை வாய் (vagina and cervix)", "நிரோத் (Nirodh); ஆண்களில் விந்தகம் மற்றும் பெண்களில் கருப்பை", "லிப்பஸ் வளையம்; கருப்பை வாய் மட்டும்"], "ans": 1, "exp": "'நிரோத்' ஆண்களுக்கான பிரபலமான ஆணுறை பிராண்ட் ஆகும். ஆணுறைகள் ஆணில் ஆண்குறியையும், பெண்ணில் யோனி மற்றும் கருப்பை வாயையும் (vagina and cervix) மூடும்."}, {"id": 44, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "திரைச்சவ்வுகள் (Diaphragms), கருப்பை வாய் மூடிகள் (Cervical caps) மற்றும் வால்ட்கள் (Vaults) குறித்த கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\n(a) இவை ரப்பரால் ஆன தடுப்புச் சாதனங்கள் ஆகும்.\n(b) உடலுறவின் போது கருப்பை வாயை (Cervix) மூடி விந்தணுக்களின் நுழைவைத் தடுக்கின்றன.\n(c) இவை மீண்டும் பயன்படுத்தக்கூடியவை (Reusable).\n(d) இவற்றின் கருத்தடைத் திறனை அதிகரிக்க விந்தணுக் கொல்லி க்ரீம்கள், ஜெல்லிகள் மற்றும் நுரைகள் (Spermicidal creams, jellies, foams) பயன்படுத்தப்படுகின்றன.\nமேற்கண்டவற்றுள் எத்தனை கூற்றுகள் சரி?", "opts": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி"], "ans": 3, "exp": "திரைச்சவ்வுகள், கருப்பை வாய் மூடிகள் மற்றும் வால்ட்கள் குறித்த (a), (b), (c), (d) ஆகிய நான்கு கூற்றுகளும் NCERT பக்கம் 44-இன்படி முற்றிலும் சரி."}, {"id": 45, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "தவறான கூற்று", "q": "தடுப்பு முறைகள் (Barrier methods) குறித்த கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["தடுப்பு முறைகள் ஆண்கள் மற்றும் பெண்கள் இருவருக்கும் கிடைக்கின்றன", "ஆணுறைகள் STIs மற்றும் AIDS தொற்றுகளிலிருந்து கூடுதல் பாதுகாப்பு அளிக்கின்றன", "திரைச்சவ்வுகள், கருப்பை வாய் மூடிகள் மற்றும் வால்ட்கள் ஒருமுறை பயன்படுத்தித் தூக்கி எறியக்கூடியவை", "இவை அண்டமும் விந்தணுவும் உடல்ரீதியாகச் சந்திப்பதைத் (physically meeting) தடுக்கின்றன"], "ans": 2, "exp": "திரைச்சவ்வுகள், கருப்பை வாய் மூடிகள் மற்றும் வால்ட்கள் *மீண்டும் பயன்படுத்தக்கூடியவை* (reusable); ஆணுறைகள் மட்டுமே ஒருமுறை பயன்படுத்தக்கூடியவை (disposable)."}, {"id": 46, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பொருத்துக", "q": "கருப்பை உள் சாதனங்களின் (IUDs) வகைகளை அவற்றின் எடுத்துக்காட்டுகளுடன் பொருத்துக:\nபட்டியல் I:\nA. மருந்தில்லாத IUD (Non-medicated IUD)\nB. தாமிரம் வெளியிடும் IUD (Copper-releasing IUD)\nC. ஹார்மோன் வெளியிடும் IUD (Hormone-releasing IUD)\nபட்டியல் II:\n1. புரோஜெஸ்டாசெர்ட் (Progestasert), LNG-20\n2. லிப்பஸ் வளையம் (Lippes loop)\n3. CuT, Cu7, மல்டிலோட் 375 (Multiload 375)", "opts": ["A-2, B-3, C-1", "A-3, B-2, C-1", "A-2, B-1, C-3", "A-1, B-3, C-2"], "ans": 0, "exp": "மருந்தில்லாத IUD = Lippes loop; தாமிரம் வெளியிடும் IUD = CuT, Cu7, Multiload 375; ஹார்மோன் வெளியிடும் IUD = Progestasert, LNG-20."}, {"id": 47, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "தாமிரம் வெளியிடும் IUD-களால் (CuT, Cu7, Multiload 375) வெளியிடப்படும் தாமிர அயனிகள் (Cu ions) எவ்வாறு செயல்படுகின்றன?", "opts": ["அண்டவிடுப்பை முற்றிலும் நிறுத்துகின்றன", "விந்தணுக்களின் நகரும் திறனையும் (sperm motility) கருவுறச் செய்யும் திறனையும் (fertilising capacity) அடக்குகின்றன", "கருப்பை வாயை முற்றிலும் அடைத்து விடுகின்றன", "கருப்பையில் ஈஸ்ட்ரோஜன் சுரப்பை அதிகரிக்கின்றன"], "ans": 1, "exp": "IUD-கள் கருப்பையில் விந்தணுக்களின் விழுங்குதலை (phagocytosis) அதிகரிக்கும்; குறிப்பாக Cu அயனிகள் விந்தணுக்களின் நகரும் திறனையும் கருவுறச் செய்யும் திறனையும் அடக்குகின்றன."}, {"id": 48, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "ஹார்மோன் வெளியிடும் IUD-கள் (Progestasert, LNG-20) சாதாரண IUD செயல்பாட்டுடன் கூடுதலாக (in addition) என்ன செய்கின்றன?", "opts": ["கருப்பையைக் கருப்பதிதலுக்குத் தகுதியற்றதாக்கி (unsuitable for implantation), கருப்பை வாயை விந்தணுக்களுக்கு எதிரானதாக (hostile to sperms) மாற்றுகின்றன", "விந்துசெல் உருவாக்கத்தைத் தடுக்கின்றன", "தாமிர அயனிகளை வெளியிடுகின்றன", "கருக்குழாயை நிரந்தரமாகத் துண்டிக்கின்றன"], "ans": 0, "exp": "NCERT பக்கம் 44-45: ஹார்மோன் வெளியிடும் IUD-கள் கூடுதலாகக் கருப்பையைக் கருப்பதிதலுக்குத் தகுதியற்றதாகவும், கருப்பை வாயை விந்தணுக்களுக்கு எதிரானதாகவும் மாற்றுகின்றன."}, {"id": 49, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 3.2-இல் காட்டப்பட்டுள்ள காப்பர்-டி (Copper T / CuT) குறித்த சரியான கூற்று எது?", "opts": ["இது பயனரால் சுயமாக யோனியில் பொருத்தப்படும் சாதனமாகும்", "இது மருத்துவர்கள் அல்லது நிபுணத்துவம் பெற்ற செவிலியர்களால் யோனி வழியாகக் கருப்பையில் பொருத்தப்படுகிறது", "இது ஹார்மோன் வெளியிடும் IUD வகையைச் சேர்ந்தது", "இது STIs மற்றும் AIDS-இலிருந்து முழுப் பாதுகாப்பு அளிக்கும்"], "ans": 1, "exp": "IUD-கள் (CuT உட்பட) மருத்துவர்கள் அல்லது நிபுணத்துவம் பெற்ற செவிலியர்களால் (doctors or expert nurses) யோனி வழியாகக் கருப்பையில் பொருத்தப்படுகின்றன."}, {"id": 50, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று I & II", "q": "கூற்று I: கர்ப்பத்தைத் தள்ளிப்போட அல்லது குழந்தைகளுக்கிடையே இடைவெளி விட (delay pregnancy and/or space children) விரும்பும் பெண்களுக்கு IUD-கள் சிறந்த கருத்தடை சாதனங்களாகும்.\nகூற்று II: இந்தியாவில் மிகவும் பரவலாக ஏற்றுக்கொள்ளப்பட்ட கருத்தடை முறைகளில் IUD-களும் ஒன்றாகும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "NCERT பக்கம் 45-இன்படி இரண்டு கூற்றுகளும் முற்றிலும் சரியானவை."}, {"id": 51, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "அனைத்து வகை IUD-களுக்கும் (Non-medicated, Cu-releasing, Hormone-releasing) பொதுவான செயல்பாட்டு முறை எது?", "opts": ["கருப்பையில் விந்தணுக்களின் விழுங்குதலை (Phagocytosis of sperms within the uterus) அதிகரித்தல்", "Cu அயனிகளை வெளியிடுதல்", "அண்டவிடுப்பைத் தடுத்தல்", "கருப்பை வாயை முழுமையாக மூடுதல்"], "ans": 0, "exp": "கருப்பையில் விந்தணுக்களின் விழுங்குதலை (phagocytosis) அதிகரிப்பது அனைத்து IUD-களுக்கும் பொதுவானது; Cu அயனி மற்றும் ஹார்மோன் விளைவுகள் அந்தந்த வகைகளுக்கு உரியவை."}, {"id": 52, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "வாய்வழி கருத்தடை மாத்திரைகள் (Oral pills) குறித்த கீழ்க்கண்ட கூற்றுகளைக் கருதுக:\n(1) இவற்றில் சிறிய அளவு புரோஜெஸ்டோஜன்கள் அல்லது புரோஜெஸ்டோஜன்-ஈஸ்ட்ரோஜன் கலவை உள்ளது.\n(2) இவை மாதவிடாய் சுழற்சியின் முதல் 5 நாட்களுக்குள் தொடங்கித் தொடர்ந்து 21 நாட்களுக்கு தினமும் உட்கொள்ளப்பட வேண்டும்.\n(3) 7 நாட்கள் இடைவெளிக்குப் பிறகு (அப்போது மாதவிடாய் நிகழும்) இதே முறையில் மீண்டும் தொடர வேண்டும்.\n(4) இவை அண்டவிடுப்பையும் கருப்பதிதலையும் தடுப்பதோடு, கருப்பை வாய் சளியின் (cervical mucus) தரத்தை மாற்றி விந்தணுக்களின் நுழைவைத் தடுக்கின்றன.\nசரியான கூற்றுகள் எவை?", "opts": ["(1) மற்றும் (2) மட்டும்", "(1), (2) மற்றும் (3) மட்டும்", "(2), (3) மற்றும் (4) மட்டும்", "(1), (2), (3) மற்றும் (4) அனைத்தும்"], "ans": 3, "exp": "வாய்வழி மாத்திரைகள் குறித்த நான்கு கூற்றுகளும் NCERT பக்கம் 45-இன்படி முற்றிலும் சரி."}, {"id": 53, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "தவறான கூற்று", "q": "வாய்வழி கருத்தடை மாத்திரைகள் (Oral pills) குறித்த கீழ்க்கண்டவற்றில் தவறான கூற்று எது?", "opts": ["மாதவிடாய் சுழற்சியின் முதல் 5 நாட்களுக்குள் மாத்திரைகளைத் தொடங்குவது சிறந்தது", "21 நாட்கள் மாத்திரை உட்கொண்ட பின் 7 நாட்கள் இடைவெளி விடப்படுகிறது", "ஈஸ்ட்ரோஜன் மட்டும் தனித்து (Estrogen alone) வழக்கமான வாய்வழி மாத்திரையாகப் பயன்படுத்தப்படுகிறது", "இவை கருப்பை வாய் சளியின் தன்மையை மாற்றி விந்தணுக்களின் நுழைவைத் தடுக்கின்றன அல்லது மெதுவாக்குகின்றன"], "ans": 2, "exp": "வாய்வழி மாத்திரைகளில் புரோஜெஸ்டோஜன் மட்டும் அல்லது புரோஜெஸ்டோஜன்–ஈஸ்ட்ரோஜன் கலவைதான் இருக்கும்; ஈஸ்ட்ரோஜன் மட்டும் தனித்துப் பயன்படுத்தப்படுவதில்லை."}, {"id": 54, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): 'சஹேலி' என்பது பிற வழக்கமான வாய்வழி கருத்தடை மாத்திரைகளிலிருந்து வேறுபட்டது.\nகாரணம் (R): சஹேலி ஸ்டீராய்டு அல்லாத (non-steroidal) தயாரிப்பாகும், வாரத்திற்கு ஒருமுறை உட்கொள்ளும் மாத்திரையாகும் மற்றும் மிகக் குறைந்த பக்கவிளைவுகளுடன் அதிக கருத்தடை மதிப்பைக் கொண்டுள்ளது.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "வழக்கமான மாத்திரைகள் ஸ்டீராய்டு ஹார்மோன் தினசரி மாத்திரைகள்; சஹேலி ஸ்டீராய்டு அல்லாத வாராந்திர மாத்திரை. R என்பது A-க்கு சரியான விளக்கம்."}, {"id": 55, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 3.3-இல் காட்டப்பட்டுள்ள 'தோலடிப் பொருத்திகள்' (Implants under the skin) குறித்த சரியான கூற்று எது?", "opts": ["இவற்றில் தாமிர அயனிகள் மட்டுமே உள்ளன", "இவற்றில் புரோஜெஸ்டோஜன் மட்டும் அல்லது ஈஸ்ட்ரோஜனுடன் சேர்ந்த கலவை உள்ளது; செயல்பாட்டு முறை மாத்திரைகளைப் போன்றது, ஆனால் செயல்பாட்டுக் காலம் மிக நீண்டது", "இவை ஆண்களுக்கு மட்டுமே பயன்படுத்தப்படுகின்றன", "இவை விந்துசெல் விழுங்குதலை மட்டுமே செய்கின்றன"], "ans": 1, "exp": "ஊசிகள் (Injectables) மற்றும் தோலடிப் பொருத்திகள் (Implants) ஆகியவற்றில் புரோஜெஸ்டோஜன் தனியாகவோ ஈஸ்ட்ரோஜனுடன் சேர்ந்தோ இருக்கும்; மாத்திரைகளைப் போலவே செயல்படும், ஆனால் நீண்ட காலம் பயனளிக்கும்."}, {"id": 56, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "அவசரகால கருத்தடைகளாக (Emergency contraceptives) உடலுறவுக்குப் பின் எத்தனை மணி நேரத்திற்குள் எவற்றைப் பயன்படுத்துவது மிகவும் பயனுள்ளதாகக் கண்டறியப்பட்டுள்ளது?", "opts": ["24 மணி நேரத்திற்குள் ஆணுறை மட்டும்", "72 மணி நேரத்திற்குள் புரோஜெஸ்டோஜன்கள் அல்லது புரோஜெஸ்டோஜன்-ஈஸ்ட்ரோஜன் கலவைகள் அல்லது IUD-கள்", "120 மணி நேரத்திற்குள் சஹேலி மட்டும்", "7 நாட்களுக்குள் விந்தணுக் கொல்லி க்ரீம்கள் மட்டும்"], "ans": 1, "exp": "பாலியல் வன்கொடுமை அல்லது பாதுகாப்பற்ற உடலுறவுக்குப் பின் 72 மணி நேரத்திற்குள் புரோஜெஸ்டோஜன்கள், புரோஜெஸ்டோஜன்-ஈஸ்ட்ரோஜன் கலவைகள் அல்லது IUD-களைப் பயன்படுத்துவது அவசரகால கருத்தடையாக மிகவும் பயனுள்ளது."}, {"id": 57, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 3.4(a) மற்றும் 3.4(b) முறையே விந்தணு நாளத் தடை (Vasectomy) மற்றும் கருக்குழாய் தடை (Tubectomy) ஆகியவற்றைக் காட்டுகின்றன. இவை குறித்த சரியான வேறுபாடு எது?", "opts": ["விந்தணு நாளத் தடையில் விந்தணு நாளத்தின் சிறு பகுதி விரைப்பையில் (scrotum) சிறிய வெட்டு மூலம் அகற்றப்பட்டு/கட்டப்படுகிறது; கருக்குழாய் தடையில் கருக்குழாயின் சிறு பகுதி வயிற்றில் சிறிய வெட்டு அல்லது யோனி வழியாக அகற்றப்பட்டு/கட்டப்படுகிறது", "விந்தணு நாளத் தடை விந்துசெல் உருவாக்கத்தை நிறுத்துகிறது; கருக்குழாய் தடை அண்டவிடுப்பை நிறுத்துகிறது", "இவை இரண்டின் மீள்தன்மையும் (reversibility) மிக அதிகம்", "விந்தணு நாளத் தடை பெண்களுக்கும் கருக்குழாய் தடை ஆண்களுக்கும் செய்யப்படுகிறது"], "ans": 0, "exp": "NCERT பக்கம் 46: Vasectomy → scrotum-இல் சிறு வெட்டு, vas deferens பகுதி அகற்றல்/கட்டுதல். Tubectomy → abdomen அல்லது vagina வழியாக fallopian tube பகுதி அகற்றல்/கட்டுதல்."}, {"id": 58, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): அறுவை சிகிச்சை கருத்தடை முறைகள் (Sterilisation) இனச்செல் உருவாக்கத்தைத் (Gamete formation) தடுக்கின்றன.\nகாரணம் (R): விந்தணு நாளத் தடை மற்றும் கருக்குழாய் தடை ஆகியவை இனச்செல் கடத்தப்படுவதைத் (Gamete transport) தடுத்து கருவுறுதலைத் தடுக்கின்றன.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 3, "exp": "NCERT பயிற்சி வினா 12(a): அறுவை சிகிச்சை முறைகள் இனச்செல் உருவாக்கத்தைத் தடுப்பதில்லை; அவை இனச்செல் கடத்தப்படுவதை (gamete transport) மட்டுமே தடுக்கின்றன. எனவே A தவறு, R சரி."}, {"id": 59, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "அறுவை சிகிச்சை கருத்தடை முறைகள் (Vasectomy & Tubectomy) தொடர்பான இரு முக்கியப் பண்புகள் யாவை?", "opts": ["குறைந்த செயல்திறன் மற்றும் அதிக மீள்தன்மை", "அதிக செயல்திறன் (Highly effective) ஆனால் மிகக் குறைந்த மீள்தன்மை (Very poor reversibility)", "STIs-இலிருந்து முழுப் பாதுகாப்பு மற்றும் அதிக மீள்தன்மை", "ஹார்மோன் சமநிலையை முற்றிலும் சீர்குலைத்தல்"], "ans": 1, "exp": "அறுவை சிகிச்சை முறைகள் இறுதி முறைகளாக (terminal methods) பரிந்துரைக்கப்படுகின்றன; இவை மிகுந்த செயல்திறன் கொண்டவை ஆனால் இவற்றின் மீள்தன்மை (reversibility) மிகவும் குறைவு."}, {"id": 60, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று I & II", "q": "கூற்று I: கருத்தடை சாதனங்கள் இனப்பெருக்க நலனைப் பராமரிப்பதற்கான வழக்கமான தேவைகள் (regular requirements) ஆகும்.\nகாரணம் / கூற்று II: உண்மையில் கருத்தடை முறைகள் கருத்தரிப்பு என்ற இயற்கையான இனப்பெருக்க நிகழ்வுக்கு எதிராகப் பயன்படுத்தப்படுகின்றன.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "NCERT பக்கம் 46: கருத்தடைகள் இனப்பெருக்க நலனைப் பராமரிப்பதற்கான வழக்கமான தேவைகள் *அல்ல* (not regular requirements). எனவே கூற்று I தவறு, கூற்று II சரி."}, {"id": 61, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "கருத்தடை முறைகளின் சாத்தியமான பக்கவிளைவுகளாக (possible ill-effects) NCERT பக்கம் 46-இல் பட்டியலிடப்பட்டுள்ளவை எவை?\n(i) குமட்டல் (Nausea) மற்றும் வயிற்று வலி (Abdominal pain)\n(ii) இடைக்கால இரத்தப்போக்கு (Breakthrough bleeding)\n(iii) ஒழுங்கற்ற மாதவிடாய் இரத்தப்போக்கு (Irregular menstrual bleeding)\n(iv) மார்பகப் புற்றுநோய் (Breast cancer)\nஎத்தனை சரியானவை?", "opts": ["இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி", "ஒன்று மட்டும்"], "ans": 2, "exp": "NCERT பக்கம் 46: குமட்டல், வயிற்று வலி, இடைக்கால இரத்தப்போக்கு, ஒழுங்கற்ற மாதவிடாய் இரத்தப்போக்கு மற்றும் மார்பகப் புற்றுநோய் ஆகிய அனைத்தும் மிகக் குறிப்பிடத்தக்கவை அல்ல என்றாலும் முற்றிலும் புறக்கணிக்கக் கூடாத சாத்தியமான பக்கவிளைவுகளாகும்."}, {"id": 62, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பொருத்துக", "q": "கருத்தடை முறைகளையும் அவற்றின் செயல்பாட்டுக் கோட்பாட்டையும் பொருத்துக:\nபட்டியல் I:\nA. கால இடைவெளித் தவிர்ப்பு\nB. ஆணுறை\nC. மல்டிலோட் 375\nD. கருக்குழாய் தடை\nபட்டியல் II:\n1. விந்தணு நகர்வு மற்றும் கருவுறச் செய்யும் திறன் அடக்கல்\n2. வளமான காலத்தில் உடலுறவு தவிர்த்தல்\n3. இனச்செல் கடத்தல் தடுப்பு\n4. விந்து பெண் இனப்பெருக்கப் பாதையில் நுழைவதை உடல்ரீதியாகத் தடுத்தல்", "opts": ["A-2, B-4, C-1, D-3", "A-4, B-2, C-1, D-3", "A-2, B-1, C-4, D-3", "A-3, B-4, C-1, D-2"], "ans": 0, "exp": "கால இடைவெளித் தவிர்ப்பு → வளமான காலத் தவிர்ப்பு (2); ஆணுறை → உடல்ரீதியான தடுப்பு (4); மல்டிலோட் 375 (Cu IUD) → Cu அயனி செயல்பாடு (1); கருக்குழாய் தடை → இனச்செல் கடத்தல் தடுப்பு (3)."}, {"id": 63, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட கருத்தடை முறைகளில் எது அண்டவிடுப்பைத் (Ovulation) தடுக்கிறது, ஆனால் ஹார்மோன் மருந்துகளோ சாதனங்களோ இல்லாமல் செயல்படுகிறது?", "opts": ["கால இடைவெளித் தவிர்ப்பு (Periodic abstinence)", "கோய்டஸ் இன்டரப்டஸ் (Coitus interruptus)", "பாலூட்டும் கால மாதவிடாய் இன்மை (Lactational amenorrhea)", "லிப்பஸ் வளையம் (Lippes loop)"], "ans": 2, "exp": "பாலூட்டும் கால மாதவிடாய் இன்மை முறையில் தீவிர பாலூட்டுதல் காரணமாக இயற்கையாகவே அண்டவிடுப்பும் மாதவிடாய் சுழற்சியும் நிகழ்வதில்லை."}, {"id": 64, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஒரு ஆணுக்கு விந்தணு நாளத் தடை (Vasectomy) செய்யப்பட்ட பிறகும் அவரின் விந்துத் திரவத்தில் (Seminal plasma) சுரப்புகள் தொடர்ந்து வெளியேறும்.\nகாரணம் (R): விந்தணு நாளத் தடையில் விந்தணு நாளம் மட்டுமே கட்டப்படுகிறது; துணைச் சுரப்பிகளான விந்துப்பை, புரோஸ்டேட் மற்றும் பல்போயுரித்ரல் சுரப்பிகள் பாதிக்கப்படுவதில்லை.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "விந்தணு நாளம் மட்டுமே துண்டிக்கப்பட்டு/கட்டப்படுவதால் விந்தணுக்கள் மட்டும் விந்துவில் இருக்காது; துணைச் சுரப்பிகளின் விந்துத் திரவம் தொடர்ந்து வெளியேறும்."}, {"id": 65, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "தவறான கூற்று", "q": "IUD-கள் குறித்த கீழ்க்கண்ட கூற்றுகளில் தவறானதைத் தேர்ந்தெடுக்கவும்:", "opts": ["LNG-20 என்பது ஹார்மோன் வெளியிடும் IUD ஆகும்", "மல்டிலோட் 375 என்பது தாமிரம் வெளியிடும் IUD ஆகும்", "லிப்பஸ் வளையம் என்பது ஹார்மோன் வெளியிடும் IUD ஆகும்", "IUD-கள் கருப்பையில் விந்தணுக்களின் விழுங்குதலை அதிகரிக்கின்றன"], "ans": 2, "exp": "லிப்பஸ் வளையம் (Lippes loop) என்பது மருந்தில்லாத IUD (Non-medicated IUD) ஆகும்; ஹார்மோன் வெளியிடும் IUD அல்ல."}, {"id": 66, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்டவற்றுள் எவை புரோஜெஸ்டோஜன் அல்லது புரோஜெஸ்டோஜன்–ஈஸ்ட்ரோஜன் கலவையைப் பயன்படுத்தும் ஹார்மோன் கருத்தடை முறைகள்?\n(a) வழக்கமான வாய்வழி மாத்திரைகள் (Oral pills)\n(b) ஊசிகள் (Injectables)\n(c) தோலடிப் பொருத்திகள் (Implants)\n(d) சஹேலி (Saheli)\nசரியான தொகுப்பைத் தேர்ந்தெடுக்கவும்:", "opts": ["(a), (b) மற்றும் (c) மட்டும்", "(a), (b), (c) மற்றும் (d)", "(a) மற்றும் (d) மட்டும்", "(b) மற்றும் (c) மட்டும்"], "ans": 0, "exp": "வழக்கமான வாய்வழி மாத்திரைகள், ஊசிகள் மற்றும் தோலடிப் பொருத்திகள் புரோஜெஸ்டோஜன் அல்லது புரோஜெஸ்டோஜன்-ஈஸ்ட்ரோஜன் கொண்டவை. சஹேலி ஸ்டீராய்டு அல்லாத தயாரிப்பு."}, {"id": 67, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "கருத்தடை முறைகளைப் பயன்படுத்துவதில் எத்தகைய மருத்துவ ஆலோசனை அவசியம் என NCERT வலியுறுத்துகிறது?", "opts": ["மருந்துக் கடைக்காரரின் ஆலோசனை மட்டும் போதும்", "பொருத்தமான கருத்தடை முறையைத் தேர்ந்தெடுப்பதும் பயன்படுத்துவதும் எப்போதும் தகுதிவாய்ந்த மருத்துவ நிபுணர்களின் ஆலோசனையுடனேயே மேற்கொள்ளப்பட வேண்டும்", "அனைத்து கருத்தடைகளையும் சுயமாகவே பயன்படுத்தலாம்", "திருமணமான 5 ஆண்டுகளுக்குப் பிறகு மட்டுமே மருத்துவரை அணுக வேண்டும்"], "ans": 1, "exp": "NCERT பக்கம் 46: பொருத்தமான கருத்தடை முறையைத் தேர்ந்தெடுத்தலும் பயன்படுத்துதலும் எப்போதும் தகுதிவாய்ந்த மருத்துவ நிபுணர்களின் ஆலோசனையுடன் செய்யப்பட வேண்டும்."}, {"id": 68, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று I & II", "q": "கூற்று I: நகர்ப்புறத்தில் வசிக்கும் இளம், வேலைக்குச் செல்லும் தம்பதியர் பலர் 'ஒரு குழந்தை நெறிமுறையை' (One child norm) கூட ஏற்றுக்கொண்டுள்ளனர்.\nகூற்று II: RCH திட்டத்தின் மூலம் இந்தியாவின் மக்கள்தொகை வளர்ச்சி விகிதத்தை மிகப் பெரிய அளவில் உடனடியாகக் குறைக்க முடிந்தது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 1, "exp": "கூற்று I சரி. கூற்று II தவறு — NCERT பக்கம் 43-இன்படி RCH திட்டத்தின் மூலம் மக்கள்தொகை வளர்ச்சி விகிதத்தை *மிகக் குறைந்த அளவிலேயே* (only marginal) குறைக்க முடிந்தது."}, {"id": 69, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்டவற்றுள் எது ஹார்மோன் வெளியிடும் IUD-இன் எடுத்துக்காட்டு அல்ல?", "opts": ["Progestasert", "LNG-20", "Cu7", "மேற்கண்ட அனைத்தும் ஹார்மோன் வெளியிடும் IUD-கள்"], "ans": 2, "exp": "Cu7 என்பது தாமிரம் வெளியிடும் IUD ஆகும். Progestasert மற்றும் LNG-20 ஆகியவை ஹார்மோன் வெளியிடும் IUD-கள்."}, {"id": 70, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பொருத்துக", "q": "பட்டியல் I மற்றும் பட்டியல் II-ஐப் பொருத்துக:\nA. நிரோத் (Nirodh)\nB. வால்ட்கள் (Vaults)\nC. புரோஜெஸ்டாசெர்ட் (Progestasert)\nD. சஹேலி (Saheli)\nபட்டியல் II:\n1. ஸ்டீராய்டு அல்லாத வாராந்திர மாத்திரை\n2. மீண்டும் பயன்படுத்தக்கூடிய கருப்பை வாய் தடுப்பு\n3. ஆண்களுக்கான ஒருமுறை பயன்படுத்தும் லேடெக்ஸ் உறை\n4. ஹார்மோன் வெளியிடும் கருப்பை உள் சாதனம்", "opts": ["A-3, B-2, C-4, D-1", "A-2, B-3, C-4, D-1", "A-3, B-4, C-2, D-1", "A-1, B-2, C-4, D-3"], "ans": 0, "exp": "நிரோத் → ஆண் ஆணுறை (3); வால்ட்கள் → மீண்டும் பயன்படுத்தும் தடுப்பு (2); புரோஜெஸ்டாசெர்ட் → ஹார்மோன் IUD (4); சஹேலி → ஸ்டீராய்டு அல்லாத வாராந்திர மாத்திரை (1)."}, {"id": 71, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஆணுறைகளின் பயன்பாடு சமீபத்திய ஆண்டுகளில் அதிகரித்துள்ளது.\nகாரணம் (R): ஆணுறைகள் கருத்தரிப்பைத் தடுப்பதோடு, பயனரை STIs மற்றும் AIDS தொற்றுகளிலிருந்து பாதுகாக்கும் கூடுதல் நன்மையையும் அளிக்கின்றன.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பக்கம் 44-இன்படி STIs மற்றும் AIDS-இலிருந்து பாதுகாக்கும் கூடுதல் நன்மையால் ஆணுறைப் பயன்பாடு சமீப ஆண்டுகளில் அதிகரித்துள்ளது."}, {"id": 72, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்டவற்றுள் எது 'அவசரகால கருத்தடை'யாக (Emergency contraceptive) உடலுறவுக்குப் பின் 72 மணி நேரத்திற்குள் பயன்படுத்தப்பட *முடியாதது*?", "opts": ["புரோஜெஸ்டோஜன் மட்டும்", "புரோஜெஸ்டோஜன்–ஈஸ்ட்ரோஜன் கலவை", "IUD-கள்", "திரைச்சவ்வு (Diaphragm) அல்லது ஆணுறை"], "ans": 3, "exp": "திரைச்சவ்வு/ஆணுறை உடலுறவின் *போது* பயன்படுத்தும் தடுப்புச் சாதனங்கள்; உடலுறவுக்குப் *பின்* 72 மணி நேர அவசரகால கருத்தடைகளாகப் புரோஜெஸ்டோஜன், புரோஜெஸ்டோஜன்-ஈஸ்ட்ரோஜன் கலவை அல்லது IUD-கள் பயன்படுகின்றன."}, {"id": 73, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட கருத்தடை சாதனங்களில் பெண்கள் மட்டுமே பயன்படுத்தும் சாதனங்கள் எவை?\n(1) திரைச்சவ்வுகள் (Diaphragms)\n(2) கருப்பை வாய் மூடிகள் (Cervical caps)\n(3) வால்ட்கள் (Vaults)\n(4) காப்பர்-டி (CuT)\n(5) தோலடிப் பொருத்திகள் (Implants)\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(1), (2) மற்றும் (3) மட்டும்", "(1), (2), (3) மற்றும் (4) மட்டும்", "(4) மற்றும் (5) மட்டும்", "(1), (2), (3), (4) மற்றும் (5) அனைத்தும்"], "ans": 3, "exp": "இவை ஐந்துமே பெண்கள் பயன்படுத்தும் கருத்தடை சாதனங்களாகும். ஆண்களுக்கு ஆணுறை, கோய்டஸ் இன்டரப்டஸ், விந்தணு நாளத் தடை ஆகியவை உள்ளன."}, {"id": 74, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "தவறான கூற்று", "q": "மக்கள்தொகை வளர்ச்சி மற்றும் பிறப்புக் கட்டுப்பாடு குறித்த தவறான கூற்றைத் தேர்ந்தெடுக்கவும்:", "opts": ["கடந்த நூற்றாண்டில் சுகாதார வசதிகள் அதிகரிப்பும் மேம்பட்ட வாழ்க்கை நிலையும் மக்கள்தொகை வெடிப்புக்கு வழிவகுத்தன", "20/1000/ஆண்டு என்ற வளர்ச்சி விகிதம் உணவு, உறைவிடம் மற்றும் உடை போன்ற அடிப்படைத் தேவைகளில் கடும் பற்றாக்குறையை ஏற்படுத்தக்கூடும்", "NCERT பயிற்சி வினா 12(c)-இன்படி, கிராமப்புறப் பெண்களிடையே வாய்வழி மாத்திரைகள் மிகப் பிரபலமான கருத்தடை முறையாகும் என்ற கூற்று சரியானது", "குடும்ப அளவைக் கட்டுப்படுத்த பல்வேறு கருத்தடை முறைகளைப் பயன்படுத்த ஊக்குவிப்பதே மிக முக்கியமான நடவடிக்கையாகும்"], "ans": 2, "exp": "NCERT பயிற்சி வினா 12(c)-இல் 'Oral pills are very popular contraceptives among the rural women' என்பது *தவறான கூற்றாகத்* தரப்பட்டு அதைத் திருத்தக் கேட்கப்பட்டுள்ளது (நகர்ப்புறப் பெண்களிடையே வாய்வழி மாத்திரைகள் பிரபலம்)."}, {"id": 75, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட எந்தக் கருத்தடை முறையில் அண்டவிடுப்பும் (Ovulation) கருப்பதிதலும் (Implantation) தடுக்கப்படுவதோடு கருப்பை வாய் சளியின் (Cervical mucus) தன்மையும் மாற்றப்படுகிறது?", "opts": ["மருந்தில்லாத IUD (Lippes loop)", "வழக்கமான வாய்வழி கருத்தடை மாத்திரைகள் (Oral pills)", "கருக்குழாய் தடை (Tubectomy)", "ஆணுறை (Condom)"], "ans": 1, "exp": "வாய்வழி மாத்திரைகள் (மற்றும் ஊசிகள்/தோலடிப் பொருத்திகள்) அண்டவிடுப்பைத் தடுக்கும், கருப்பதிதலைத் தடுக்கும் மற்றும் கருப்பை வாய் சளியின் தரத்தை மாற்றி விந்தணு நுழைவைத் தடுக்கும்/மெதுவாக்கும்."}, {"id": 76, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று I & II", "q": "கூற்று I: கருக்குழாய் தடை (Tubectomy) செய்யப்பட்ட பெண்ணுக்கு மாதவிடாய் சுழற்சி முற்றிலும் நின்றுவிடும்.\nகூற்று II: கருக்குழாய் தடையில் அண்டகங்கள் (Ovaries) அகற்றப்படுவதில்லை; கருக்குழாயின் சிறு பகுதி மட்டுமே அகற்றப்பட்டு அல்லது கட்டப்படுகிறது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "கருக்குழாய் தடையில் அண்டகங்களும் ஹார்மோன் சுழற்சியும் இயல்பாகச் செயல்படும்; எனவே மாதவிடாய் சுழற்சி தொடரும். கூற்று I தவறு, கூற்று II சரி."}, {"id": 77, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "NCERT-இல் குறிப்பிடப்பட்டுள்ள 7 பெரும் கருத்தடைப் பிரிவுகளில் அடங்குபவை எவை?\n1. இயற்கை/பாரம்பரியம் (Natural/Traditional)\n2. தடுப்பு முறைகள் (Barrier)\n3. IUD-கள்\n4. வாய்வழி கருத்தடைகள் (Oral contraceptives)\n5. ஊசிகள் (Injectables) & தோலடிப் பொருத்திகள் (Implants)\n6. அறுவை சிகிச்சை முறைகள் (Surgical methods)\nமேற்கண்ட பட்டியல் முழுமையானதா?", "opts": ["ஆம், இவை அனைத்தும் NCERT-இல் உள்ள 7 பிரிவுகளைக் குறிக்கின்றன", "இல்லை, இதில் MTP-யும் ஒரு கருத்தடைப் பிரிவாக உள்ளது", "இல்லை, இதில் ART-யும் ஒரு கருத்தடைப் பிரிவாக உள்ளது", "இல்லை, இதில் பனிக்குடத் துளைப்பும் உள்ளது"], "ans": 0, "exp": "NCERT பக்கம் 43: Natural/Traditional, Barrier, IUDs, Oral contraceptives, Injectables, Implants, Surgical methods ஆகிய ஏழுமே கருத்தடைப் பிரிவுகள்."}, {"id": 78, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "விந்தணுக் கொல்லி க்ரீம்கள், ஜெல்லிகள் மற்றும் நுரைகள் (Spermicidal creams, jellies, foams) பொதுவாக எவற்றுடன் சேர்த்துப் பயன்படுத்தப்படுகின்றன?", "opts": ["வாய்வழி மாத்திரைகளுடன்", "திரைச்சவ்வுகள், கருப்பை வாய் மூடிகள் மற்றும் வால்ட்களுடன்", "விந்தணு நாளத் தடையுடன்", "பாலூட்டும் கால மாதவிடாய் இன்மையுடன்"], "ans": 1, "exp": "திரைச்சவ்வுகள், கருப்பை வாய் மூடிகள் மற்றும் வால்ட்களின் கருத்தடைத் திறனை அதிகரிக்க விந்தணுக் கொல்லி க்ரீம்கள், ஜெல்லிகள் மற்றும் நுரைகள் அவற்றோடு சேர்த்துப் பயன்படுத்தப்படுகின்றன."}, {"id": 79, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): முழுமையான பாலூட்டுதல் (Complete lactation) ஒரு இயற்கையான கருத்தடை முறையாக உதவக்கூடும்.\nகாரணம் (R): தீவிர பாலூட்டும் காலத்தில் அதிக புரோலாக்டின் காரணமாக அண்டவிடுப்பும் மாதவிடாய் சுழற்சியும் ஏற்படுவதில்லை; எனவே கருத்தரிப்பு வாய்ப்பு ஏறக்குறைய சுழியாகும் (6 மாதங்கள் வரை).", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பயிற்சி வினா 11(c) மற்றும் பிரிவு 3.2-இன்படி A மற்றும் R இரண்டும் சரி; R சரியான விளக்கம்."}, {"id": 80, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "காலவரிசை", "q": "28 நாள் வழக்கமான மாதவிடாய் சுழற்சியைக் கொண்ட ஒரு பெண் வழக்கமான வாய்வழி கருத்தடை மாத்திரையை உட்கொள்ளும்போது சரியான கால வரிசை எது?", "opts": ["முதல் 5 நாட்களுக்குள் தொடக்கம் → 21 நாட்கள் தினமும் மாத்திரை → 7 நாட்கள் இடைவெளி (மாதவிடாய் நிகழும்) → மீண்டும் அதே முறை", "10-ஆம் நாள் தொடக்கம் → 14 நாட்கள் மாத்திரை → 14 நாட்கள் இடைவெளி", "முதல் நாள் தொடக்கம் → 28 நாட்களும் இடைவெளியின்றி மாத்திரை", "14-ஆம் நாள் தொடக்கம் → 7 நாட்கள் மாத்திரை → 21 நாட்கள் இடைவெளி"], "ans": 0, "exp": "NCERT பக்கம் 45: மாதவிடாய் சுழற்சியின் முதல் 5 நாட்களுக்குள் தொடங்கி 21 நாட்கள் தினமும் உட்கொண்டு, 7 நாட்கள் இடைவெளி (அப்போது மாதவிடாய் நிகழும்) விட்டு மீண்டும் தொடர வேண்டும்."}, {"id": 81, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பொருத்துக", "q": "கருத்தடை முறைகளை அவற்றின் முக்கிய வரம்பு/சிறப்பம்சத்துடன் பொருத்துக:\nA. இயற்கை முறைகள்\nB. அறுவை சிகிச்சை முறைகள்\nC. ஆணுறைகள்\nD. தோலடிப் பொருத்திகள் (Implants)\nபட்டியல் II:\n1. மிகக் குறைந்த மீள்தன்மை\n2. STIs/AIDS பாதுகாப்பு மற்றும் தனியுரிமை\n3. பக்கவிளைவு இல்லை ஆனால் தோல்வி வாய்ப்பு அதிகம்\n4. மாத்திரைகளை விட நீண்ட செயல்பாட்டுக் காலம்", "opts": ["A-3, B-1, C-2, D-4", "A-1, B-3, C-2, D-4", "A-3, B-2, C-1, D-4", "A-4, B-1, C-2, D-3"], "ans": 0, "exp": "இயற்கை முறைகள் → தோல்வி வாய்ப்பு அதிகம் (3); அறுவை சிகிச்சை → மிகக் குறைந்த மீள்தன்மை (1); ஆணுறைகள் → STIs/AIDS பாதுகாப்பு (2); Implants → நீண்ட செயல்பாட்டுக் காலம் (4)."}, {"id": 82, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "தாமிரம் வெளியிடும் IUD-களுக்கும் ஹார்மோன் வெளியிடும் IUD-களுக்கும் இடையேயான முக்கிய வேறுபாடு என்ன?", "opts": ["தாமிர IUD-கள் மட்டுமே விந்தணு விழுங்குதலை அதிகரிக்கும்; ஹார்மோன் IUD-கள் செய்யாது", "தாமிர IUD-கள் Cu அயனிகள் மூலம் விந்தணு நகர்வு மற்றும் கருவுறச் செய்யும் திறனை அடக்கும்; ஹார்மோன் IUD-கள் கூடுதலாகக் கருப்பையைக் கருப்பதிதலுக்குத் தகுதியற்றதாகவும் கருப்பை வாயை விந்தணுக்களுக்கு எதிரானதாகவும் மாற்றும்", "ஹார்மோன் IUD-கள் மட்டுமே மருத்துவரால் பொருத்தப்பட வேண்டும்", "தாமிர IUD-கள் நிரந்தரமானவை; ஹார்மோன் IUD-கள் மீளக்கூடியவை"], "ans": 1, "exp": "இரு வகைகளும் விந்தணு விழுங்குதலை அதிகரிக்கும்; Cu IUD-கள் Cu அயனிகள் மூலம் விந்தணு நகர்வு/கருவுறச் செய்யும் திறனை அடக்கும்; ஹார்மோன் IUD-கள் கருப்பையைக் கருப்பதிதலுக்குத் தகுதியற்றதாகவும் கருப்பை வாயை எதிரானதாகவும் மாற்றும்."}, {"id": 83, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "தவறான கூற்று", "q": "கீழ்க்கண்டவற்றுள் எது தவறான இணையால் (Mismatch) அமைந்துள்ளது?", "opts": ["மருந்தில்லாத IUD — லிப்பஸ் வளையம்", "தாமிரம் வெளியிடும் IUD — மல்டிலோட் 375", "ஹார்மோன் வெளியிடும் IUD — LNG-20", "மீண்டும் பயன்படுத்தக்கூடிய தடுப்பு — பெண் ஆணுறை"], "ans": 3, "exp": "பெண் ஆணுறை (மற்றும் ஆண் ஆணுறை) ஒருமுறை பயன்படுத்தித் தூக்கி எறியக்கூடியது (disposable), மீண்டும் பயன்படுத்தக்கூடியது அல்ல."}, {"id": 84, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று I & II", "q": "கூற்று I: உலக மக்கள்தொகை 1900-இல் 2000 மில்லியனாக இருந்தது.\nகூற்று II: இந்திய மக்கள்தொகை மே 2011-இல் 1.2 பில்லியனைக் கடந்தது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "2 பில்லியன் = 2000 மில்லியன் (1900 உலக மக்கள்தொகை). மே 2011-இல் இந்திய மக்கள்தொகை 1.2 பில்லியனைக் கடந்தது. இரண்டும் சரி."}, {"id": 85, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்ட கருத்தடை முறைகளில் எவை கருவுறுதலை (Fertilisation) நடக்கவிடாமல் தடுக்கின்றன?\n(i) ஆணுறைகள்\n(ii) விந்தணு நாளத் தடை (Vasectomy)\n(iii) கருக்குழாய் தடை (Tubectomy)\n(iv) கால இடைவெளித் தவிர்ப்பு\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(i) மற்றும் (iv) மட்டும்", "(ii) மற்றும் (iii) மட்டும்", "(i), (ii) மற்றும் (iii) மட்டும்", "(i), (ii), (iii) மற்றும் (iv) அனைத்தும்"], "ans": 3, "exp": "இந்நான்கு முறைகளுமே விந்தணுவும் அண்டமும் சந்திப்பதைத் தடுத்து கருவுறுதலைத் தடுக்கின்றன."}, {"id": 86, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "ஒரு பெண்ணிற்கு 28 நாட்கள் கொண்ட மாதவிடாய் சுழற்சி உள்ளது. கால இடைவெளித் தவிர்ப்பு முறையைப் பின்பற்றி அவர் எந்த நாட்களில் உடலுறவைத் தவிர்க்க வேண்டும், ஏன்?", "opts": ["1–7 நாட்கள்; அப்போது கருப்பதிதல் நிகழும்", "10–17 நாட்கள்; அப்போது அண்டவிடுப்பு எதிர்பார்க்கப்படுவதால் கருவுறுதல் வாய்ப்பு மிக அதிகம்", "20–28 நாட்கள்; அப்போது கார்பஸ் லூட்டியம் அழியும்", "5–9 நாட்கள்; அப்போது எண்டோமெட்ரியம் உதிரும்"], "ans": 1, "exp": "10 முதல் 17-ஆம் நாள் வரை அண்டவிடுப்பு எதிர்பார்க்கப்படுவதால் அது 'வளமான காலம்' (fertile period) எனப்படும்."}, {"id": 87, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "படம் சார்ந்த வினா", "q": "NCERT படம் 3.4(b)-இல் காட்டப்பட்டுள்ள கருக்குழாய் தடை (Tubectomy) எந்த இரு வழிகளில் செய்யப்படலாம்?", "opts": ["வயிற்றில் சிறிய வெட்டு (abdomen) அல்லது யோனி வழியாக (through vagina)", "விரைப்பையில் சிறிய வெட்டு அல்லது மலக்குடல் வழியாக", "கருப்பை வாய் வழியாக மட்டும்", "மார்புப் பகுதியில் சிறிய வெட்டு வழியாக"], "ans": 0, "exp": "NCERT பக்கம் 46: கருக்குழாய் தடையில் கருக்குழாயின் சிறு பகுதி வயிற்றில் சிறிய வெட்டு மூலமாகவோ அல்லது யோனி வழியாகவோ அகற்றப்படுகிறது அல்லது கட்டப்படுகிறது."}, {"id": 88, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): கருத்தடைகளின் பரவலான பயன்பாடு கட்டுப்பாடற்ற மக்கள்தொகை வளர்ச்சியைத் தடுப்பதில் குறிப்பிடத்தக்க பங்காற்றுகிறது.\nகாரணம் (R): தனிப்பட்ட காரணங்களுக்காகக் கர்ப்பத்தைத் தடுக்க, தள்ளிப்போட அல்லது குழந்தைகளுக்கிடையே இடைவெளி விட மக்கள் இம்முறைகளைப் பயன்படுத்த வேண்டிய கட்டாயத்தில் உள்ளனர்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 1, "exp": "NCERT பக்கம் 46-இன்படி A மற்றும் R இரண்டும் சரியான தனித்தனி உண்மைகள்; R என்பது தனிநபர் பயன்பாட்டுக் காரணத்தைக் கூறுகிறது, மக்கள்தொகைக் கட்டுப்பாட்டின் முழு விளக்கமல்ல."}, {"id": 89, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "தவறான கூற்று", "q": "ஊசிகள் (Injectables) மற்றும் தோலடிப் பொருத்திகள் (Implants) குறித்த தவறான கூற்று எது?", "opts": ["இவற்றில் புரோஜெஸ்டோஜன் தனியாகவோ ஈஸ்ட்ரோஜனுடன் சேர்ந்தோ பயன்படுத்தப்படுகிறது", "இவை தோலின் அடியில் (under the skin) செலுத்தப்படுகின்றன/பொருத்தப்படுகின்றன", "இவற்றின் செயல்பாட்டு முறை வாய்வழி மாத்திரைகளிலிருந்து முற்றிலும் மாறுபட்டது", "இவற்றின் செயல்பாட்டுக் காலம் (effective periods) வாய்வழி மாத்திரைகளை விட மிக நீண்டது"], "ans": 2, "exp": "NCERT பக்கம் 45: ஊசிகள் மற்றும் தோலடிப் பொருத்திகளின் செயல்பாட்டு முறை வாய்வழி மாத்திரைகளைப் போன்றதே (similar to that of pills); முற்றிலும் மாறுபட்டது அல்ல."}, {"id": 90, "sec": "3.2", "secName": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்டவற்றுள் எது ஒரு சிறந்த கருத்தடைக்கான பண்புகளில் *அடங்காதது*?", "opts": ["பயனருக்கு எளிமையானது (User-friendly)", "மீள முடியாதது (Irreversible)", "பக்கவிளைவுகள் இல்லாதது அல்லது மிகக் குறைந்தது", "பாலியல் உந்துதல் மற்றும் பாலியல் செயலில் குறுக்கிடாதது"], "ans": 1, "exp": "ஒரு சிறந்த கருத்தடை *மீளக்கூடியதாக* (reversible) இருக்க வேண்டும்; மீள முடியாததாக (irreversible) அல்ல."}, {"id": 91, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "மருத்துவக் கருக்கலைப்பு (MTP) என்பது எவ்வாறு வரையறுக்கப்படுகிறது?", "opts": ["இயற்கையாகத் தானாகவே நிகழும் கருச்சிதைவு (Spontaneous abortion)", "முழு கர்ப்ப காலத்திற்கு முன்பே வேண்டுமென்றே அல்லது தன்னார்வமாகக் கர்ப்பத்தை முடித்துக் கொள்ளுதல் (Intentional or voluntary termination of pregnancy before full term)", "கருப்பதிதல் நிகழ்வதற்கு முன்பே தடுப்பது", "அறுவை சிகிச்சை மூலம் கருக்குழாயைக் கட்டுவது"], "ans": 1, "exp": "முழு கர்ப்ப காலத்திற்கு முன்பு வேண்டுமென்றே அல்லது தன்னார்வமாகக் கர்ப்பத்தை முடித்துக் கொள்ளுதல் மருத்துவக் கருக்கலைப்பு (MTP) அல்லது தூண்டப்பட்ட கருக்கலைப்பு (induced abortion) எனப்படும்."}, {"id": 92, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "உலகளவில் ஒரு ஆண்டில் சுமார் எத்தனை மில்லியன் MTP-கள் செய்யப்படுகின்றன, மற்றும் அது ஒரு ஆண்டில் கருத்தரிக்கப்படும் மொத்த கர்ப்பங்களில் எவ்வளவு பங்காகும்?", "opts": ["45 முதல் 50 மில்லியன்; மொத்த கர்ப்பங்களில் 1/5 பங்கு", "10 முதல் 20 மில்லியன்; மொத்த கர்ப்பங்களில் 1/10 பங்கு", "45 முதல் 50 மில்லியன்; மொத்த கர்ப்பங்களில் 1/3 பங்கு", "75 முதல் 80 மில்லியன்; மொத்த கர்ப்பங்களில் 1/4 பங்கு"], "ans": 0, "exp": "NCERT பக்கம் 46: உலகளவில் ஆண்டொன்றுக்கு சுமார் 45 முதல் 50 மில்லியன் MTP-கள் செய்யப்படுகின்றன; இது மொத்த கருத்தரிப்புகளில் 1/5 பங்காகும் (1/5th)."}, {"id": 93, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "காலவரிசை", "q": "இந்திய அரசு மருத்துவக் கருக்கலைப்பை (MTP) கடுமையான நிபந்தனைகளுடன் எந்த ஆண்டில் சட்டப்பூர்வமாக்கியது, மற்றும் அதன் திருத்தச் சட்டம் (Amendment Act) எந்த ஆண்டில் இயற்றப்பட்டது?", "opts": ["1951 மற்றும் 2011", "1971 மற்றும் 2017", "1971 மற்றும் 2015", "1981 மற்றும் 2017"], "ans": 1, "exp": "இந்திய அரசு 1971-இல் MTP-ஐச் சட்டப்பூர்வமாக்கியது; பின்னர் MTP (திருத்த) சட்டம் 2017-ஆம் ஆண்டில் இயற்றப்பட்டது."}, {"id": 94, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): இந்திய அரசு MTP-ஐச் சில கடுமையான நிபந்தனைகளுடன் 1971-இல் சட்டப்பூர்வமாக்கியது.\nகாரணம் (R): இந்தியாவில் அதிகமாகப் பதிவாகியுள்ள கண்மூடித்தனமான மற்றும் சட்டவிரோதமான பெண் சிசுக்கொலைகளைத் (female foeticides) தடுப்பதும் MTP தவறாகப் பயன்படுத்தப்படுவதைத் தவிர்ப்பதும் இதன் நோக்கமாகும்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பக்கம் 46-இன்படி A மற்றும் R இரண்டும் சரி; R என்பது A-க்கான நேரடி விளக்கம்."}, {"id": 95, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "MTP (திருத்த) சட்டம், 2017-இன்படி, எத்தனை வாரங்கள் வரையிலான கர்ப்பத்தை ஒரு பதிவு பெற்ற மருத்துவப் பயிற்சியாளரின் (1 RMP) கருத்தின் அடிப்படையிலும், எத்தனை வாரங்கள் வரையிலான கர்ப்பத்தை இரண்டு பதிவு பெற்ற மருத்துவப் பயிற்சியாளர்களின் (2 RMPs) கருத்தின் அடிப்படையிலும் கலைக்கலாம்?", "opts": ["முதல் 12 வாரங்கள் வரை: 1 RMP; 12 வாரங்களுக்கு மேல் 24 வாரங்களுக்குக் குறைவாக: 2 RMPs", "முதல் 8 வாரங்கள் வரை: 1 RMP; 8 முதல் 20 வாரங்கள் வரை: 2 RMPs", "முதல் 12 வாரங்கள் வரை: 2 RMPs; 12 முதல் 24 வாரங்கள் வரை: 3 RMPs", "முதல் 16 வாரங்கள் வரை: 1 RMP; 16 முதல் 28 வாரங்கள் வரை: 2 RMPs"], "ans": 0, "exp": "MTP (Amendment) Act, 2017: முதல் 12 வாரங்கள் வரை → 1 பதிவு பெற்ற மருத்துவர் (RMP); 12 வாரங்களுக்கு மேல் ஆனால் 24 வாரங்களுக்குக் குறைவாக → 2 பதிவு பெற்ற மருத்துவர்கள் (RMPs) நல்லெண்ண அடிப்படையில்."}, {"id": 96, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "பல கூற்றுகள்", "q": "MTP (திருத்த) சட்டம், 2017-இன்படி கர்ப்பத்தை முடித்துக்கொள்வதற்கான சட்டப்பூர்வ அடிப்படைகள் (Grounds) எவை?\n(i) கர்ப்பத்தைத் தொடர்வது கர்ப்பிணிப் பெண்ணின் உயிருக்கு ஆபத்தையோ அல்லது அவரின் உடல் அல்லது மன நலத்திற்குக் கடுமையான காயத்தையோ ஏற்படுத்தும் நிலை.\n(ii) குழந்தை பிறந்தால் அது தீவிரமான ஊனமுற்றதாக இருக்கும் அளவுக்கு உடல் அல்லது மனக் குறைபாடுகளால் பாதிக்கப்படும் கணிசமான ஆபத்து (substantial risk) உள்ள நிலை.\n(iii) கரு பெண் குழந்தையாக இருக்கும் நிலை.\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(i) மட்டும்", "(i) மற்றும் (ii) மட்டும்", "(ii) மற்றும் (iii) மட்டும்", "(i), (ii) மற்றும் (iii)"], "ans": 1, "exp": "NCERT பக்கம் 46 பெட்டிச் செய்தியின்படி (i) மற்றும் (ii) ஆகிய இரண்டும் மட்டுமே சட்டப்பூர்வ அடிப்படைகள்; (iii) முற்றிலும் சட்டவிரோதம்."}, {"id": 97, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "கூற்று I & II", "q": "கூற்று I: கர்ப்பத்தின் முதல் மூன்று மாதங்களில் (First trimester, அதாவது 12 வாரங்கள் வரை) செய்யப்படும் MTP ஒப்பீட்டளவில் பாதுகாப்பானது.\nகூற்று II: இரண்டாவது மூன்று மாதங்களில் (Second trimester) செய்யப்படும் கருக்கலைப்புகள் மிகவும் ஆபத்தானவை (much more riskier).", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "முதல் 12 வாரங்களுக்குள் (முதல் மூன்று மாதங்கள்) MTP ஒப்பீட்டளவில் பாதுகாப்பானது; இரண்டாவது மூன்று மாதங்களில் மிகவும் ஆபத்தானது."}, {"id": 98, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "NCERT பயிற்சி வினா 11(a)-இன்படி, 'கருக்கலைப்புகள் இயற்கையாகத் தானாகவும் (spontaneously) நிகழக்கூடும்' என்ற கூற்று சரியா அல்லது தவறா?", "opts": ["சரி — இயற்கையான/தானாக நிகழும் கருச்சிதைவு (Spontaneous abortion) ஏற்படலாம்; MTP என்பது தூண்டப்பட்ட (induced) கருக்கலைப்பு மட்டுமே", "தவறு — கருக்கலைப்பு எப்போதும் மருத்துவ ரீதியாகத் தூண்டப்பட்டால் மட்டுமே நிகழும்", "தவறு — இரண்டாவது மூன்று மாதங்களில் மட்டுமே தானாக நிகழும்", "சரி — ஆனால் அது மனிதர்களில் நிகழ்வதில்லை"], "ans": 0, "exp": "கருக்கலைப்பு இயற்கையாகத் தானாகவும் (spontaneous abortion / miscarriage) நிகழலாம். எனவே NCERT பயிற்சி வினா 11(a) கூற்று 'சரி' (True)."}, {"id": 99, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "பல கூற்றுகள்", "q": "MTP பொதுவாக எத்தகைய சூழ்நிலைகளில் செய்யப்படுகிறது என NCERT குறிப்பிடுகிறது?\n(a) பாதுகாப்பற்ற உடலுறவால் ஏற்படும் தேவையற்ற கர்ப்பம்\n(b) உடலுறவின் போது பயன்படுத்திய கருத்தடை தோல்வியடைதல்\n(c) பாலியல் வன்கொடுமை (Rapes) காரணமாக ஏற்படும் கர்ப்பம்\n(d) கர்ப்பத்தைத் தொடர்வது தாய்க்கோ கருவுக்கோ அல்லது இருவருக்குமோ தீங்கு விளைவிக்கும் அல்லது உயிருக்கு ஆபத்தான நிலை\nஎத்தனை சரியானவை?", "opts": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி"], "ans": 3, "exp": "NCERT பக்கம் 46-இன்படி (a), (b), (c), (d) ஆகிய நான்கு சூழ்நிலைகளிலும் MTP மேற்கொள்ளப்படுகிறது."}, {"id": 100, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "தவறான கூற்று", "q": "MTP தொடர்பான கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["பல நாடுகளில் உணர்ச்சி, அறநெறி, மத மற்றும் சமூகப் பிரச்சனைகள் காரணமாக MTP-ஐ சட்டப்பூர்வமாக்குவது குறித்து விவாதம் நடைபெற்று வருகிறது", "தகுதியற்ற போலி மருத்துவர்களால் (unqualified quacks) சட்டவிரோதமாக செய்யப்படும் MTP-கள் பாதுகாப்பற்றவை மற்றும் உயிருக்கே ஆபத்தானவை", "MTP என்பது மக்கள்தொகைக் கட்டுப்பாட்டிற்கான வழக்கமான கருத்தடை முறையாகப் பரிந்துரைக்கப்படுகிறது", "பனிக்குடத் துளைப்பைத் தவறாகப் பயன்படுத்திப் பெண் கருவைக் கண்டறிந்து MTP செய்வது முற்றிலும் சட்டவிரோதம்"], "ans": 2, "exp": "MTP என்பது கருத்தடை முறை அல்ல; அது தேவையற்ற அல்லது ஆபத்தான கர்ப்பத்தை முடித்துக் கொள்ளும் மருத்துவ நடைமுறை மட்டுமே."}, {"id": 101, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "MTP (திருத்த) சட்டம், 2017 இயற்றப்பட்டதன் முதன்மை நோக்கம் என்ன?", "opts": ["சட்டவிரோத கருக்கலைப்புகளின் எண்ணிக்கையையும் அதனால் ஏற்படும் தாய்மார்கள் இறப்பு (maternal mortality) மற்றும் நோய் பாதிப்புகளையும் (morbidity) குறைத்தல்", "பாலினம் கண்டறியும் சோதனைகளை அனுமதித்தல்", "அனைத்து கருக்கலைப்புகளையும் 36 வாரங்கள் வரை அனுமதித்தல்", "மருத்துவர் ஆலோசனையின்றி கருக்கலைப்பு மாத்திரைகளை விற்றல்"], "ans": 0, "exp": "NCERT பக்கம் 46 பெட்டிச் செய்தி: சட்டவிரோத கருக்கலைப்பு மற்றும் அதன் விளைவாக ஏற்படும் தாய்மார்கள் இறப்பு மற்றும் நோய் பாதிப்பைக் குறைப்பதே 2017 திருத்தச் சட்டத்தின் நோக்கம்."}, {"id": 102, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): பாதுகாப்பற்ற உடலுறவைத் தவிர்ப்பது மற்றும் சட்டவிரோத கருக்கலைப்புகளின் ஆபத்துகள் குறித்த பயனுள்ள ஆலோசனை (Effective counselling) வழங்குவது அவசியம்.\nகாரணம் (R): இவ்வாலோசனையும் கூடுதல் சுகாதார வசதிகளும் சட்டவிரோத கருக்கலைப்பு மற்றும் பெண் சிசுக்கொலை போன்ற ஆரோக்கியமற்ற போக்கை மாற்றியமைக்க உதவும்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பக்கம் 47 முதல் பத்தியின்படி A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்."}, {"id": 103, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "கர்ப்பத்தின் 18-ஆவது வாரத்தில் உள்ள ஒரு பெண்ணிற்குக் கர்ப்பத்தைத் தொடர்வது உயிருக்கு ஆபத்தானது எனக் கண்டறியப்படுகிறது. MTP (திருத்த) சட்டம் 2017-இன்படி என்ன தேவை?", "opts": ["12 வாரங்களைத் தாண்டிவிட்டதால் MTP செய்யவே முடியாது", "ஒரு பதிவு பெற்ற மருத்துவப் பயிற்சியாளரின் (1 RMP) கருத்து மட்டும் போதும்", "இரண்டு பதிவு பெற்ற மருத்துவப் பயிற்சியாளர்கள் (2 RMPs) நல்லெண்ண அடிப்படையில் தேவையான காரணம் உள்ளது எனக் கருத வேண்டும்", "உச்ச நீதிமன்ற அனுமதி மட்டுமே ஒரே வழி"], "ans": 2, "exp": "18 வாரம் என்பது '12 வாரங்களுக்கு மேல் ஆனால் 24 வாரங்களுக்குக் குறைவாக' என்ற வரம்பில் வருவதால் 2 RMPs-இன் கருத்து தேவை."}, {"id": 104, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "கூற்று I & II", "q": "கூற்று I: உலகில் கருத்தரிக்கப்படும் மொத்த கர்ப்பங்களில் சுமார் 20% (1/5 பங்கு) MTP மூலம் முடிக்கப்படுகின்றன.\nகூற்று II: பெரும்பாலான MTP-கள் தகுதிவாய்ந்த மருத்துவமனைகளில் மட்டுமே பாதுகாப்பாகச் செய்யப்படுகின்றன என்பது கவலையளிக்கும் போக்காக உள்ளது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 1, "exp": "கூற்று I சரி (1/5 = 20%). கூற்று II தவறு — பெரும்பாலான MTP-கள் தகுதியற்ற போலி மருத்துவர்களால் (unqualified quacks) சட்டவிரோதமாகச் செய்யப்படுகின்றன என்பதே கவலையளிக்கும் போக்காகும்."}, {"id": 105, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "பொருத்துக", "q": "MTP தொடர்பான அம்சங்களைப் பொருத்துக:\nA. 1971\nB. 2017\nC. 12 வாரங்கள் வரை\nD. >12 முதல் <24 வாரங்கள்\nபட்டியல் II:\n1. MTP (திருத்த) சட்டம்\n2. 2 RMPs கருத்து அவசியம்\n3. இந்தியாவில் MTP சட்டப்பூர்வமாக்கம்\n4. ஒப்பீட்டளவில் பாதுகாப்பான முதல் மூன்று மாத காலம் & 1 RMP கருத்து", "opts": ["A-3, B-1, C-4, D-2", "A-1, B-3, C-4, D-2", "A-3, B-1, C-2, D-4", "A-4, B-1, C-3, D-2"], "ans": 0, "exp": "1971 → சட்டப்பூர்வமாக்கம் (3); 2017 → திருத்தச் சட்டம் (1); ≤12 வாரம் → பாதுகாப்பானது & 1 RMP (4); >12 to <24 வாரம் → 2 RMPs (2)."}, {"id": 106, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "பனிக்குடத் துளைப்பைத் தவறாகப் பயன்படுத்திப் பெண் கருவைக் கலைப்பது ஏன் தவிர்க்கப்பட வேண்டும் என NCERT பக்கம் 47-இல் கூறப்பட்டுள்ளது?", "opts": ["அது இளம் தாய்க்கும் கருவுக்கும் (both for the young mother and the foetus) ஆபத்தானது என்பதால் மற்றும் அது முற்றிலும் சட்டவிரோதம் என்பதால்", "அது மிகவும் மலிவானது என்பதால்", "அது முதல் மூன்று மாதங்களில் மட்டுமே செய்யப்படுவதால்", "அது ஆண் கருவுக்கு மட்டுமே ஆபத்தானது என்பதால்"], "ans": 0, "exp": "NCERT பக்கம் 47: இத்தகைய நடைமுறைகள் இளம் தாய்க்கும் கருவுக்கும் ஆபத்தானவை மற்றும் சட்டவிரோதமானவை."}, {"id": 107, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "தவறான கூற்று", "q": "MTP (திருத்த) சட்டம், 2017 குறித்த கீழ்க்கண்டவற்றில் தவறான கூற்று எது?", "opts": ["முதல் 12 வாரங்களுக்குள் 1 பதிவு பெற்ற மருத்துவப் பயிற்சியாளரின் கருத்து போதுமானது", "12 வாரங்களுக்கு மேல் 24 வாரங்களுக்குக் குறைவான கர்ப்பத்திற்கு 2 பதிவு பெற்ற மருத்துவப் பயிற்சியாளர்களின் கருத்து தேவை", "கர்ப்பிணிப் பெண்ணின் மன நலத்திற்குக் கடுமையான பாதிப்பு ஏற்படும் நிலை இதில் கருத்தில் கொள்ளப்படுவதில்லை", "குழந்தை பிறந்தால் தீவிர உடல் அல்லது மனக் குறைபாடுகளுடன் பிறக்கும் அபாயம் இருந்தால் MTP அனுமதிக்கப்படும்"], "ans": 2, "exp": "உடல் நலம் மட்டுமின்றி *மன நலத்திற்கும்* (physical or mental health) கடுமையான காயம் ஏற்படும் நிலை MTP 2017 சட்டத்தில் அனுமதிக்கப்பட்ட காரணமாகும்."}, {"id": 108, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): இரண்டாவது மூன்று மாதங்களில் (Second trimester) செய்யப்படும் MTP முதல் மூன்று மாதங்களில் செய்யப்படும் MTP-ஐ விட மிகவும் ஆபத்தானது.\nகாரணம் (R): 12 வாரங்களுக்குப் பிறகு கரு தாயின் கருப்பை திசுக்களுடன் ஆழமாக இணைந்து நன்கு வளர்ச்சியடைந்திருக்கும்; அதனை அகற்றுவது அதிக இரத்தப்போக்கு மற்றும் சிக்கல்களை ஏற்படுத்தும்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "முதல் 12 வாரங்களுக்குள் (1st trimester) MTP ஒப்பீட்டளவில் பாதுகாப்பானது; 2nd trimester-இல் கரு நன்கு இணைந்து வளர்ந்துவிடுவதால் மிக ஆபத்தானது."}, {"id": 109, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "பல கூற்றுகள்", "q": "பல நாடுகளில் MTP-ஐ ஏற்பதா/சட்டப்பூர்வமாக்குவதா என்ற விவாதம் எந்தெந்தப் பிரச்சனைகளை உள்ளடக்கியதாக NCERT குறிப்பிடுகிறது?\n(1) உணர்ச்சி சார்ந்த (Emotional)\n(2) அறநெறி சார்ந்த (Ethical)\n(3) மத சார்ந்த (Religious)\n(4) சமூக சார்ந்த (Social)\nசரியானதைத் தேர்ந்தெடுக்கவும்:", "opts": ["(1) மற்றும் (2) மட்டும்", "(2) மற்றும் (3) மட்டும்", "(1), (3) மற்றும் (4) மட்டும்", "(1), (2), (3) மற்றும் (4) அனைத்தும்"], "ans": 3, "exp": "NCERT பக்கம் 46: emotional, ethical, religious and social issues ஆகிய நான்கும் MTP விவாதத்தில் உள்ளன."}, {"id": 110, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "கர்ப்பத்தின் 10-ஆவது வாரத்தில் கருத்தடை தோல்வியால் ஏற்பட்ட தேவையற்ற கர்ப்பத்திற்கு MTP செய்ய விரும்பும் ஒரு பெண்ணிற்கு 2017 திருத்தச் சட்டத்தின்படி எத்தனை பதிவு பெற்ற மருத்துவர்களின் கருத்து தேவை?", "opts": ["ஒருவர் (1 RMP)", "இருவர் (2 RMPs)", "மூவர் (3 RMPs)", "மருத்துவர் கருத்து தேவையில்லை"], "ans": 0, "exp": "10 வாரம் என்பது முதல் 12 வாரங்களுக்குள் (first trimester) வருவதால் 1 பதிவு பெற்ற மருத்துவப் பயிற்சியாளரின் (1 RMP) கருத்து போதுமானது."}, {"id": 111, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "கூற்று I & II", "q": "கூற்று I: MTP என்பது தூண்டப்பட்ட கருக்கலைப்பு (Induced abortion) என்றும் அழைக்கப்படுகிறது.\nகூற்று II: உலகளவில் ஆண்டொன்றுக்கு நடைபெறும் மொத்த கருத்தரிப்புகளின் எண்ணிக்கை சுமார் 225 முதல் 250 மில்லியன் என MTP தரவுகளிலிருந்து கணிக்கலாம்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "45–50 மில்லியன் MTP-கள் என்பது மொத்த கருத்தரிப்புகளில் 1/5 பங்கு எனில், மொத்த கருத்தரிப்புகள் = 5 × (45–50) = 225–250 மில்லியன். இரு கூற்றுகளும் சரி."}, {"id": 112, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "MTP என்பது எந்த இரு தீய போக்குகளுடன் இந்தியாவில் தவறாக இணைக்கப்பட்டுப் பயன்படுத்தப்படுகிறது என NCERT எச்சரிக்கிறது?", "opts": ["தகுதியற்ற போலி மருத்துவர்களால் சட்டவிரோத கருக்கலைப்பு மற்றும் பாலினம் கண்டறியப் பனிக்குடத் துளைப்பைத் தவறாகப் பயன்படுத்துதல்", "IVF மற்றும் GIFT தவறாகப் பயன்படுத்துதல்", "ஆணுறை மற்றும் IUD தவறாகப் பயன்படுத்துதல்", "தடுப்பூசி மற்றும் தாய்ப்பால் தவிர்த்தல்"], "ans": 0, "exp": "NCERT பக்கம் 46: (1) தகுதியற்ற போலி மருத்துவர்களால் சட்டவிரோத MTP, (2) பனிக்குடத் துளைப்பைத் தவறாகப் பயன்படுத்திப் பெண் கருவைக் கலைத்தல்."}, {"id": 113, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "தவறான கூற்று", "q": "கீழ்க்கண்டவற்றுள் எது MTP குறித்த தவறான கூற்று?", "opts": ["MTP என்பது முழு கர்ப்ப காலத்திற்கு முன்பு செய்யப்படும் தன்னார்வ கருக்கலைப்பாகும்", "கர்ப்பத்தின் 12 வாரங்களுக்குள் செய்யப்படும் MTP ஒப்பீட்டளவில் பாதுகாப்பானது", "MTP 2017 திருத்தச் சட்டப்படி 24 வாரங்களுக்குப் பிறகும் ஒரு மருத்துவரின் கருத்தில் எளிதாக MTP செய்யலாம்", "தாய்க்கோ கருவுக்கோ உயிருக்கு ஆபத்து உள்ள நிலையில் MTP அவசியமானதாகும்"], "ans": 2, "exp": "MTP 2017 சட்டத்தின்படி 12 வாரம் வரை 1 RMP, >12 முதல் <24 வாரம் வரை 2 RMPs; 24 வாரங்களுக்குப் பிறகு ஒரு மருத்துவரின் கருத்தில் செய்ய முடியாது."}, {"id": 114, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): மருத்துவக் கருக்கலைப்பு (MTP) இந்தியாவில் முழுமையாகத் தடை செய்யப்பட்டுள்ளது.\nகாரணம் (R): தாய்க்கோ கருவுக்கோ தீங்கு விளைவிக்கும் கர்ப்பங்கள், பாலியல் வன்கொடுமை அல்லது கருத்தடை தோல்வி போன்ற சூழ்நிலைகளில் கடுமையான நிபந்தனைகளுடன் இந்தியாவில் MTP சட்டப்பூர்வமாக அனுமதிக்கப்படுகிறது.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 3, "exp": "இந்தியாவில் MTP 1971 முதல் கடுமையான நிபந்தனைகளுடன் சட்டப்பூர்வமானது; முழுமையாகத் தடை செய்யப்படவில்லை. எனவே A தவறு, R சரி."}, {"id": 115, "sec": "3.3", "secName": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)", "fmt": "NCERT நுணுக்கம்", "q": "கருவில் கடுமையான மரபணுக் குறைபாடு (எ.கா. உயிர்வாழ முடியாத தீவிர ஊனம்) 16-ஆவது வாரத்தில் கண்டறியப்பட்டால், 2017 MTP சட்டத்தின் கீழ் எடுக்கப்படும் சரியான மருத்துவ நடவடிக்கை எது?", "opts": ["இரண்டு பதிவு பெற்ற மருத்துவப் பயிற்சியாளர்களின் (2 RMPs) நல்லெண்ணக் கருத்தின் அடிப்படையில் MTP மேற்கொள்ளலாம்", "ஒரு செவிலியரின் அனுமதியுடன் MTP செய்யலாம்", "12 வாரங்களைத் தாண்டியதால் எந்தச் சூழ்நிலையிலும் MTP அனுமதிக்கப்படாது", "பனிக்குடத் துளைப்பு மூலம் கருவைக் குணப்படுத்தலாம்"], "ans": 0, "exp": "16 வாரம் (>12 மற்றும் <24 வாரங்கள்) + தீவிர உடல்/மன ஊன அபாயம் என்பதால் 2 RMPs-இன் நல்லெண்ணக் கருத்தின் அடிப்படையில் MTP அனுமதிக்கப்படும்."}, {"id": 116, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "உடலுறவு மூலம் பரவும் தொற்றுகள் அல்லது நோய்கள் கூட்டாக எவ்வாறு அழைக்கப்படுகின்றன?", "opts": ["STIs (பால்வினைத் தொற்றுகள்), VD (பால்வினை நோய்கள்) அல்லது RTIs (இனப்பெருக்க வழித் தொற்றுகள்)", "PIDs (இடுப்பு அழற்சி நோய்கள்) மட்டுமே", "ARTs மட்டுமே", "IUDs மற்றும் RCH நோய்கள்"], "ans": 0, "exp": "உடலுறவு மூலம் பரவும் நோய்கள் Sexually Transmitted Infections (STI), Venereal Diseases (VD) அல்லது Reproductive Tract Infections (RTI) என அழைக்கப்படுகின்றன."}, {"id": 117, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "NCERT-இல் பட்டியலிடப்பட்டுள்ள பால்வினைத் தொற்றுகளில் (STIs) எந்த மூன்றைத் தவிர மற்ற அனைத்தும் முன்கூட்டியே கண்டறிந்து முறையாகச் சிகிச்சை அளித்தால் முற்றிலும் குணப்படுத்தக்கூடியவை (completely curable)?", "opts": ["ஹெபடைடிஸ்-B (Hepatitis-B), பிறப்புறுப்பு அக்கி (Genital herpes) மற்றும் HIV தொற்று", "கொனோரியா, சிபிலிஸ் மற்றும் கிளமிடியாசிஸ்", "டிரைகோமோனியாசிஸ், பிறப்புறுப்பு மருக்கள் மற்றும் சிபிலிஸ்", "ஹெபடைடிஸ்-B, கொனோரியா மற்றும் HIV தொற்று"], "ans": 0, "exp": "NCERT பக்கம் 47: ஹெபடைடிஸ்-B, பிறப்புறுப்பு அக்கி (Genital herpes) மற்றும் HIV ஆகிய மூன்றைத் தவிர பிற STIs முன்கூட்டியே கண்டறிந்து சிகிச்சை அளித்தால் முற்றிலும் குணமாகும்."}, {"id": 118, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "பல கூற்றுகள்", "q": "ஹெபடைடிஸ்-B மற்றும் HIV தொற்றுகள் உடலுறவு மட்டுமின்றி வேறு எந்தெந்த வழிகளில் பரவக்கூடும்?\n(1) தொற்றுள்ள நபர்களுடன் ஊசிகள் மற்றும் அறுவை சிகிச்சைக் கருவிகளைப் பகிர்ந்து கொள்ளுதல்\n(2) இரத்தமாற்றம் (Transfusion of blood)\n(3) தொற்றுள்ள தாயிடமிருந்து வளரும் கருவுக்கு (Infected mother to foetus)\n(4) தொற்றுள்ள நபருடன் கைகுலுக்குதல் மற்றும் உணவு பகிர்தல்\nசரியான தொகுப்பைத் தேர்ந்தெடுக்கவும்:", "opts": ["(1) மற்றும் (2) மட்டும்", "(1), (2) மற்றும் (3) மட்டும்", "(2), (3) மற்றும் (4) மட்டும்", "(1), (2), (3) மற்றும் (4)"], "ans": 1, "exp": "NCERT பக்கம் 47: ஊசி/அறுவை சிகிச்சைக் கருவி பகிர்வு, இரத்தமாற்றம், தொற்றுள்ள தாயிடமிருந்து கருவுக்கு ஆகிய வழிகளில் ஹெபடைடிஸ்-B மற்றும் HIV பரவும். கைகுலுக்குதல்/உணவால் பரவாது."}, {"id": 119, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "NCERT-இன்படி, பால்வினைத் தொற்றுகளின் (STIs) பாதிப்பு எந்த வயதுப் பிரிவினரிடையே மிக அதிகமாகப் பதிவாகியுள்ளது?", "opts": ["5–14 வயது", "15–24 வயது", "35–45 வயது", "50–65 வயது"], "ans": 1, "exp": "அனைவரும் இத்தொற்றுகளுக்கு ஆளாக வாய்ப்புள்ள போதிலும், 15–24 வயதுப் பிரிவினரிடையே இதன் பாதிப்பு மிக அதிகமாகப் பதிவாகியுள்ளது."}, {"id": 120, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "பல கூற்றுகள்", "q": "பால்வினைத் தொற்றுகளுக்கு (STIs) உரிய நேரத்தில் சிகிச்சை பெறாவிட்டால் பின்னாளில் ஏற்படும் சிக்கல்களாக (Complications) NCERT குறிப்பிடுபவை எவை?\n(a) இடுப்பு அழற்சி நோய்கள் (PID - Pelvic Inflammatory Diseases)\n(b) கருக்கலைப்புகள் (Abortions) மற்றும் இறந்த குழந்தை பிறப்பு (Still births)\n(c) இடம்பெயர்ந்த கர்ப்பம் (Ectopic pregnancies)\n(d) மலட்டுத்தன்மை (Infertility) மற்றும் இனப்பெருக்கப் பாதை புற்றுநோய் (Cancer of reproductive tract)\nஎத்தனை சரியானவை?", "opts": ["இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி", "ஒன்று மட்டும்"], "ans": 2, "exp": "NCERT பக்கம் 47: PID, abortions, still births, ectopic pregnancies, infertility, cancer of the reproductive tract ஆகிய அனைத்தும் STIs-இன் பிற்கால சிக்கல்களாகும்."}, {"id": 121, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): பால்வினைத் தொற்றுகள் (STIs) கொண்ட பலர் உரிய நேரத்தில் பரிசோதனை மற்றும் சிகிச்சைக்குச் செல்வதில்லை.\nகாரணம் (R): ஆரம்ப நிலையில் அறிகுறிகள் இல்லாமை அல்லது மிகக் குறைவான அறிகுறிகள் (குறிப்பாகப் பெண்கள் பெரும்பாலும் அறிகுறியற்றவர்களாக இருப்பது) மற்றும் STIs உடன் இணைந்த சமூக இழிவு (social stigma) ஆகியவை அவர்களைத் தடுக்கின்றன.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பக்கம் 47-இன்படி ஆரம்பநிலை குறைந்த/அற்ற அறிகுறிகள் + சமூக இழிவு (social stigma) ஆகிய இரண்டும் உரிய நேர சிகிச்சைக்குத் தடையாக உள்ளன."}, {"id": 122, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "பால்வினைத் தொற்றுகளின் (STIs) ஆரம்பகாலச் சிறிய அறிகுறிகளாக (early minor symptoms) பிறப்புறுப்புப் பகுதியில் காணப்படுபவை எவை?", "opts": ["அரிப்பு (itching), திரவக் கசிவு (fluid discharge), லேசான வலி (slight pain) மற்றும் வீக்கம் (swellings)", "கடும் காய்ச்சல், இருமல் மற்றும் மஞ்சள் காமாலை மட்டும்", "தலைவலி மற்றும் பார்வைக் குறைபாடு மட்டும்", "எலும்பு முறிவு மற்றும் முடி உதிர்தல்"], "ans": 0, "exp": "பிறப்புறுப்புப் பகுதியில் அரிப்பு, திரவக் கசிவு, லேசான வலி மற்றும் வீக்கம் ஆகியவை பெரும்பாலான STIs-இன் ஆரம்பகாலச் சிறிய அறிகுறிகளாகும்."}, {"id": 123, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "தவறான கூற்று", "q": "பால்வினைத் தொற்றுகள் (STIs) குறித்த கீழ்க்கண்ட கூற்றுகளில் தவறானதைத் தேர்ந்தெடுக்கவும்:", "opts": ["NCERT-இல் பட்டியலிடப்பட்ட STIs-இல் HIV தொற்று மிகவும் ஆபத்தானதாகும்", "தொற்றுக்குள்ளான பெண்கள் பெரும்பாலும் அறிகுறியற்றவர்களாக (asymptomatic) இருப்பதால் நீண்ட காலம் கண்டறியப்படாமல் இருக்கலாம்", "NCERT பயிற்சி வினா 12(b)-இன்படி, அனைத்துப் பால்வினை நோய்களும் முற்றிலும் குணப்படுத்தக்கூடியவை என்ற கூற்று சரியானது", "கொனோரியா, சிபிலிஸ், கிளமிடியாசிஸ், பிறப்புறுப்பு மருக்கள் மற்றும் டிரைகோமோனியாசிஸ் ஆகியவை ஆரம்பத்தில் கண்டறிந்தால் முற்றிலும் குணமாகும்"], "ans": 2, "exp": "NCERT பயிற்சி வினா 12(b): 'அனைத்து STDs-உம் முற்றிலும் குணமாகும்' என்பது தவறு. ஹெபடைடிஸ்-B, பிறப்புறுப்பு அக்கி மற்றும் HIV ஆகிய மூன்றும் முற்றிலும் குணப்படுத்த முடியாதவை."}, {"id": 124, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "பல கூற்றுகள்", "q": "பால்வினைத் தொற்றுகளிலிருந்து (STIs) விடுபட்டிருக்க NCERT பரிந்துரைக்கும் 3 எளிய தடுப்புக் கோட்பாடுகள் எவை?\n(i) அறிமுகமில்லாத நபர்கள் / பல துணைவர்களுடன் உடலுறவைத் தவிர்த்தல்.\n(ii) உடலுறவின் போது எப்போதும் ஆணுறைகளைப் பயன்படுத்த முயற்சித்தல்.\n(iii) சந்தேகம் ஏற்பட்டால் முன்கூட்டியே கண்டறியத் தகுதிவாய்ந்த மருத்துவரை அணுகி, தொற்று உறுதியானால் முழுமையான சிகிச்சை பெறுதல்.\nசரியான தொகுப்பு:", "opts": ["(i) மட்டும்", "(i) மற்றும் (ii) மட்டும்", "(ii) மற்றும் (iii) மட்டும்", "(i), (ii) மற்றும் (iii) அனைத்தும்"], "ans": 3, "exp": "NCERT பக்கம் 47 மற்றும் பயிற்சி வினா 10-இன்படி இம்மூன்றுமே STIs தடுப்புக்கான எளிய கோட்பாடுகள் ஆகும்."}, {"id": 125, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "பொருத்துக", "q": "பால்வினைத் தொற்றுகளை அவற்றின் தன்மை/வகைப்பாட்டுடன் பொருத்துக:\nபட்டியல் I:\nA. HIV தொற்று\nB. கொனோரியா & சிபிலிஸ்\nC. டிரைகோமோனியாசிஸ்\nD. பிறப்புறுப்பு அக்கி (Genital herpes)\nபட்டியல் II:\n1. முற்றிலும் குணப்படுத்த முடியாத வைரஸ் STI (பிறப்புறுப்புப் புண்கள்)\n2. மிக ஆபத்தான STI; AIDS-க்கு வழிவகுக்கும்\n3. ஆரம்பத்தில் கண்டறிந்தால் முற்றிலும் குணமாகும் பாக்டீரியா STIs\n4. ஆரம்பத்தில் கண்டறிந்தால் முற்றிலும் குணமாகும் புரோட்டோசோவா STI", "opts": ["A-2, B-3, C-4, D-1", "A-1, B-3, C-4, D-2", "A-2, B-4, C-3, D-1", "A-3, B-2, C-4, D-1"], "ans": 0, "exp": "HIV → மிக ஆபத்தானது/AIDS (2); கொனோரியா & சிபிலிஸ் → பாக்டீரியா, குணமாகும் (3); டிரைகோமோனியாசிஸ் → புரோட்டோசோவா, குணமாகும் (4); பிறப்புறுப்பு அக்கி → குணப்படுத்த முடியாத வைரஸ் STI (1)."}, {"id": 126, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட எத்தனை பால்வினைத் தொற்றுகள் (STIs) முன்கூட்டியே கண்டறிந்து முறையாகச் சிகிச்சை அளித்தால் *முற்றிலும் குணப்படுத்தக்கூடியவை*?\n[கொனோரியா, சிபிலிஸ், பிறப்புறுப்பு அக்கி, கிளமிடியாசிஸ், பிறப்புறுப்பு மருக்கள், டிரைகோமோனியாசிஸ், ஹெபடைடிஸ்-B, HIV]", "opts": ["3", "4", "5", "6"], "ans": 2, "exp": "கொடுக்கப்பட்ட 8 STIs-இல் ஹெபடைடிஸ்-B, பிறப்புறுப்பு அக்கி, HIV ஆகிய 3-ஐத் தவிர மற்ற 5-உம் (கொனோரியா, சிபிலிஸ், கிளமிடியாசிஸ், பிறப்புறுப்பு மருக்கள், டிரைகோமோனியாசிஸ்) முற்றிலும் குணப்படுத்தக்கூடியவை."}, {"id": 127, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "கூற்று I & II", "q": "கூற்று I: எக்டோபிக் கர்ப்பம் (Ectopic pregnancy) என்பது கருப்பதிதல் கருப்பைக்கு வெளியே (பெரும்பாலும் கருக்குழாயில்) நிகழும் ஒரு சிக்கலாகும்; இது சிகிச்சையளிக்கப்படாத STIs-இன் பிற்கால சிக்கல்களில் ஒன்றாகும்.\nகூற்று II: பிறப்புறுப்பு மருக்கள் (Genital warts) முற்றிலும் குணப்படுத்த முடியாத மூன்று STIs-இல் ஒன்றாகும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 1, "exp": "கூற்று I சரி. கூற்று II தவறு — NCERT-இன்படி முற்றிலும் குணப்படுத்த முடியாத மூன்று STIs ஹெபடைடிஸ்-B, பிறப்புறுப்பு அக்கி (Genital herpes) மற்றும் HIV மட்டுமே; பிறப்புறுப்பு மருக்கள் (Genital warts) அல்ல."}, {"id": 128, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட எந்த ஜோடி STIs இரண்டும் முற்றிலும் குணப்படுத்த *முடியாதவை* மற்றும் இரத்தமாற்றம்/ஊசி பகிர்வு மூலமும் பரவக்கூடியவை?", "opts": ["ஹெபடைடிஸ்-B மற்றும் HIV", "பிறப்புறுப்பு அக்கி மற்றும் சிபிலிஸ்", "கொனோரியா மற்றும் கிளமிடியாசிஸ்", "பிறப்புறுப்பு மருக்கள் மற்றும் டிரைகோமோனியாசிஸ்"], "ans": 0, "exp": "ஹெபடைடிஸ்-B மற்றும் HIV இரண்டும் முற்றிலும் குணப்படுத்த முடியாதவை; மேலும் இவை இரண்டும் ஊசி பகிர்வு, அறுவை சிகிச்சைக் கருவிகள், இரத்தமாற்றம் மற்றும் தாயிடமிருந்து கருவுக்குப் பரவக்கூடியவை."}, {"id": 129, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): இனப்பெருக்க நலப் பாதுகாப்புத் திட்டங்களின் கீழ் STIs-இன் தடுப்பு அல்லது முன்கூட்டிய கண்டறிதல் மற்றும் சிகிச்சைக்கு முதன்மை முக்கியத்துவம் அளிக்கப்படுகிறது.\nகாரணம் (R): STIs ஆரோக்கியமான சமுதாயத்திற்குப் பெரும் அச்சுறுத்தலாக இருப்பதோடு, தாமதமான சிகிச்சை PID, மலட்டுத்தன்மை மற்றும் இனப்பெருக்கப் பாதை புற்றுநோய் போன்ற கடுமையான சிக்கல்களை ஏற்படுத்தும்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பக்கம் 47-இன்படி A மற்றும் R இரண்டும் சரி; R என்பது A-க்கான துல்லியமான விளக்கம்."}, {"id": 130, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட கருத்தடை முறைகளில் எது STIs-இலிருந்து பாதுகாப்பளிக்கும் கூடுதல் நன்மையைக் கொண்டுள்ளது?", "opts": ["காப்பர்-டி (CuT)", "வாய்வழி மாத்திரைகள் (Oral pills)", "ஆணுறைகள் (Condoms)", "கருக்குழாய் தடை (Tubectomy)"], "ans": 2, "exp": "ஆணுறைகள் மட்டுமே உடலுறவின்போது நேரடி திரவத் தொடர்பைத் தடுத்து STIs மற்றும் AIDS-இலிருந்து பாதுகாப்பு வழங்குகின்றன."}, {"id": 131, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "தவறான கூற்று", "q": "பால்வினைத் தொற்றுகள் குறித்த தவறான கூற்றைத் தேர்ந்தெடுக்கவும்:", "opts": ["STIs என்பது VD மற்றும் RTI என்ற பெயர்களாலும் அழைக்கப்படுகிறது", "15–24 வயதுக்குட்பட்டவர்கள் மட்டுமே STIs தொற்றுக்கு ஆளாக முடியும்; மற்ற வயதினர் முற்றிலும் பாதுகாப்பானவர்கள்", "தொற்று சந்தேகம் ஏற்பட்டால் தகுதிவாய்ந்த மருத்துவரை அணுகி முழுமையான சிகிச்சை பெற வேண்டும்", "சமூக இழிவு (social stigma) பாதிக்கப்பட்டவர்கள் உரிய நேரத்தில் சிகிச்சை பெறுவதைத் தடுக்கிறது"], "ans": 1, "exp": "NCERT பக்கம் 47: *அனைவரும்* (all persons) இத்தொற்றுகளுக்கு ஆளாக வாய்ப்புள்ளது; ஆனால் 15–24 வயதினரிடையே பாதிப்பு மிக அதிகம்."}, {"id": 132, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்டவற்றில் எவை வைரஸ்களால் ஏற்படும் STIs ஆகும்?\n(1) ஹெபடைடிஸ்-B\n(2) பிறப்புறுப்பு அக்கி (Genital herpes)\n(3) HIV / AIDS\n(4) பிறப்புறுப்பு மருக்கள் (Genital warts)\n(5) கொனோரியா\nசரியான தொகுப்பைத் தேர்ந்தெடுக்கவும்:", "opts": ["(1), (2) மற்றும் (3) மட்டும்", "(1), (2), (3) மற்றும் (4) மட்டும்", "(1), (3) மற்றும் (5) மட்டும்", "(2), (3), (4) மற்றும் (5) மட்டும்"], "ans": 1, "exp": "ஹெபடைடிஸ்-B (HBV), பிறப்புறுப்பு அக்கி (HSV), HIV, பிறப்புறுப்பு மருக்கள் (HPV) ஆகிய நான்கும் வைரஸ் தொற்றுகள். கொனோரியா பாக்டீரியா (Neisseria gonorrhoeae) தொற்று."}, {"id": 133, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "PID என்பதன் சரியான விரிவாக்கம் என்ன?", "opts": ["Pelvic Inflammatory Disease (இடுப்பு அழற்சி நோய்)", "Primary Immunodeficiency Disorder", "Post-Implantation Defect", "Pre-natal Infectious Disease"], "ans": 0, "exp": "PID = Pelvic Inflammatory Diseases (இடுப்பு அழற்சி நோய்கள்) — சிகிச்சையளிக்கப்படாத STIs-இன் முக்கிய சிக்கல்."}, {"id": 134, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "கூற்று I & II", "q": "கூற்று I: தொற்றுள்ள தாயிடமிருந்து வளரும் கருவுக்கு ஹெபடைடிஸ்-B மற்றும் HIV பரவக்கூடும்.\nகூற்று II: அறுவை சிகிச்சைக் கருவிகளைப் பகிர்வதன் மூலம் ஹெபடைடிஸ்-B மற்றும் HIV பரவாது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 1, "exp": "கூற்று I சரி. கூற்று II தவறு — தொற்றுள்ள நபர்களுடன் ஊசிகள் மற்றும் அறுவை சிகிச்சைக் கருவிகளைப் (surgical instruments) பகிர்வதால் ஹெபடைடிஸ்-B மற்றும் HIV பரவும்."}, {"id": 135, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "பொருத்துக", "q": "சுருக்கெழுத்துகளை அவற்றின் சரியான விரிவாக்கத்துடன் பொருத்துக:\nA. STI\nB. VD\nC. RTI\nD. PID\nபட்டியல் II:\n1. Reproductive Tract Infection\n2. Venereal Disease\n3. Pelvic Inflammatory Disease\n4. Sexually Transmitted Infection", "opts": ["A-4, B-2, C-1, D-3", "A-4, B-1, C-2, D-3", "A-2, B-4, C-1, D-3", "A-4, B-2, C-3, D-1"], "ans": 0, "exp": "STI = Sexually Transmitted Infection (4); VD = Venereal Disease (2); RTI = Reproductive Tract Infection (1); PID = Pelvic Inflammatory Disease (3)."}, {"id": 136, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "பால்வினைத் தொற்றுகள் (STIs) ஏற்பட்ட பெண்கள் ஏன் பெரும்பாலும் நீண்ட காலம் கண்டறியப்படாமல் (undetected for long) இருக்கின்றனர்?", "opts": ["பெண்களுக்குப் பரிசோதனை முறைகள் இல்லை என்பதால்", "தொற்றுக்குள்ளான பெண்கள் பெரும்பாலும் அறிகுறியற்றவர்களாக (asymptomatic) இருப்பதால்", "பெண்களுக்கு STIs எப்போதும் தானாகக் குணமாகிவிடும் என்பதால்", "பெண்களுக்குப் பிறப்புறுப்பு அரிப்பு எப்போதும் ஏற்படாது என்பதால்"], "ans": 1, "exp": "NCERT பக்கம் 47: 'Infected females may often be asymptomatic and hence, may remain undetected for long.'"}, {"id": 137, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "பல கூற்றுகள்", "q": "பின்வரும் எத்தனை நோய்கள் NCERT அத்தியாயம் 3-இல் நேரடியாகப் பால்வினைத் தொற்றுகளாகப் (STIs) பெயரிடப்பட்டுள்ளன?\n(1) கிளமிடியாசிஸ் (Chlamydiasis)\n(2) டிரைகோமோனியாசிஸ் (Trichomoniasis)\n(3) பிறப்புறுப்பு மருக்கள் (Genital warts)\n(4) ஹெபடைடிஸ்-A (Hepatitis-A)\n(5) சிபிலிஸ் (Syphilis)\nசரியான எண்ணிக்கையைத் தேர்ந்தெடுக்கவும்:", "opts": ["3 மட்டும்", "4 மட்டும்", "5-உம் சரி", "2 மட்டும்"], "ans": 1, "exp": "ஹெபடைடிஸ்-A அல்ல, ஹெபடைடிஸ்-B தான் STI. எனவே (1), (2), (3), (5) ஆகிய 4 மட்டுமே சரியானவை."}, {"id": 138, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): பால்வினைத் தொற்றுகளைப் பற்றி அச்சப்படத் தேவையில்லை, ஏனெனில் அவற்றைத் தடுப்பது சாத்தியமாகும்.\nகாரணம் (R): அறிமுகமில்லாத/பல துணைவர்களுடன் உடலுறவைத் தவிர்த்தல், ஆணுறை பயன்படுத்துதல் மற்றும் சந்தேகத்தின்போது மருத்துவரை அணுகுதல் போன்ற எளிய கோட்பாடுகளைப் பின்பற்றி இவற்றிலிருந்து விடுபட்டிருக்கலாம்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பக்கம் 47-இன்படி A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு துல்லியமான விளக்கம்."}, {"id": 139, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "தவறான கூற்று", "q": "சிகிச்சையளிக்கப்படாத STIs-இன் சிக்கல்கள் குறித்த கீழ்க்கண்டவற்றில் எது தவறானது?", "opts": ["இடுப்பு அழற்சி நோய் (PID) ஏற்படலாம்", "இறந்த குழந்தை பிறப்பு (Still birth) மற்றும் கருக்கலைப்பு (Abortion) ஏற்படலாம்", "மலட்டுத்தன்மை மற்றும் இனப்பெருக்கப் பாதை புற்றுநோய் ஏற்படலாம்", "இவை இரத்த சர்க்கரை அளவைக் குறைத்து நீரிழிவு நோயைக் குணப்படுத்தும்"], "ans": 3, "exp": "PID, கருக்கலைப்பு, இறந்த குழந்தை பிறப்பு, எக்டோபிக் கர்ப்பம், மலட்டுத்தன்மை, இனப்பெருக்கப் பாதை புற்றுநோய் ஆகியவை STIs-இன் சிக்கல்கள்; (d) முற்றிலும் தவறானது."}, {"id": 140, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட STIs தொகுப்பில் *அனைத்தும்* ஆரம்பத்தில் கண்டறிந்தால் முற்றிலும் குணப்படுத்தக்கூடியவை உள்ள தொகுப்பு எது?", "opts": ["கொனோரியா, சிபிலிஸ், கிளமிடியாசிஸ், டிரைகோமோனியாசிஸ்", "கொனோரியா, ஹெபடைடிஸ்-B, சிபிலிஸ்", "பிறப்புறுப்பு அக்கி, பிறப்புறுப்பு மருக்கள், கிளமிடியாசிஸ்", "HIV, ஹெபடைடிஸ்-B, பிறப்புறுப்பு அக்கி"], "ans": 0, "exp": "கொனோரியா, சிபிலிஸ், கிளமிடியாசிஸ், டிரைகோமோனியாசிஸ் ஆகிய நான்குமே ஆரம்பத்தில் கண்டறிந்து முறையாகச் சிகிச்சை அளித்தால் முற்றிலும் குணப்படுத்தக்கூடியவை."}, {"id": 141, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "கூற்று I & II", "q": "கூற்று I: ஒரு நபருக்குப் பிறப்புறுப்பில் அரிப்பு, திரவக் கசிவு மற்றும் லேசான வலி இருப்பது STI-இன் ஆரம்ப அறிகுறியாக இருக்கலாம்.\nகூற்று II: அந்நபர் தானாகவே மருந்துக் கடையில் வலி நிவாரணி வாங்கி உட்கொள்வதே NCERT பரிந்துரைக்கும் முறையாகும்.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 1, "exp": "கூற்று I சரி. கூற்று II தவறு — சந்தேகம் ஏற்பட்டால் தகுதிவாய்ந்த மருத்துவரை (qualified doctor) அணுகி முன்கூட்டிய பரிசோதனை மற்றும் முழுமையான சிகிச்சை பெற வேண்டும்."}, {"id": 142, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "இரத்தமாற்றம் (Blood transfusion) மூலம் பரவக்கூடிய மற்றும் முற்றிலும் குணப்படுத்த முடியாத பால்வினைத் தொற்று எது?", "opts": ["கொனோரியா", "டிரைகோமோனியாசிஸ்", "ஹெபடைடிஸ்-B (மற்றும் HIV)", "கிளமிடியாசிஸ்"], "ans": 2, "exp": "ஹெபடைடிஸ்-B மற்றும் HIV இரண்டும் இரத்தமாற்றம் மூலம் பரவக்கூடியவை மற்றும் முற்றிலும் குணப்படுத்த முடியாதவை."}, {"id": 143, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்டவற்றில் எவை பால்வினைத் தொற்றுகளின் (STIs) பரவலைத் தடுக்க உதவும்?\n(1) ஒரே துணைவருடன் பாதுகாப்பான பாலியல் வாழ்க்கை\n(2) உடலுறவின்போது ஆணுறை பயன்படுத்துதல்\n(3) சுத்திகரிக்கப்பட்ட ஒருமுறை பயன்படுத்தும் ஊசிகளைப் பயன்படுத்துதல்\n(4) இரத்தமாற்றத்திற்கு முன் HIV மற்றும் ஹெபடைடிஸ்-B பரிசோதனை செய்தல்\nசரியான விடையைத் தேர்ந்தெடுக்கவும்:", "opts": ["(1) மற்றும் (2) மட்டும்", "(1), (2) மற்றும் (3) மட்டும்", "(2), (3) மற்றும் (4) மட்டும்", "(1), (2), (3) மற்றும் (4) அனைத்தும்"], "ans": 3, "exp": "இந்நான்கு நடவடிக்கைகளுமே பாலியல் மற்றும் பாலியல் அல்லாத வழிகளில் STIs பரவுவதைத் தடுக்கின்றன."}, {"id": 144, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஹெபடைடிஸ்-B தொற்றை ஆரம்ப நிலையில் கண்டறிந்து முறையாகச் சிகிச்சை அளித்தால் முற்றிலும் குணப்படுத்தலாம்.\nகாரணம் (R): பிறப்புறுப்பு அக்கி, ஹெபடைடிஸ்-B மற்றும் HIV ஆகிய மூன்றும் முற்றிலும் குணப்படுத்த முடியாத பால்வினைத் தொற்றுகளாகும்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 3, "exp": "ஹெபடைடிஸ்-B முற்றிலும் குணப்படுத்த முடியாத மூன்று STIs-இல் ஒன்று. எனவே A தவறு, R சரி."}, {"id": 145, "sec": "3.4", "secName": "3.4 பால்வினைத் தொற்றுகள் (STIs)", "fmt": "NCERT நுணுக்கம்", "q": "NCERT சுருக்கத்தின்படி (Summary, பக்கம் 49), பால்வினைத் தொற்றுகளின் சிக்கல்களாக நேரடியாகக் குறிப்பிடப்பட்டுள்ள மூன்று சிக்கல்கள் எவை?", "opts": ["இடுப்பு அழற்சி நோய்கள் (PIDs), இறந்த குழந்தை பிறப்பு (still birth) மற்றும் மலட்டுத்தன்மை (infertility)", "மஞ்சள் காமாலை, ஆஸ்துமா மற்றும் நீரிழிவு", "டவுன் நோய்க்குறி, ஹீமோபீலியா மற்றும் இரத்தச்சோகை", "குமட்டல், வயிற்று வலி மற்றும் மார்பகப் புற்றுநோய்"], "ans": 0, "exp": "NCERT Summary பக்கம் 49: 'Pelvic Inflammatory Diseases (PIDs), still birth, infertility are some of the complications of them.'"}, {"id": 146, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "NCERT சுருக்கத்தின்படி (Summary, பக்கம் 49), எத்தனை ஆண்டுகள் பாதுகாப்பற்ற உடலுறவு வாழ்வுக்குப் (unprotected sexual cohabitation) பிறகும் கருத்தரிக்கவோ குழந்தை பெறவோ முடியாத நிலை 'மலட்டுத்தன்மை' (Infertility) என வரையறுக்கப்படுகிறது?", "opts": ["6 மாதங்கள்", "1 ஆண்டு", "2 ஆண்டுகள்", "5 ஆண்டுகள்"], "ans": 2, "exp": "NCERT Summary பக்கம் 49: 'Inability to conceive or produce children even after 2 years of unprotected sexual cohabitation is called infertility.'"}, {"id": 147, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பல கூற்றுகள்", "q": "மலட்டுத்தன்மைக்கான (Infertility) காரணங்களாக NCERT பிரிவு 3.5-இல் குறிப்பிடப்பட்டுள்ளவை எவை?\n(1) உடல் சார்ந்தவை (Physical) மற்றும் பிறவி சார்ந்தவை (Congenital)\n(2) நோய்கள் (Diseases) மற்றும் மருந்துகள் (Drugs)\n(3) நோய்த்தடுப்பு சார்ந்தவை (Immunological)\n(4) உளவியல் சார்ந்தவை (Psychological)\nஎத்தனை சரியானவை?", "opts": ["ஒன்று மட்டும்", "இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி"], "ans": 3, "exp": "NCERT பக்கம் 48: physical, congenital, diseases, drugs, immunological மற்றும் psychological ஆகிய அனைத்துமே மலட்டுத்தன்மைக்கான காரணங்களாகும்."}, {"id": 148, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): இந்தியாவில் குழந்தையின்மைக்குப் பெரும்பாலும் பெண் துணையே குற்றம் சாட்டப்படுகிறார்; ஆனால் உண்மையில் மலட்டுத்தன்மை எப்போதும் பெண் துணையின் குறைபாடுகளால் மட்டுமே ஏற்படுகிறது.\nகாரணம் (R): பெரும்பாலான நேரங்களில் (more often than not) பிரச்சனை ஆண் துணையிலேயே (male partner) உள்ளது.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 3, "exp": "NCERT பக்கம் 48 மற்றும் பயிற்சி வினா 11(b): மலட்டுத்தன்மை எப்போதும் பெண் துணையால் மட்டுமே ஏற்படுவதில்லை; பெரும்பாலும் ஆண் துணையில்தான் பிரச்சனை உள்ளது. எனவே A தவறு, R சரி."}, {"id": 149, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "கருப்பைக்கு வெளியில் ஆய்வகத்தில் உடலில் உள்ளதைப் போன்ற சூழலில் கருவுறுதல் செய்து (IVF) கரு மாற்றம் (ET) செய்யும் 'சோதனைக் குழாய் குழந்தை' (Test tube baby) திட்டத்தில் ZIFT மற்றும் IUT ஆகியவற்றின் சரியான வேறுபாடு எது?", "opts": ["ZIFT: கருமுட்டை (zygote) அல்லது 8 கருக்கோளச் செல்கள் (up to 8 blastomeres) வரை உள்ள ஆரம்பக் கரு கருக்குழாயில் மாற்றப்படும்; IUT: 8 கருக்கோளச் செல்களுக்கு மேல் (>8 blastomeres) உள்ள கரு கருப்பையில் மாற்றப்படும்", "ZIFT: 8-க்கு மேற்பட்ட கருக்கோளச் செல்கள் கருக்குழாயில் மாற்றப்படும்; IUT: 8 வரை உள்ள கரு கருப்பையில் மாற்றப்படும்", "ZIFT: விந்தணு மட்டும் கருக்குழாயில் மாற்றப்படும்; IUT: அண்டம் மட்டும் கருப்பையில் மாற்றப்படும்", "ZIFT மற்றும் IUT இரண்டும் கருப்பையிலேயே மாற்றப்படுகின்றன"], "ans": 0, "exp": "ZIFT (Zygote Intra Fallopian Transfer) = கருமுட்டை அல்லது ≤8 blastomeres → கருக்குழாய் (fallopian tube). IUT (Intra Uterine Transfer) = >8 blastomeres → கருப்பை (uterus)."}, {"id": 150, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "ஒரு பெண்ணால் அண்டத்தை (ovum) உற்பத்தி செய்ய முடியவில்லை, ஆனால் கருவுறுதலுக்கும் கருவின் தொடர் வளர்ச்சிக்கும் ஏற்ற சூழலை வழங்க முடியும் என்றால், அவளுக்குப் பரிந்துரைக்கப்படும் மிகப் பொருத்தமான ART தொழில்நுட்பம் எது?", "opts": ["GIFT (இனச்செல் கருக்குழாய் உள் மாற்றம் - Gamete Intra Fallopian Transfer)", "ICSI (சைட்டோபிளாச விந்தணு உட்செலுத்தல்)", "IUI (கருப்பை உள் விந்தணு செலுத்தல்)", "விந்தணு நாளத் தடை"], "ans": 0, "exp": "NCERT பக்கம் 48: அண்டம் உற்பத்தி செய்ய முடியாத ஆனால் கருவுறுதல் மற்றும் வளர்ச்சிக்கு ஏற்ற சூழல் உள்ள பெண்ணின் கருக்குழாயில் கொடையாளியின் அண்டத்தை மாற்றுவதே GIFT ஆகும்."}, {"id": 151, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட ART தொழில்நுட்பங்களில் எவற்றில் கருவுறுதல் (Fertilisation) பெண்ணின் உடலுக்கு *உள்ளேயே* (in-vivo) நிகழ்கிறது?", "opts": ["ZIFT மற்றும் ICSI", "GIFT மற்றும் AI / IUI", "IUT மற்றும் ICSI", "ZIFT மற்றும் IUT"], "ans": 1, "exp": "GIFT-இல் அண்டம் கருக்குழாயில் மாற்றப்பட்டு அங்கு *in-vivo* கருவுறுதல் நிகழும்; AI/IUI-இல் விந்து யோனி/கருப்பையில் செலுத்தப்பட்டு *in-vivo* கருவுறுதல் நிகழும். ZIFT, IUT, ICSI ஆகியவை *in-vitro* (IVF)."}, {"id": 152, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "ஆய்வகத்தில் ஒரு விந்தணுவை நேரடியாக அண்டத்தினுள் (sperm directly injected into the ovum) செலுத்தி கரு உருவாக்கும் சிறப்புத் தொழில்நுட்பம் எது?", "opts": ["GIFT", "ZIFT", "ICSI (Intra Cytoplasmic Sperm Injection)", "IUI (Intra-Uterine Insemination)"], "ans": 2, "exp": "ICSI = Intra Cytoplasmic Sperm Injection: ஆய்வகத்தில் ஒரு விந்தணு நேரடியாக அண்டத்தின் சைட்டோபிளாசத்தினுள் செலுத்தப்பட்டு கரு உருவாக்கப்படுகிறது."}, {"id": 153, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஆண் துணையால் பெண்ணுக்குள் விந்து செலுத்த முடியாத நிலை (inability to inseminate) அல்லது விந்துவில் மிகக் குறைந்த விந்தணு எண்ணிக்கை (very low sperm counts) ஆகியவற்றால் ஏற்படும் மலட்டுத்தன்மையைச் செயற்கை விந்தணு செலுத்தல் (AI) மூலம் சரிசெய்யலாம்.\nகாரணம் (R): இம்முறையில் கணவர் அல்லது ஆரோக்கியமான கொடையாளியிடமிருந்து சேகரிக்கப்பட்ட விந்து செயற்கையாகப் பெண்ணின் யோனியிலோ அல்லது கருப்பையிலோ (IUI) செலுத்தப்படுகிறது.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "NCERT பக்கம் 48-இன்படி A மற்றும் R இரண்டும் சரி; R என்பது AI / IUI செயல்முறையின் துல்லியமான விளக்கம்."}, {"id": 154, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "தவறான கூற்று", "q": "NCERT பயிற்சி வினா 12(d)-ஐ அடிப்படையாகக் கொண்டு, கரு மாற்றம் (ET - Embryo Transfer) குறித்த தவறான கூற்றைத் தேர்ந்தெடுக்கவும்:", "opts": ["8 கருக்கோளச் செல்கள் (blastomeres) வரை உள்ள ஆரம்பக் கரு கருக்குழாயில் (ZIFT) மாற்றப்படும்", "8 கருக்கோளச் செல்களுக்கு மேல் உள்ள கரு கருப்பையில் (IUT) மாற்றப்படும்", "ET தொழில்நுட்பங்களில் கருக்கள் *எப்போதும்* கருப்பையில் மட்டுமே மாற்றப்படுகின்றன", "உடலுக்கு உள்ளே கருவுறுதல் (in-vivo fertilisation) மூலம் உருவான கருக்களையும் கருத்தரிக்க முடியாத பெண்களுக்கு மாற்றப் பயன்படுத்தலாம்"], "ans": 2, "exp": "NCERT பயிற்சி வினா 12(d): 'In E.T. techniques, embryos are always transferred into the uterus' என்பது தவறு. ≤8 blastomeres கருக்குழாயிலும், >8 blastomeres கருப்பையிலும் மாற்றப்படும்."}, {"id": 155, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பொருத்துக", "q": "ART தொழில்நுட்பங்களை அவற்றின் செயல்முறையுடன் பொருத்துக:\nபட்டியல் I:\nA. ZIFT\nB. IUT\nC. GIFT\nD. ICSI\nபட்டியல் II:\n1. >8 கருக்கோளச் செல்கள் உள்ள கரு கருப்பையில் மாற்றம்\n2. கொடையாளி அண்டம் கருக்குழாயில் மாற்றம்\n3. விந்தணு நேரடியாக அண்டத்தினுள் செலுத்தல்\n4. கருமுட்டை / ≤8 கருக்கோளச் செல்கள் கருக்குழாயில் மாற்றம்", "opts": ["A-4, B-1, C-2, D-3", "A-1, B-4, C-2, D-3", "A-4, B-2, C-1, D-3", "A-3, B-1, C-2, D-4"], "ans": 0, "exp": "ZIFT → ≤8 blastomeres கருக்குழாய் (4); IUT → >8 blastomeres கருப்பை (1); GIFT → அண்டம் கருக்குழாய் (2); ICSI → விந்தணு அண்டத்தினுள் செலுத்தல் (3)."}, {"id": 156, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "கூற்று I & II", "q": "கூற்று I: சோதனைக் குழாய் குழந்தை (Test tube baby) திட்டத்தில் கரு முழுவதுமாக 9 மாதங்களும் சோதனைக் குழாயிலேயே வளர்க்கப்படுகிறது.\nகூற்று II: இத்திட்டத்தில் மனைவி/கொடையாளியின் அண்டமும் கணவர்/கொடையாளியின் விந்தணுவும் ஆய்வகத்தில் உருவகப்படுத்தப்பட்ட சூழலில் கருமுட்டை உருவாக்கத் தூண்டப்பட்டுப் பின்னர் பெண்ணின் இனப்பெருக்கப் பாதையில் மாற்றப்படுகின்றன.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "சோதனைக் குழாய் குழந்தை திட்டத்தில் கருவுறுதலும் ஆரம்பப் பிளவும் மட்டுமே ஆய்வகத்தில் நிகழும்; தொடர் வளர்ச்சி தாயின் கருப்பையில்தான் நிகழும். எனவே கூற்று I தவறு, கூற்று II சரி."}, {"id": 157, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பல கூற்றுகள்", "q": "ART தொழில்நுட்பங்களைப் பயன்படுத்துவதில் உள்ள வரம்புகள்/தடைகளாக NCERT பக்கம் 48-இல் குறிப்பிடப்பட்டுள்ளவை எவை?\n(a) இவற்றிற்குச் சிறப்பு நிபுணர்களின் மிக உயர்ந்த துல்லியமான கையாளுதல் (extremely high precision handling) தேவை.\n(b) விலை உயர்ந்த கருவிகள் (expensive instrumentation) தேவைப்படுவதால் நாட்டில் மிகச் சில மையங்களில் மட்டுமே இவை உள்ளன.\n(c) இவற்றின் பலன்கள் குறிப்பிட்ட சிலரால் மட்டுமே செலவு செய்து பெற முடியும்.\n(d) உணர்ச்சி, மத மற்றும் சமூகக் காரணிகள் (Emotional, religious and social factors) இம்முறைகளை ஏற்றுக்கொள்வதில் தடையாக உள்ளன.\nஎத்தனை சரியானவை?", "opts": ["இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி", "ஒன்று மட்டும்"], "ans": 2, "exp": "NCERT பக்கம் 48-இன்படி (a), (b), (c), (d) ஆகிய நான்குமே ART தொழில்நுட்பங்களின் வரம்புகள் மற்றும் தடைகளாகும்."}, {"id": 158, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "குழந்தை பெற விரும்பும் மலட்டுத்தன்மையுள்ள தம்பதியருக்கு இந்தியச் சட்டங்களால் அனுமதிக்கப்பட்ட மிகச்சிறந்த முறைகளில் ஒன்றாக NCERT அத்தியாயம் 3-இன் இறுதியில் எது பரிந்துரைக்கப்படுகிறது?", "opts": ["சட்டப்பூர்வத் தத்தெடுப்பு (Legal adoption)", "கட்டாய ICSI", "சட்டவிரோத வாடகைத் தாய்மை", "பனிக்குடத் துளைப்பு"], "ans": 0, "exp": "NCERT பக்கம் 48: இந்தியாவில் ஆதரவற்ற மற்றும் அனாதைக் குழந்தைகள் பலர் உள்ளனர்; நமது சட்டங்கள் சட்டப்பூர்வத் தத்தெடுப்பை (legal adoption) அனுமதிக்கின்றன, இது பெற்றோராக விரும்பும் தம்பதியருக்கு மிகச்சிறந்த முறைகளில் ஒன்றாகும்."}, {"id": 159, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "சரியாக 16 கருக்கோளச் செல்கள் (16-blastomere stage) கொண்ட IVF கருவை எங்கு மாற்றுவது சரியானதாகும், மற்றும் அத்தொழில்நுட்பத்தின் பெயர் என்ன?", "opts": ["கருக்குழாய் — ZIFT", "கருப்பை — IUT", "யோனி — AI", "கருக்குழாய் — GIFT"], "ans": 1, "exp": "16 blastomeres என்பது >8 blastomeres என்பதால் அது கருப்பையில் மாற்றப்பட வேண்டும்; இம்முறை IUT (Intra Uterine Transfer) எனப்படும்."}, {"id": 160, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "சரியாக 8 கருக்கோளச் செல்கள் (8-blastomere stage) கொண்ட IVF கருவை எங்கு மாற்றுவது சரியானதாகும்?", "opts": ["கருக்குழாய் (Fallopian tube) — ZIFT", "கருப்பை (Uterus) — IUT", "கருப்பை வாய் (Cervix) — AI", "அண்டகம் (Ovary) — GIFT"], "ans": 0, "exp": "NCERT பக்கம் 48: 'zygote or early embryos (with **upto 8 blastomeres**) could then be transferred into the fallopian tube (ZIFT)'. எனவே சரியாக 8 செல்கள் கொண்ட கரு ZIFT மூலம் கருக்குழாயில் மாற்றப்படும்."}, {"id": 161, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): ஒரு பெண்ணின் கருக்குழாய்கள் இரண்டும் முழுமையாக அடைபட்டிருந்தால் (blocked fallopian tubes), அவளுக்கு GIFT முறை பயனுள்ளதாக இருக்காது.\nகாரணம் (R): GIFT முறையில் அண்டம் கருக்குழாயில் மாற்றப்பட்டு அங்கு இயற்கையாகக் கருவுறுதலும் கரு கருப்பைக்குச் செல்லுதலும் நிகழ வேண்டும்; அடைபட்ட கருக்குழாயில் இது சாத்தியமில்லை.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 0, "exp": "GIFT-க்கு கருவுறுதல் மற்றும் கரு நகர்வுக்குத் திறந்த/பொருத்தமான கருக்குழாய் அவசியம். அடைபட்ட கருக்குழாய் உள்ள பெண்ணுக்கு IVF + IUT (கருப்பையில் நேரடி மாற்றம்) பொருத்தமானது."}, {"id": 162, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "ஒரு பெண்ணிற்கு இரு கருக்குழாய்களும் முழுமையாக அடைபட்டுள்ளன, ஆனால் கருப்பை ஆரோக்கியமாக உள்ளது. அவளுக்கு மிகப் பொருத்தமான ART முறை எது?", "opts": ["GIFT", "ZIFT", "IVF தொடர்ந்து IUT (>8 கருக்கோளச் செல்கள் கொண்ட கருவைக் கருப்பையில் மாற்றுதல்)", "IUI"], "ans": 2, "exp": "கருக்குழாய்கள் அடைபட்டிருப்பதால் GIFT, ZIFT, IUI ஆகியவை பயன்படாது. ஆய்வகத்தில் IVF செய்து >8 blastomeres நிலையிலுள்ள கருவை நேரடியாகக் கருப்பையில் மாற்றும் IUT முறையே பொருத்தமானது."}, {"id": 163, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "கூற்று I & II", "q": "கூற்று I: உடலுக்கு உள்ளே கருவுறுதல் (in-vivo fertilisation) மூலம் உருவான கருக்களை எக்காரணத்தைக் கொண்டும் கரு மாற்றத்திற்குப் (ET) பயன்படுத்த முடியாது.\nகூற்று II: IUI முறையில் கணவர் அல்லது ஆரோக்கியமான கொடையாளியின் விந்து செயற்கையாகப் பெண்ணின் கருப்பையில் செலுத்தப்படுகிறது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 2, "exp": "NCERT பக்கம் 48: 'Embryos formed by in-vivo fertilisation (fusion of gametes within the female) also could be used for such transfer to assist those females who cannot conceive.' எனவே கூற்று I தவறு, கூற்று II சரி."}, {"id": 164, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பொருத்துக", "q": "மலட்டுத்தன்மை காரணத்தை அதற்கான மிகப் பொருத்தமான ART தீர்வுடன் பொருத்துக:\nபட்டியல் I:\nA. ஆணுக்கு விந்துவில் மிகக் குறைந்த விந்தணு எண்ணிக்கை\nB. பெண் அண்டம் உற்பத்தி செய்ய முடியாத நிலை (ஆனால் கருக்குழாய் & கருப்பை நலம்)\nC. விந்தணு இயற்கையாக அண்டத்தைத் துளைக்க முடியாத நிலை\nD. பெண்ணின் இரு கருக்குழாய்களும் அடைப்பு\nபட்டியல் II:\n1. GIFT\n2. ICSI\n3. IVF + IUT\n4. AI / IUI", "opts": ["A-4, B-1, C-2, D-3", "A-1, B-4, C-2, D-3", "A-4, B-2, C-1, D-3", "A-2, B-1, C-4, D-3"], "ans": 0, "exp": "குறைந்த விந்தணு → AI/IUI (4); அண்டம் இன்மை → GIFT (1); அண்டத்தைத் துளைக்க இயலாமை → ICSI (2); கருக்குழாய் அடைப்பு → IVF+IUT (3)."}, {"id": 165, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்ட சுருக்கெழுத்துகளில் எது தவறாக விரிவாக்கப்பட்டுள்ளது?", "opts": ["ART — Assisted Reproductive Technologies", "ZIFT — Zygote Intra Fallopian Transfer", "GIFT — Gamete Intra Fallopian Transfer", "IUI — Intra Uterine Implantation"], "ans": 3, "exp": "IUI என்பதன் சரியான விரிவாக்கம் 'Intra-Uterine Insemination' (கருப்பை உள் விந்தணு செலுத்தல்) ஆகும்; Implantation அல்ல."}, {"id": 166, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பல கூற்றுகள்", "q": "கீழ்க்கண்டவற்றுள் எவை *in-vitro* (ஆய்வகத்திற்குள்) கருவுறுதல் நடைபெறும் ART முறைகள்?\n(1) ZIFT\n(2) IUT\n(3) ICSI\n(4) GIFT\n(5) IUI\nசரியான தொகுப்பைத் தேர்ந்தெடுக்கவும்:", "opts": ["(1), (2) மற்றும் (3) மட்டும்", "(1), (2), (3) மற்றும் (4) மட்டும்", "(4) மற்றும் (5) மட்டும்", "(1), (3) மற்றும் (5) மட்டும்"], "ans": 0, "exp": "ZIFT, IUT, ICSI ஆகிய மூன்றிலும் கருவுறுதல் ஆய்வகத்தில் (*in-vitro*) நடைபெறும். GIFT மற்றும் IUI-இல் கருவுறுதல் பெண்ணின் உடலுக்குள் (*in-vivo*) நடைபெறும்."}, {"id": 167, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): மலட்டுத்தன்மையுள்ள அனைத்துத் தம்பதியருக்கும் உடனடியாக ART தொழில்நுட்பங்கள் மட்டுமே ஒரே தீர்வாகும்.\nகாரணம் (R): சிறப்பு சுகாதார மையங்கள் (மலட்டுத்தன்மை மருத்துவமனைகள்) சில கோளாறுகளைக் கண்டறிந்து சரிசெய்யும் சிகிச்சை (corrective treatment) மூலம் அத்தம்பதியர் குழந்தை பெற உதவ முடியும்; அது சாத்தியமில்லாதபோது மட்டுமே ART பயன்படுத்தப்படுகிறது.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 3, "exp": "NCERT பக்கம் 48: முதலில் மலட்டுத்தன்மை மருத்துவமனைகளில் நோயறிதல் மற்றும் சரிசெய்யும் சிகிச்சை (corrective treatment) முயற்சிக்கப்படும்; அது முடியாதபோது மட்டுமே ART உதவும். எனவே A தவறு, R சரி."}, {"id": 168, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "செயற்கை விந்தணு செலுத்தல் (AI) முறையில் விந்து பெண்ணின் எந்த இரு இடங்களில் ஒன்றில் செயற்கையாகச் செலுத்தப்படலாம்?", "opts": ["யோனி (Vagina) அல்லது கருப்பை (Uterus - IUI)", "கருக்குழாய் அல்லது அண்டகம்", "கருப்பை வாய் அல்லது சிறுநீர்ப்பை", "அண்டகம் அல்லது வயிற்றுக்குழி"], "ans": 0, "exp": "NCERT பக்கம் 48: AI முறையில் விந்து செயற்கையாக யோனியிலோ (vagina) அல்லது கருப்பையிலோ (uterus — IUI) செலுத்தப்படுகிறது."}, {"id": 169, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "தவறான கூற்று", "q": "ART தொழில்நுட்பங்கள் குறித்த கீழ்க்கண்ட கூற்றுகளில் தவறானது எது?", "opts": ["IVF-இல் அண்டம் மனைவி அல்லது பெண் கொடையாளியிடமிருந்தும், விந்தணு கணவர் அல்லது ஆண் கொடையாளியிடமிருந்தும் சேகரிக்கப்படலாம்", "GIFT-இல் கொடையாளியின் அண்டம் பெண்ணின் கருக்குழாயில் மாற்றப்படுகிறது", "ICSI-இல் பல விந்தணுக்கள் அண்டத்தைச் சுற்றி வைக்கப்பட்டு அவை தானாகக் கருவுற விடப்படுகின்றன", "IUI என்பது செயற்கை விந்தணு செலுத்தலின் (AI) ஒரு வடிவமாகும்"], "ans": 2, "exp": "ICSI-இல் *ஒரு விந்தணு நேரடியாக அண்டத்தினுள் செலுத்தப்படுகிறது* (a sperm is directly injected into the ovum); தானாகக் கருவுற விடப்படுவது சாதாரண IVF ஆகும்."}, {"id": 170, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "காலவரிசை", "q": "சோதனைக் குழாய் குழந்தை (IVF + IUT) திட்டத்தின் சரியான நிகழ்வு வரிசை எது?", "opts": ["அண்டம் & விந்தணு சேகரிப்பு → ஆய்வகத்தில் கருவுறுதல் (கருமுட்டை உருவாக்கம்) → >8 கருக்கோளச் செல்கள் நிலை வரை வளர்ச்சி → கருப்பையில் கரு மாற்றம் (IUT) → தொடர் வளர்ச்சி", "கருப்பையில் விந்து செலுத்தல் → கருக்குழாயில் கருவுறுதல் → ஆய்வகத்தில் வளர்ச்சி → பிரசவம்", "கொடையாளி அண்டம் கருக்குழாயில் மாற்றம் → ஆய்வகத்தில் ICSI → ZIFT", "கருமுட்டை உருவாக்கம் → 4-செல் நிலையில் கருப்பையில் மாற்றம் → கருக்குழாயில் பதிதல்"], "ans": 0, "exp": "IVF + IUT வரிசை: இனச்செல் சேகரிப்பு → ஆய்வகக் கருவுறுதல் → >8 blastomeres நிலை → கருப்பையில் மாற்றம் (IUT) → கருப்பையில் தொடர் வளர்ச்சி."}, {"id": 171, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "கூற்று I & II", "q": "கூற்று I: ZIFT மற்றும் GIFT ஆகிய இரண்டிலுமே மாற்றம் செய்யப்படும் இடம் கருக்குழாய் (Fallopian tube) ஆகும்.\nகூற்று II: ZIFT-இல் கருமுட்டை/ஆரம்பக் கரு (≤8 செல்கள்) மாற்றப்படுகிறது; ஆனால் GIFT-இல் கருவுறாத அண்டம் (இனச்செல்) மாற்றப்படுகிறது.", "opts": ["கூற்று I மற்றும் கூற்று II இரண்டும் சரி", "கூற்று I சரி; கூற்று II தவறு", "கூற்று I தவறு; கூற்று II சரி", "கூற்று I மற்றும் கூற்று II இரண்டும் தவறு"], "ans": 0, "exp": "ZIFT (Zygote/≤8 blastomeres → Fallopian tube) மற்றும் GIFT (Ovum/Gamete → Fallopian tube) ஆகிய இரண்டிலும் மாற்றம் செய்யப்படும் உறுப்பு கருக்குழாயே. இரு கூற்றுகளும் சரி."}, {"id": 172, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "NCERT பயிற்சி வினா 11-இல் உள்ள நான்கு 'சரி/தவறு' கூற்றுகளில் சரியான தொகுப்பு எது?\n(a) கருக்கலைப்புகள் தானாகவும் நிகழக்கூடும்.\n(b) மலட்டுத்தன்மை எப்போதும் பெண் துணையின் குறைபாடுகளால் ஏற்படுகிறது.\n(c) முழுமையான பாலூட்டுதல் இயற்கை கருத்தடை முறையாக உதவக்கூடும்.\n(d) பாலியல் தொடர்பான விழிப்புணர்வு இனப்பெருக்க நலனை மேம்படுத்தும்.", "opts": ["(a)-சரி, (b)-தவறு, (c)-சரி, (d)-சரி", "(a)-தவறு, (b)-தவறு, (c)-சரி, (d)-சரி", "(a)-சரி, (b)-சரி, (c)-தவறு, (d)-சரி", "(a)-சரி, (b)-தவறு, (c)-தவறு, (d)-சரி"], "ans": 0, "exp": "NCERT பயிற்சி வினா 11: (a) சரி, (b) தவறு (ஆண் துணையிலும் பிரச்சனை இருக்கும்), (c) சரி (6 மாதங்கள் வரை), (d) சரி."}, {"id": 173, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பல கூற்றுகள்", "q": "NCERT பயிற்சி வினா 12-இல் உள்ள நான்கு *தவறான* கூற்றுகளின் சரியான திருத்தங்களைச் சரிபார்க்கவும்:\n(a) அறுவை சிகிச்சை கருத்தடை முறைகள் இனச்செல் *கடத்தப்படுவதைத்* தடுக்கின்றன (உருவாக்கத்தை அல்ல).\n(b) ஹெபடைடிஸ்-B, பிறப்புறுப்பு அக்கி, HIV தவிர மற்ற STDs முற்றிலும் குணமாகும்.\n(c) வாய்வழி மாத்திரைகள் நகர்ப்புறப் பெண்களிடையே (கிராமப்புற அல்ல) பிரபலம்.\n(d) ET-இல் ≤8 செல்கள் கருக்குழாயிலும், >8 செல்கள் கருப்பையிலும் மாற்றப்படும்.\nஎத்தனை திருத்தங்கள் சரியானவை?", "opts": ["இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி", "ஒன்று மட்டும்"], "ans": 2, "exp": "NCERT பயிற்சி வினா 12 (a, b, c, d) ஆகிய நான்கின் திருத்தங்களும் முற்றிலும் சரியானவை."}, {"id": 174, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "மலட்டுத்தன்மையுள்ள ஒரு தம்பதியரில் கணவருக்கு விந்தணு எண்ணிக்கை மிகக் குறைவாக (Oligospermia) உள்ளது, ஆனால் மனைவி முற்றிலும் ஆரோக்கியமானவர். கீழ்க்கண்டவற்றில் எது பொருத்தமான தீர்வு?", "opts": ["GIFT", "AI / IUI (கணவர் அல்லது ஆரோக்கியமான கொடையாளியின் விந்து மூலம்)", "கருக்குழாய் தடை", "சஹேலி மாத்திரை"], "ans": 1, "exp": "விந்தணு எண்ணிக்கை மிகக் குறைவாக இருக்கும்போது AI / IUI (அல்லது ICSI) மூலம் சிகிச்சையளிக்கலாம். NCERT நேரடியாக AI/IUI-ஐ இதற்குப் பரிந்துரைக்கிறது."}, {"id": 175, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "கூற்று – காரணம்", "q": "கூற்று (A): இந்தியாவில் உள்ள ஏராளமான ஆதரவற்ற மற்றும் அனாதைக் குழந்தைகள் முறையாகப் பராமரிக்கப்படாவிட்டால் முதிர்ச்சி அடையும் வரை உயிர்வாழாமல் போகலாம்.\nகாரணம் (R): அனைத்து ART நடைமுறைகளின் இறுதி நோக்கமும் குழந்தை பெறுவதே என்பதால், இந்தியச் சட்டங்கள் அனுமதிக்கும் சட்டப்பூர்வத் தத்தெடுப்பு (legal adoption) பெற்றோராக விரும்பும் தம்பதியருக்கு மிகச்சிறந்த முறைகளில் ஒன்றாகும்.", "opts": ["A மற்றும் R இரண்டும் சரி; R என்பது A-க்கு சரியான விளக்கம்", "A மற்றும் R இரண்டும் சரி; ஆனால் R என்பது A-க்கு சரியான விளக்கம் அல்ல", "A சரி; ஆனால் R தவறு", "A தவறு; ஆனால் R சரி"], "ans": 1, "exp": "NCERT பக்கம் 48-இன் இறுதிப் பத்தியில் உள்ள இரு தனித்தனி சரியான கூற்றுகள் இவை; R என்பது A-க்கான உயிரியல் காரணமல்ல, மாறாகச் சமூகத் தீர்வாகும்."}, {"id": 176, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பொருத்துக", "q": "அத்தியாயம் 3-இன் முக்கிய ஆண்டுகள் மற்றும் எண்களைப் பொருத்துக:\nA. 1951\nB. 1971\nC. 2017\nD. 72 மணி நேரம்\nபட்டியல் II:\n1. அவசரகால கருத்தடைக்கான அதிகபட்ச கால அளவு\n2. இந்தியாவில் குடும்பக் கட்டுப்பாட்டுத் திட்டம் தொடக்கம்\n3. MTP (திருத்த) சட்டம்\n4. இந்தியாவில் MTP சட்டப்பூர்வமாக்கம்", "opts": ["A-2, B-4, C-3, D-1", "A-4, B-2, C-3, D-1", "A-2, B-3, C-4, D-1", "A-1, B-4, C-3, D-2"], "ans": 0, "exp": "1951 → குடும்பக் கட்டுப்பாடு (2); 1971 → MTP சட்டப்பூர்வமாக்கம் (4); 2017 → MTP திருத்தச் சட்டம் (3); 72 மணி நேரம் → அவசரகால கருத்தடை (1)."}, {"id": 177, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "NCERT நுணுக்கம்", "q": "கீழ்க்கண்டவற்றுள் எந்த ART தொழில்நுட்ப ஜோடியில் அண்டம் மற்றும் விந்தணு இரண்டும் *பெண்ணின் உடலுக்குள்* இணைந்து கருவுறுகின்றன?", "opts": ["ZIFT மற்றும் IUT", "ICSI மற்றும் ZIFT", "GIFT மற்றும் IUI", "ICSI மற்றும் IUT"], "ans": 2, "exp": "GIFT மற்றும் IUI (AI) ஆகிய இரண்டிலுமே கருவுறுதல் பெண்ணின் உடலுக்குள் (in-vivo) நிகழ்கிறது."}, {"id": 178, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பல கூற்றுகள்", "q": "முழு அத்தியாயம் 3 (இனப்பெருக்க நலன்) குறித்த கீழ்க்கண்ட கூற்றுகளில் எத்தனை முற்றிலும் சரியானவை?\n(1) 2011 கணக்கெடுப்பின்படி இந்தியாவின் மக்கள்தொகை வளர்ச்சி விகிதம் 2%-க்கும் குறைவாக (20/1000/ஆண்டு) இருந்தது.\n(2) பாலூட்டும் கால மாதவிடாய் இன்மை அதிகபட்சம் 6 மாதங்கள் வரை பயனுள்ளது.\n(3) முதல் 12 வாரங்களுக்குள் 1 RMP கருத்தின் அடிப்படையில் MTP செய்யலாம்.\n(4) 2 ஆண்டுகள் பாதுகாப்பற்ற உடலுறவுக்குப் பிறகும் குழந்தை பிறக்காமை மலட்டுத்தன்மை என Summary-இல் வரையறுக்கப்பட்டுள்ளது.\nசரியான எண்ணிக்கை:", "opts": ["இரண்டு மட்டும்", "மூன்று மட்டும்", "நான்கும் சரி", "ஒன்று மட்டும்"], "ans": 2, "exp": "இந்நான்கு எண் சார்ந்த கூற்றுகளுமே NCERT அத்தியாயம் 3 (Reprint 2025-26) உடன் 100% துல்லியமாகப் பொருந்துகின்றன."}, {"id": 179, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "தவறான கூற்று", "q": "முழு அத்தியாயம் 3-இன் அடிப்படையில் கீழ்க்கண்டவற்றில் தவறான கூற்று எது?", "opts": ["சஹேலி என்பது லக்னோவில் உள்ள CDRI-ஆல் உருவாக்கப்பட்ட ஸ்டீராய்டு அல்லாத வாராந்திர மாத்திரை", "ஹார்மோன் வெளியிடும் IUD-கள் கருப்பையைக் கருப்பதிதலுக்குத் தகுதியற்றதாக்கி கருப்பை வாயை விந்தணுக்களுக்கு எதிரானதாக்கும்", "பனிக்குடத் துளைப்பு மூலம் டவுன் நோய்க்குறி, ஹீமோபீலியா மற்றும் அரிவாள் செல் இரத்தச்சோகை ஆகியவற்றைக் கண்டறியலாம்", "ZIFT முறையில் 16 கருக்கோளச் செல்கள் கொண்ட கரு கருக்குழாயில் மாற்றப்படுகிறது"], "ans": 3, "exp": "ZIFT-இல் 8 கருக்கோளச் செல்கள் (up to 8 blastomeres) வரை மட்டுமே கருக்குழாயில் மாற்றப்படும்; 16 செல்கள் (>8) கொண்ட கரு IUT மூலம் கருப்பையில் மாற்றப்படும்."}, {"id": 180, "sec": "3.5", "secName": "3.5 மலட்டுத்தன்மை & ART", "fmt": "பொருத்துக", "q": "அத்தியாயம் 3-இன் முக்கியக் கருத்துகளையும் அவற்றின் சரியான எண்களையும் பொருத்துக:\nA. வளமான காலம் (கால இடைவெளித் தவிர்ப்பு)\nB. வாய்வழி மாத்திரை உட்கொள்ளும் நாட்கள் + இடைவெளி\nC. STIs அதிகம் பதிவாகும் வயதுப் பிரிவு\nD. உலகளாவிய ஆண்டு MTP எண்ணிக்கை\nபட்டியல் II:\n1. 15–24 ஆண்டுகள்\n2. 21 நாட்கள் + 7 நாட்கள்\n3. 45–50 மில்லியன் (1/5 பங்கு)\n4. 10 முதல் 17-ஆம் நாள்", "opts": ["A-4, B-2, C-1, D-3", "A-2, B-4, C-1, D-3", "A-4, B-1, C-2, D-3", "A-3, B-2, C-1, D-4"], "ans": 0, "exp": "வளமான காலம் → 10–17 நாள் (4); வாய்வழி மாத்திரை → 21 + 7 நாட்கள் (2); STIs வயது → 15–24 ஆண்டுகள் (1); ஆண்டு MTP → 45–50 மில்லியன் (3)."}];
+const SECTIONS = [{"id": "3.1", "label": "3.1 இனப்பெருக்க நலன் & உத்திகள்"}, {"id": "3.2", "label": "3.2 மக்கள்தொகை & பிறப்புக் கட்டுப்பாடு"}, {"id": "3.3", "label": "3.3 மருத்துவக் கருக்கலைப்பு (MTP)"}, {"id": "3.4", "label": "3.4 பால்வினைத் தொற்றுகள் (STIs)"}, {"id": "3.5", "label": "3.5 மலட்டுத்தன்மை & ART"}];
+const CHAPTER_TA = "இனப்பெருக்க நலன்";
+const PART1_TITLE = "பகுதி 1 : வினா 1–90 (பிரிவு 3.1–3.2)";
+const PART2_TITLE = "பகுதி 2 : வினா 91–180 (பிரிவு 3.3–3.5)";
+
+const FORMATS = [...new Set(ALL_QUESTIONS.map(q => q.fmt))];
+
+let appMode = "exam";
+let selectedSecs = new Set();
+let selectedFmts = new Set();
+
+let activeTest = [];
+let userAnswers = [];
+let visited = [];
+let marked = [];
+let curIdx = 0;
+let timerInterval = null;
+let totalSeconds = 0;
+let remainingSeconds = 0;
+let testTitle = "";
+let testSubmitted = false;
+
+function initLobby() {
+  const secWrap = document.getElementById("secChips");
+  SECTIONS.forEach(s => {
+    const cnt = ALL_QUESTIONS.filter(q => q.sec === s.id).length;
+    const btn = document.createElement("button");
+    btn.className = "filter-chip";
+    btn.textContent = `${s.label} (${cnt})`;
+    btn.onclick = () => {
+      if (selectedSecs.has(s.id)) { selectedSecs.delete(s.id); btn.classList.remove("selected"); }
+      else { selectedSecs.add(s.id); btn.classList.add("selected"); }
+      updateCustomCount();
+    };
+    secWrap.appendChild(btn);
+  });
+
+  const fmtWrap = document.getElementById("fmtChips");
+  FORMATS.forEach(f => {
+    const cnt = ALL_QUESTIONS.filter(q => q.fmt === f).length;
+    const btn = document.createElement("button");
+    btn.className = "filter-chip";
+    btn.textContent = `${f} (${cnt})`;
+    btn.onclick = () => {
+      if (selectedFmts.has(f)) { selectedFmts.delete(f); btn.classList.remove("selected"); }
+      else { selectedFmts.add(f); btn.classList.add("selected"); }
+      updateCustomCount();
+    };
+    fmtWrap.appendChild(btn);
+  });
+  updateCustomCount();
+}
+
+function getCustomFilteredPool() {
+  return ALL_QUESTIONS.filter(q => {
+    const secOk = selectedSecs.size === 0 || selectedSecs.has(q.sec);
+    const fmtOk = selectedFmts.size === 0 || selectedFmts.has(q.fmt);
+    return secOk && fmtOk;
+  });
+}
+
+function updateCustomCount() {
+  const n = getCustomFilteredPool().length;
+  document.getElementById("customMatchCount").textContent = `பொருந்தும் வினாக்கள்: ${n}`;
+}
+
+function clearCustomFilters() {
+  selectedSecs.clear();
+  selectedFmts.clear();
+  document.querySelectorAll("#secChips .filter-chip, #fmtChips .filter-chip").forEach(b => b.classList.remove("selected"));
+  updateCustomCount();
+}
+
+function setMode(m) {
+  appMode = m;
+  document.getElementById("modeExamBtn").classList.toggle("active", m === "exam");
+  document.getElementById("modePracticeBtn").classList.toggle("active", m === "practice");
+}
+
+function shuffleArr(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function prepareQuestion(q, doShuffleOpts) {
+  const indexed = q.opts.map((text, idx) => ({ text, isCorrect: idx === q.ans }));
+  const finalOpts = doShuffleOpts ? shuffleArr(indexed) : indexed;
+  return {
+    ...q,
+    opts: finalOpts.map(o => o.text),
+    ans: finalOpts.findIndex(o => o.isCorrect)
+  };
+}
+
+function startPreset(type, count) {
+  let pool = [];
+  let title = "";
+  let forceShuffle = false;
+  if (type === "random") {
+    pool = shuffleArr(ALL_QUESTIONS).slice(0, count);
+    title = `சீரற்ற ${count} வினாக்கள் — ${CHAPTER_TA} NEET தேர்வு`;
+    forceShuffle = true;
+  } else if (type === "all") {
+    pool = ALL_QUESTIONS.slice();
+    title = `முழு அத்தியாயம் (அனைத்து ${ALL_QUESTIONS.length} வினாக்கள்) — ${CHAPTER_TA}`;
+  } else if (type === "part1") {
+    const mid = Math.ceil(ALL_QUESTIONS.length / 2);
+    pool = ALL_QUESTIONS.slice(0, mid);
+    title = PART1_TITLE;
+  } else if (type === "part2") {
+    const mid = Math.ceil(ALL_QUESTIONS.length / 2);
+    pool = ALL_QUESTIONS.slice(mid);
+    title = PART2_TITLE;
+  }
+  launchTest(pool, title, forceShuffle);
+}
+
+function startCustomTest() {
+  const pool = getCustomFilteredPool();
+  if (pool.length === 0) { alert("தேர்ந்தெடுத்த வடிகட்டிகளுக்குப் பொருந்தும் வினாக்கள் இல்லை."); return; }
+  launchTest(pool, `தனிப்பயன் ${CHAPTER_TA} தேர்வு (${pool.length} வினாக்கள்)`, false);
+}
+
+function launchTest(rawPool, title, forceShuffle) {
+  const doShuffleQs = forceShuffle || document.getElementById("shuffleQsChk").checked;
+  const doShuffleOpts = document.getElementById("shuffleOptsChk").checked;
+  const ordered = doShuffleQs ? shuffleArr(rawPool) : rawPool.slice();
+  activeTest = ordered.map(q => prepareQuestion(q, doShuffleOpts));
+  userAnswers = new Array(activeTest.length).fill(null);
+  visited = new Array(activeTest.length).fill(false);
+  marked = new Array(activeTest.length).fill(false);
+  curIdx = 0;
+  testTitle = title;
+  testSubmitted = false;
+
+  totalSeconds = activeTest.length * 60;
+  remainingSeconds = totalSeconds;
+
+  document.getElementById("lobbyScreen").classList.add("hidden");
+  document.getElementById("resultScreen").classList.add("hidden");
+  document.getElementById("examScreen").classList.remove("hidden");
+  document.getElementById("homeBtn").classList.remove("hidden");
+  document.getElementById("submitTopBtn").classList.remove("hidden");
+  document.getElementById("timerDisplay").classList.remove("hidden");
+  document.getElementById("progressStrip").classList.remove("hidden");
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.add("hidden");
+
+  startTimer();
+  renderQuestion();
+  renderPalette();
+}
+
+function startTimer() {
+  clearInterval(timerInterval);
+  updateTimerUI();
+  timerInterval = setInterval(() => {
+    remainingSeconds--;
+    updateTimerUI();
+    if (remainingSeconds <= 0) {
+      clearInterval(timerInterval);
+      if (appMode === "exam") submitTest(true);
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  const s = Math.max(0, remainingSeconds);
+  const mins = Math.floor(s / 60);
+  const secs = s % 60;
+  el.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+  el.classList.toggle("low", appMode === "exam" && s <= 120);
+}
+
+function renderQuestion() {
+  visited[curIdx] = true;
+  const q = activeTest[curIdx];
+  document.getElementById("qNumBadge").textContent = `வினா ${curIdx + 1} / ${activeTest.length}`;
+  document.getElementById("qSecBadge").textContent = q.secName;
+  document.getElementById("qFmtBadge").textContent = q.fmt;
+  document.getElementById("qText").innerHTML = q.q;
+  const pf = document.getElementById("progressFill");
+  if (pf) pf.style.width = `${Math.round(((curIdx + 1) / activeTest.length) * 100)}%`;
+  const mMark = document.getElementById("mMarkBtn");
+  if (mMark) mMark.textContent = marked[curIdx] ? "★ குறித்தது" : "☆ குறி";
+
+  const list = document.getElementById("optionsList");
+  list.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+  const picked = userAnswers[curIdx];
+
+  q.opts.forEach((optText, i) => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    if (appMode === "practice" && picked !== null) {
+      if (i === q.ans) btn.classList.add("correct");
+      else if (i === picked) btn.classList.add("wrong");
+    } else if (picked === i) {
+      btn.classList.add("selected");
+    }
+    btn.innerHTML = `<span class="opt-key">${letters[i]}</span><span>${optText}</span>`;
+    btn.onclick = () => selectOption(i);
+    list.appendChild(btn);
+  });
+
+  const expEl = document.getElementById("practiceExp");
+  if (appMode === "practice" && picked !== null) {
+    const isRight = picked === q.ans;
+    expEl.className = "exp-box" + (isRight ? "" : " wrong-exp");
+    expEl.innerHTML = `<b>${isRight ? "சரியான விடை! (+4)" : "தவறான விடை (-1) • சரியான விடை: (" + letters[q.ans] + ")"}</b><br>${q.exp}`;
+    expEl.classList.remove("hidden");
+  } else {
+    expEl.classList.add("hidden");
+  }
+  renderPalette();
+}
+
+function selectOption(i) {
+  if (appMode === "practice" && userAnswers[curIdx] !== null) return;
+  userAnswers[curIdx] = i;
+  renderQuestion();
+}
+
+function clearResponse() {
+  userAnswers[curIdx] = null;
+  renderQuestion();
+}
+
+function markAndNext() {
+  marked[curIdx] = !marked[curIdx];
+  if (curIdx < activeTest.length - 1) curIdx++;
+  renderQuestion();
+}
+
+function nextQuestion() {
+  if (curIdx < activeTest.length - 1) { curIdx++; renderQuestion(); }
+}
+
+function prevQuestion() {
+  if (curIdx > 0) { curIdx--; renderQuestion(); }
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let ansCount = 0;
+  activeTest.forEach((_, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    if (idx === curIdx) btn.classList.add("current");
+    const hasAns = userAnswers[idx] !== null;
+    if (hasAns) ansCount++;
+    if (hasAns && marked[idx]) btn.classList.add("ans-marked");
+    else if (marked[idx]) btn.classList.add("marked");
+    else if (hasAns) btn.classList.add("answered");
+    else if (visited[idx]) btn.classList.add("not-answered");
+    btn.textContent = idx + 1;
+    btn.onclick = () => { curIdx = idx; toggleOmrDrawer(false); renderQuestion(); window.scrollTo({top: 0, behavior: 'smooth'}); };
+    grid.appendChild(btn);
+  });
+  document.getElementById("omrSummary").textContent = `${ansCount} / ${activeTest.length} விடையளித்தது`;
+  const mOmr = document.getElementById("mOmrBtn");
+  if (mOmr) mOmr.textContent = `OMR (${ansCount}/${activeTest.length})`;
+}
+
+function toggleOmrDrawer(open) {
+  const card = document.getElementById("paletteCard");
+  const back = document.getElementById("omrBackdrop");
+  if (card) card.classList.toggle("open", open);
+  if (back) back.classList.toggle("open", open);
+}
+
+function submitTest(auto = false) {
+  if (!auto && !confirm("தேர்வைச் சமர்ப்பித்து மதிப்பெண் மற்றும் விளக்கங்களைப் பார்க்கவா?")) return;
+  clearInterval(timerInterval);
+  testSubmitted = true;
+
+  let correct = 0, wrong = 0, skip = 0;
+  const secStats = {};
+  const fmtStats = {};
+
+  activeTest.forEach((q, idx) => {
+    if (!secStats[q.secName]) secStats[q.secName] = { c: 0, t: 0 };
+    if (!fmtStats[q.fmt]) fmtStats[q.fmt] = { c: 0, t: 0 };
+    secStats[q.secName].t++;
+    fmtStats[q.fmt].t++;
+
+    const u = userAnswers[idx];
+    if (u === null) skip++;
+    else if (u === q.ans) { correct++; secStats[q.secName].c++; fmtStats[q.fmt].c++; }
+    else wrong++;
+  });
+
+  const score = correct * 4 - wrong;
+  const maxScore = activeTest.length * 4;
+  const attempted = correct + wrong;
+  const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
+  const spent = Math.max(0, totalSeconds - remainingSeconds);
+  const spentStr = `${Math.floor(spent / 60)} நி ${spent % 60} வி`;
+
+  document.getElementById("examScreen").classList.add("hidden");
+  document.getElementById("submitTopBtn").classList.add("hidden");
+  document.getElementById("timerDisplay").classList.add("hidden");
+  document.getElementById("progressStrip").classList.add("hidden");
+  toggleOmrDrawer(false);
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.remove("hidden");
+  document.getElementById("resultScreen").classList.remove("hidden");
+
+  document.getElementById("resultTitle").textContent = testTitle;
+  document.getElementById("resultSubtitle").textContent = `NEET-UG மதிப்பெண் முறை (+4 / -1 / 0) • பயன்முறை: ${appMode === "exam" ? "தேர்வு" : "உடனடிப் பயிற்சி"}`;
+  document.getElementById("resScore").textContent = `${score} / ${maxScore}`;
+  document.getElementById("resMax").textContent = `NEET மதிப்பெண் (${Math.round((Math.max(0,score)/maxScore)*100)}%)`;
+  document.getElementById("resAccuracy").textContent = `${accuracy}%`;
+  document.getElementById("resCorrect").textContent = correct;
+  document.getElementById("resWrong").textContent = wrong;
+  document.getElementById("resSkip").textContent = skip;
+  document.getElementById("resTime").textContent = spentStr;
+  document.getElementById("retryWrongBtn").classList.toggle("hidden", wrong === 0);
+
+  renderBars("secAnalytics", secStats);
+  renderBars("fmtAnalytics", fmtStats);
+  renderReviewList("all");
+}
+
+function renderBars(containerId, statsObj) {
+  const el = document.getElementById(containerId);
+  el.innerHTML = "";
+  Object.keys(statsObj).sort().forEach(k => {
+    const { c, t } = statsObj[k];
+    const pct = Math.round((c / t) * 100);
+    el.innerHTML += `
+      <div class="bar-row">
+        <div class="bar-top"><span>${k}</span><span>${c}/${t} (${pct}%)</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div>
+      </div>`;
+  });
+}
+
+function filterReview(mode, btn) {
+  document.querySelectorAll("#resultScreen .filter-chip").forEach(b => b.classList.remove("selected"));
+  if (btn) btn.classList.add("selected");
+  renderReviewList(mode);
+}
+
+function renderReviewList(filter) {
+  const letters = ["A", "B", "C", "D"];
+  const wrap = document.getElementById("reviewList");
+  wrap.innerHTML = "";
+  let shown = 0;
+  activeTest.forEach((q, idx) => {
+    const u = userAnswers[idx];
+    const status = u === null ? "skip" : (u === q.ans ? "correct" : "wrong");
+    if (filter === "wrong" && status !== "wrong") return;
+    if (filter === "skip" && status !== "skip") return;
+    if (filter === "correct" && status !== "correct") return;
+    if (filter === "marked" && !marked[idx]) return;
+    shown++;
+
+    const statusBadge = status === "correct"
+      ? `<span class="badge" style="background:var(--primary-soft);color:var(--primary);">சரி (+4)</span>`
+      : status === "wrong"
+      ? `<span class="badge" style="background:var(--danger-soft);color:var(--danger);">தவறு (-1)</span>`
+      : `<span class="badge marks">தவிர்த்தது (0)</span>`;
+
+    const optsHtml = q.opts.map((o, i) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:13.5px;border:1px solid var(--border);";
+      if (i === q.ans) style += "background:var(--primary-soft);border-color:var(--primary);font-weight:700;";
+      else if (i === u) style += "background:var(--danger-soft);border-color:var(--danger);";
+      return `<div style="${style}"><b>(${letters[i]})</b> ${o}${i === q.ans ? " ✓" : (i === u ? " ✗ (உங்கள் விடை)" : "")}</div>`;
+    }).join("");
+
+    wrap.innerHTML += `
+      <div class="review-item rev-${status}">
+        <div class="q-badges" style="margin-bottom:8px;">
+          <span class="badge qnum">வினா ${idx + 1}</span>
+          <span class="badge sec">${q.secName}</span>
+          <span class="badge fmt">${q.fmt}</span>
+          ${statusBadge}
+        </div>
+        <div class="q-text" style="font-size:14px; margin-bottom:8px;">${q.q}</div>
+        ${optsHtml}
+        <div class="exp-box" style="margin-top:8px; margin-bottom:0;"><b>NCERT விளக்கம்:</b> ${q.exp}</div>
+      </div>`;
+  });
+  if (shown === 0) {
+    wrap.innerHTML = `<div style="color:var(--muted); padding:14px; text-align:center;">இந்தப் பிரிவில் வினாக்கள் இல்லை.</div>`;
+  }
+}
+
+function retryWrongOnly() {
+  const wrongIds = new Set();
+  activeTest.forEach((q, idx) => {
+    if (userAnswers[idx] !== null && userAnswers[idx] !== q.ans) wrongIds.add(q.id);
+  });
+  const pool = ALL_QUESTIONS.filter(q => wrongIds.has(q.id));
+  if (pool.length > 0) launchTest(pool, `தவறான வினாக்கள் மறுபயிற்சி (${pool.length} வினாக்கள்)`, true);
+}
+
+function confirmGoHome() {
+  if (!testSubmitted && !confirm("தற்போதைய தேர்விலிருந்து வெளியேறி முகப்புக்குச் செல்லவா?")) return;
+  goHome();
+}
+
+function goHome() {
+  clearInterval(timerInterval);
+  document.getElementById("examScreen").classList.add("hidden");
+  document.getElementById("resultScreen").classList.add("hidden");
+  document.getElementById("homeBtn").classList.add("hidden");
+  document.getElementById("submitTopBtn").classList.add("hidden");
+  document.getElementById("timerDisplay").classList.add("hidden");
+  document.getElementById("progressStrip").classList.add("hidden");
+  toggleOmrDrawer(false);
+  const hubBtn = document.getElementById("hubLinkBtn");
+  if (hubBtn) hubBtn.classList.remove("hidden");
+  document.getElementById("lobbyScreen").classList.remove("hidden");
+}
+
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+  document.getElementById("themeBtn").textContent = document.body.classList.contains("dark") ? "ஒளிப் பயன்முறை" : "இருண்ட பயன்முறை";
+}
+
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("examScreen").classList.contains("hidden")) return;
+  const k = e.key.toLowerCase();
+  if (k === "arrowright") nextQuestion();
+  else if (k === "arrowleft") prevQuestion();
+  else if (k === "m") markAndNext();
+  else if (["1","a"].includes(k)) selectOption(0);
+  else if (["2","b"].includes(k)) selectOption(1);
+  else if (["3","c"].includes(k)) selectOption(2);
+  else if (["4","d"].includes(k)) selectOption(3);
+});
+
+initLobby();
+</script>
+</body>
+</html>

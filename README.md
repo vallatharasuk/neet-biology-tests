@@ -1,6 +1,6 @@
-# NEET-UG Class 12 Biology — Exhaustive Line-by-Line Test Hub
+# NEET-UG PCB Tamil Test Hub — Physics, Chemistry & Biology (1,210 Qs)
 
-A standalone, client-side **NEET-UG Class 12 Biology** interactive exam simulator hub featuring **670 very hard, line-by-line NCERT 2025–26 audited questions** in **Tamil (TNSCERT terminology)**.
+A standalone, mobile-first, client-side **NEET-UG** interactive exam simulator hub featuring **1,210 very hard, line-by-line NCERT 2025–26 audited questions** in **Tamil (TNSCERT terminology)** across **Physics, Chemistry, and Biology**.
 
 > **Live Demo (GitHub Pages):** https://vallatharasuk.github.io/neet-biology-tests/
 
@@ -8,36 +8,21 @@ A standalone, client-side **NEET-UG Class 12 Biology** interactive exam simulato
 
 ## Included Test Simulators
 
-| # | Chapter | Language | Questions | File |
+| # | Subject | Chapter | Questions | File |
 |---|---|---|---:|---|
-| 1 | **Chapter 2:** Human Reproduction (*மனித இனப்பெருக்கம்*) | Tamil (TNSCERT) | **220** | [`test_human_reproduction_tamil.html`](test_human_reproduction_tamil.html) |
-| 2 | **Chapter 6:** Evolution (*பரிணாமம்*) | Tamil (TNSCERT) | **225** | [`test_evolution_tamil.html`](test_evolution_tamil.html) |
-| 3 | **Chapter 7:** Human Health and Disease (*மனித நலன் மற்றும் நோய்கள்*) | Tamil (TNSCERT) | **225** | [`test_human_health_disease_tamil.html`](test_human_health_disease_tamil.html) |
+| 1 | **Physics (Class 12)** | Ch 1: Electric Charges and Fields (*மின்னூட்டங்களும் மின்புலங்களும்*) | **180** | [`test_physics_electric_charges_tamil.html`](test_physics_electric_charges_tamil.html) |
+| 2 | **Chemistry (Class 11)** | Ch 4: Chemical Bonding & Molecular Structure (*வேதிப் பிணைப்பு மற்றும் மூலக்கூறு அமைப்பு*) | **180** | [`test_chemistry_chemical_bonding_tamil.html`](test_chemistry_chemical_bonding_tamil.html) |
+| 3 | **Biology (Class 12)** | Ch 2: Human Reproduction (*மனித இனப்பெருக்கம்*) | **220** | [`test_human_reproduction_tamil.html`](test_human_reproduction_tamil.html) |
+| 4 | **Biology (Class 12)** | Ch 3: Reproductive Health (*இனப்பெருக்க நலன்*) | **180** | [`test_reproductive_health_tamil.html`](test_reproductive_health_tamil.html) |
+| 5 | **Biology (Class 12)** | Ch 6: Evolution (*பரிணாமம்*) | **225** | [`test_evolution_tamil.html`](test_evolution_tamil.html) |
+| 6 | **Biology (Class 12)** | Ch 7: Human Health & Disease (*மனித நலன் மற்றும் நோய்கள்*) | **225** | [`test_human_health_disease_tamil.html`](test_human_health_disease_tamil.html) |
 
-**Total:** **670 exhaustive NCERT line-by-line questions** (every paragraph, diagram label, numerical, exception, Summary, and NCERT Exercise).
+**Total:** **1,210 exhaustive NCERT line-by-line Tamil NEET-UG questions**.
 
 ---
 
 ## Key Features
-
-- **All Authentic NTA NEET-UG Question Formats**:
-  - Assertion–Reason (*கூற்று – காரணம்*)
-  - Statement I & Statement II (*கூற்று I & II*)
-  - Match the Following (*பொருத்துக*)
-  - Multi-Statement / "How Many Correct?" (*பல கூற்றுகள்*)
-  - Incorrect Statement Traps (*தவறான கூற்று*)
-  - Diagram / Figure-Based Questions (*படம் சார்ந்த வினா*)
-  - Numericals (*கணக்கீடு* — Hardy–Weinberg & Gametogenesis)
-  - Chronology & Pathways (*காலவரிசை*)
-  - NCERT Line-by-Line Traps (*NCERT நுணுக்கம்*)
-- **Flexible Test Presets**: Random 25, Random 50, Random 100, Full Chapter (220–225 Qs), Part 1 / Part 2, and Custom Section & Format filters.
-- **Dual Modes**:
-  - **NEET Exam Mode**: `+4 / -1 / 0` marking, countdown timer, color-coded OMR Question Palette, keyboard shortcuts (`A–D` / `1–4`, `←` / `→`, `M`).
-  - **Instant Practice Mode**: Immediate right/wrong feedback with NCERT explanations.
-- **Analytics & Review**: Section-wise & format-wise accuracy charts, filtered solution review, **Retry Wrong Questions Only**, Dark Mode, and Print Report support.
-
----
-
-## Local Usage
-
-No build step or server required—open `index.html` directly in any modern browser.
+- **All Authentic NTA NEET-UG Formats**: Assertion–Reason, Statement I & II, Match the Following, Multi-Statement Counting, Incorrect Statement Traps, Diagram-Based, Numericals, Chronology, and NCERT Line Traps.
+- **Mobile-First Exam Experience**: Fixed bottom thumb navigation bar (`Prev / Mark / OMR / Next`), slide-up OMR bottom-sheet drawer, live progress strip, and large touch-friendly option buttons.
+- **Flexible Presets**: Random 25 / 50 / 100, Full Chapter (180–225 Qs), Part 1 / Part 2, plus Custom Section & Format filters.
+- **Dual Modes & Analytics**: NEET Exam Mode (`+4 / -1 / 0`, Timer, OMR Palette), Instant Practice Mode, Section & Format accuracy charts, Retry Wrong Questions Only, Dark Mode, and Print support.
