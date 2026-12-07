@@ -1,6 +1,6 @@
-# NEET-UG PCB Tamil Test Hub — Physics, Chemistry & Biology (1,210 Qs)
+# NEET-UG PCB Tamil Test Hub — Physics, Chemistry & Biology (1,450 Qs)
 
-A standalone, mobile-first, client-side **NEET-UG** interactive exam simulator hub featuring **1,210 very hard, line-by-line NCERT 2025–26 audited questions** in **Tamil (TNSCERT terminology)** across **Physics, Chemistry, and Biology**.
+A standalone, mobile-first, client-side **NEET-UG** interactive exam simulator hub featuring **1,450 very hard, line-by-line NCERT 2025–26 audited questions** in **Tamil (TNSCERT terminology)** across **Physics, Chemistry, and Biology**.
 
 > **Live Demo (GitHub Pages):** https://vallatharasuk.github.io/neet-biology-tests/
 
@@ -14,10 +14,11 @@ A standalone, mobile-first, client-side **NEET-UG** interactive exam simulator h
 | 2 | **Chemistry (Class 11)** | Ch 4: Chemical Bonding & Molecular Structure (*வேதிப் பிணைப்பு மற்றும் மூலக்கூறு அமைப்பு*) | **180** | [`test_chemistry_chemical_bonding_tamil.html`](test_chemistry_chemical_bonding_tamil.html) |
 | 3 | **Biology (Class 12)** | Ch 2: Human Reproduction (*மனித இனப்பெருக்கம்*) | **220** | [`test_human_reproduction_tamil.html`](test_human_reproduction_tamil.html) |
 | 4 | **Biology (Class 12)** | Ch 3: Reproductive Health (*இனப்பெருக்க நலன்*) | **180** | [`test_reproductive_health_tamil.html`](test_reproductive_health_tamil.html) |
-| 5 | **Biology (Class 12)** | Ch 6: Evolution (*பரிணாமம்*) | **225** | [`test_evolution_tamil.html`](test_evolution_tamil.html) |
-| 6 | **Biology (Class 12)** | Ch 7: Human Health & Disease (*மனித நலன் மற்றும் நோய்கள்*) | **225** | [`test_human_health_disease_tamil.html`](test_human_health_disease_tamil.html) |
+| 5 | **Biology (Class 12)** | Ch 5: Molecular Basis of Inheritance (*பாரம்பரியத்தின் மூலக்கூறு அடிப்படை*) | **240** | [`test_molecular_basis_inheritance_tamil.html`](test_molecular_basis_inheritance_tamil.html) |
+| 6 | **Biology (Class 12)** | Ch 6: Evolution (*பரிணாமம்*) | **225** | [`test_evolution_tamil.html`](test_evolution_tamil.html) |
+| 7 | **Biology (Class 12)** | Ch 7: Human Health & Disease (*மனித நலன் மற்றும் நோய்கள்*) | **225** | [`test_human_health_disease_tamil.html`](test_human_health_disease_tamil.html) |
 
-**Total:** **1,210 exhaustive NCERT line-by-line Tamil NEET-UG questions**.
+**Total:** **1,450 exhaustive NCERT line-by-line Tamil NEET-UG questions**.
 
 ---
 
